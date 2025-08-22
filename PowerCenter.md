@@ -1,6 +1,12 @@
-# PowerCenter
+# Operation Inside - Missing Application Integration Dashboard
 
-## 4602958 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Operation Inside - Missing Application Integration Dashboard - 2024-01-11
+**Case Number:** 4602958
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-01-11
 
 **Description:**
 Hi All,
@@ -15,8 +21,6 @@ Mafiq Ali
 Lead IT Software Engineer.
 Mafiq.Ali@ukg.com
 
-**Status:** Closed
-
 **Closing Notes:**
 This case is marked for soft closure to avoid inactivity. Please reopen the case if you get more queries on it in future. I will work on it from the point we have left off.
 
@@ -25,7 +29,15 @@ This case is marked for soft closure to avoid inactivity. Please reopen the case
 
 ---
 
-## 4293240 - P3 - nan - Workflow running longer in prod - 2022-03-15
+# Workflow running longer in prod
+
+**Case Number:** 4293240
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-15
 
 **Description:**
 Hi Team, We have  workflow w_UC4_LOAD_DIM_COMPANIES_ORA which run every day .We observed that this workflow is taking longer time than normal ..Today it run for 1 hour 15  min
@@ -34,8 +46,6 @@ Hi Team, We have  workflow w_UC4_LOAD_DIM_COMPANIES_ORA which run every day .We 
 3)  SAR report 
 
  . Could you please help us troubleshoot. Thanks, Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 We haven’t received any update from you regarding this case. Hence under the assumption that the issue is resolved, marking this case for closure. If you feel that this issue is still outstanding or have any concerns on the way the issue was addressed, please re-open this Case.
@@ -56,7 +66,15 @@ Thread 3 (Thread 0x7f917f7fe700 (LWP 39110)):#0 0x0000003db620e75d in read () f
 
 ---
 
-## 4289521 - P3 - nan - RHEL version compatibility with PC 10.2 HF2 - 2022-03-08
+# RHEL version compatibility with PC 10.2 HF2
+
+**Case Number:** 4289521
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-08
 
 **Description:**
 Hi Team,
@@ -65,8 +83,6 @@ We have Informatica Power center version 10.2.0 HF2  running  on Red Hat Enterpr
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 
@@ -81,7 +97,15 @@ You can refer to the below link for accessing 10.HF2 PAM document to check the O
 
 ---
 
-## 4280557 - P3 - nan - RHEL version compatibility with PC 10.2 HF2 - 2022-02-17
+# RHEL version compatibility with PC 10.2 HF2
+
+**Case Number:** 4280557
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-02-17
 
 **Description:**
 Hi Team,
@@ -90,8 +114,6 @@ We have Informatica Power center version 10.2.0 HF2  running  on Red Hat Enterpr
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 <b>Please note that 10.2HF2 has already been reached EOL and is not supported.</b> On other notes, you have an option to purchase &quot;Extended Support&quot; so that you could get support for EOL versions. Please refer to the link below for EOL information on all products and specifically 10.2HF2:
@@ -103,7 +125,15 @@ Please email our renewal department at <a href="mailto:support_renewals@informa
 
 ---
 
-## 4279730 - P3 - nan - Workflow running longer - 2022-02-16
+# Workflow running longer
+
+**Case Number:** 4279730
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-02-16
 
 **Description:**
 Hi Team,
@@ -118,14 +148,20 @@ Could you please help us troubleshoot.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 As there is no XS for 10.2 for this account marking this case for soft closure for now. Please feel free to reopen the same once you get XS.
 
 ---
 
-## 4272579 - P2 - nan - Log4j - CVE-2021-44832: - 2022-02-02
+# Log4j - CVE-2021-44832:
+
+**Case Number:** 4272579
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-02-02
 
 **Description:**
 Hi Team,
@@ -133,8 +169,6 @@ Hi Team,
 Vulnerability (CVE-2021-44832) - Does it have impact on PowerCenter or IICS?
 
 Thanks
-
-**Status:** Closed
 
 **Closing Notes:**
 We haven’t received any update from you regarding this case. Hence under the assumption that the issue is resolved, marking this case for closure. If you feel that this issue is still outstanding or have any concerns on the way the issue was addressed, please re-open this Case.
@@ -149,12 +183,18 @@ Informatica cloud and cloud-hosted software customers can refer to the following
 
 ---
 
-## 4259394 - P3 - nan - Please confirm if SocketAppender.class and JMSAppender.class (part of log4j-1.2.x) are used in PC 10.2.HF2 - 2022-01-06
+# Please confirm if SocketAppender.class and JMSAppender.class (part of log4j-1.2.x) are used in PC 10.2.HF2
+
+**Case Number:** 4259394
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-01-06
 
 **Description:**
 For Informatica PC (v10.2.HF2), we are using log4j-1.2.12.jar which are not impacted by the latest log4j vulnerabilities, but there are some existing vulnerabilities (CVE-2020-9488 and CVE-2021-4104) which impact the log4j-1.x version as well. So, as a mitigation strategy for our version of log4j-1.2.12.jar in Informatica PC v10.2.HF2, can we remove SocketAppender.class and JMSAppender.class files from the log4j-1.2.12.jar file without affecting the application functionality? Please advise, if Informatica PC application uses these two class files (SocketAppender.class and JMSAppender.class) in any way, shape or form.
-
-**Status:** Closed
 
 **Closing Notes:**
 JMSAppender is not being used in Informatica and for other vulnerability mentioned in the <a href="https://nvd.nist.gov/vuln/detail/CVE-2020-9488" target="_blank"><u>CVE-2020-9488</u></a><u> </u>is rated as low. So, Informatica will address only critical vulnerabilities.
@@ -168,7 +208,15 @@ Informatica v10.5.1 is the latest version and we recommend upgrading to 10.5.1
 
 ---
 
-## 4257051 - P3 - nan - Impact on PC and Informatica cloud with CVE-2021-45105  - 2022-01-03
+# Impact on PC and Informatica cloud with CVE-2021-45105 
+
+**Case Number:** 4257051
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-01-03
 
 **Description:**
 Hi Team,
@@ -177,15 +225,21 @@ Do you see any impact on PC 10.2.0 HF2 and informatica cloud with  CVE-2021-4510
 
 Thanks
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 The case is being marked for closure on today as the case was inactive for some days and with the assumption that the provided solution has addressed the issue.
 
 ---
 
-## 4254513 - P3 - 1P2DhYcNZRfbIr1qDvuSkg - Impact on PC and Informatica cloud with CVE-2021-45105  - 2021-12-22
+# Impact on PC and Informatica cloud with CVE-2021-45105 
+
+**Case Number:** 4254513
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2021-12-22
 
 **Description:**
 Hi Team,
@@ -194,8 +248,6 @@ Do you see any impact on PC 10.2.0 HF2 and informatica cloud with  CVE-2021-4510
 
 Thanks
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 Please note that, PowerCenter 10.2 HF2 is not impacted due to any of these vulnerability, hence you can ignore it.
@@ -205,7 +257,15 @@ Kindly refer below KB articles for more details and further updates.
 
 ---
 
-## 4246771 - P3 - nan - Reg impact of recent discovered "vulnerability in the Log4j logging framework" on our on-prem Informatica Power Center 10.2.HF2 version of application - 2021-12-10
+# Reg impact of recent discovered "vulnerability in the Log4j logging framework" on our on-prem Informatica Power Center 10.2.HF2 version of application
+
+**Case Number:** 4246771
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-12-10
 
 **Description:**
 Hi,
@@ -214,8 +274,6 @@ We recently went through the article - (https://www.wired.com/story/log4j-flaw-h
 
 Thanks,
 Vineet
-
-**Status:** Closed
 
 **Closing Notes:**
 We are marking this case for closure as there is no update from your end and below is our response to the impact of log4jPlease note that PowerCenter 10.2hf2 is not impacted due to this vulnerability, hence you can ignore it. Please refer to the below KB article:
@@ -226,7 +284,15 @@ For PowerCenter:
 
 ---
 
-## 4018500 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able to create Alert in Operation Insight - 2020-11-19
+# Not able to create Alert in Operation Insight
+
+**Case Number:** 4018500
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-11-19
 
 **Description:**
 Hi Team,
@@ -236,8 +302,6 @@ Could you please check this feature .Attach logs .
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 As discussed over the zoom I confirmed with the team of engineers responsible for Operational Insights, below is the answer.
@@ -253,12 +317,18 @@ Also, as discussed obver the call, we will proceed with the closure of the case.
 
 ---
 
-## 4018493 - P3 - nan - Sync up persistent variables from one environment to another. - 2020-10-27
+# Sync up persistent variables from one environment to another.
+
+**Case Number:** 4018493
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-10-27
 
 **Description:**
 After environment refresh(e.g. PROD to QA), Informatica jobs runs with persistent variables set in QA itself although source and Target has data from PROD. Is there any way to sync up persistent variables from one environment to another in Informatica PC.
-
-**Status:** Closed
 
 **Closing Notes:**
 Persistent values are part of session/mapping which will be stored in the Repository database. It is not a recommended approach to sync up only persistent values from one environment to another.
