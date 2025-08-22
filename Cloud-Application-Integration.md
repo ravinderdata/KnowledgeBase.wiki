@@ -1,6 +1,14 @@
 # Cloud Application Integration
 
-## 4875034 - P1 - 1PvDLigbbUMlt6GfKWsb4C - CAI IP address to whitelist - 2025-08-21
+# CAI IP address to whitelist
+
+**Case Number:** 4875034
+
+**Priority:** P1
+
+**Environment:** PROD
+
+**Created Date:** 2025-08-21
 
 **Description:**
 We have a CAI integration went live recently, the CAI API called from a external cloud application, webhooks which is hosted on Google Cloud Private. 
@@ -23,14 +31,20 @@ But none of the IP address are listed on IICS support website https://docs.infor
 
 Webhooks team must whitelist the IP (not just the domain name), please provide us the IP address to white list.
 
-**Status:** Research
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4869654 - P3 - kdoszqdobwuf3azwgflyic - APIM2APIC_Please reopen case Case 04859705 - 2025-08-08
+# APIM2APIC_Please reopen case Case 04859705
+
+**Case Number:** 4869654
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2025-08-08
 
 **Description:**
 Hi Ajay,
@@ -81,14 +95,20 @@ Sent: Tuesday, July 22, 2025 1:05 PM
 To: dl_apim2apic_migration_support@informatica.com; l_apim2apic_migration_support@informatica.com; IT_DBAS <it_dbas@ukg.com>; Inderjeet Singh <inderjeet.singh@ukg.com>; ITSS Application Integration <ITSSApplicationIntegration@ukg.com>; IT_DBAS <it_dbas@ukg.com>
 Subject: Case 04859705 P2 API manager to API center migration update
 
-**Status:** Solution
-
 **Closing Notes:**
 <ul><li>It was advised to republish the process in the API Center.</li><li>After republishing, the issue with the 6th Resource path segment was resolved.</li><li>The customer is requested to validate other APIs and provide feedback.</li></ul>
 
 ---
 
-## 4868968 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI Schedule disabled API - 2025-08-07
+# CAI Schedule disabled API
+
+**Case Number:** 4868968
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-08-07
 
 **Description:**
 Hi team,
@@ -117,8 +137,6 @@ https://<Cloud Application Integration POD URL>/active-bpel/restadmin/scheduler/
 "inputDocument": null
 }
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>To disable a Cloud Application Integration (CAI) schedule using the REST API, it is necessary to provide the full schedule object in the PUT request body. This includes fields such as <code>scheduleId</code>, <code>name</code>, <code>runOptions</code>, <code>serviceName</code>, <code>ipdService</code>, <code>tenantContextId</code>, <code>enabled</code>, and any schedule timing details.</li><li>For detailed implementation steps, refer to <a href="https://docs.informatica.com/integration-cloud/application-integration/current-version/monitor/process-schedules/process-scheduler-rest-apis/update-schedule-api.html" target="_blank">Informatica Documentation</a>.</li><li>The case was closed at customer&#39;s request.</li></ul>
 <h2>References:</h2>
@@ -126,7 +144,15 @@ https://<Cloud Application Integration POD URL>/active-bpel/restadmin/scheduler/
 
 ---
 
-## 4867368 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI schedule process automatically disabled - 2025-08-04
+# CAI schedule process automatically disabled
+
+**Case Number:** 4867368
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-08-04
 
 **Description:**
 Hi Team,
@@ -136,40 +162,58 @@ In org 1PvDLigbbUMlt6GfKWsb4C , we have CAI process Process_SF_SaaSHR_Account_Or
 Thanks,
 Inderjeet Singh
 
-**Status:** Solution
-
 **Closing Notes:**
 <ul><li>It was confirmed that the preceding instance did not succeed, as evidenced by server-side logs showing a missing reply receiver exception.</li><li>Administrators are advised to investigate and resolve any underlying issues causing process failures before manually re-enabling schedules or restarting processes.</li></ul>
 
 ---
 
-## 4859705 - P3 - 1PvDLigbbUMlt6GfKWsb4C - API manager to API center migration update - 2025-07-18
+# API manager to API center migration update
+
+**Case Number:** 4859705
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-07-18
 
 **Description:**
 Hi Team,
 
 this is regarding API manager to API center migration .  API manager & API center both are in read only mode . Please let us know when migration will complete . In the notification ,it' has 2 hour window .
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The read-only mode for the API Center was disabled, allowing updates.</li><li>It was confirmed that post-migration, the API URLs would change and need updating in third-party applications.</li><li>The customer successfully updated their APIs following these changes.</li></ul>
 
 ---
 
-## 4857791 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Dependent Mapping Task Not Visible or Exported in CAI Process - 2025-07-15
+# Dependent Mapping Task Not Visible or Exported in CAI Process
+
+**Case Number:** 4857791
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-07-15
 
 **Description:**
 The mapping task is invoked from within the CAI process, but during export (with “Include Dependencies” enabled), the task does not appear in the export package and is also not visible in the expected dependency tree.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ul><li>The issue was resolved by reselecting the MCT and saving and publishing the process.</li><li>It is recommended to switch to the new UI to avoid potential problems in future exports.</li><li>Reselecting assets where dependencies are not displaying should resolve similar issues effectively.</li></ul>
 
 ---
 
-## 4852666 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI  Process went into Suspended state instead of Faulted - 2025-07-03
+# CAI  Process went into Suspended state instead of Faulted
+
+**Case Number:** 4852666
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-07-03
 
 **Description:**
 Hi Team,
@@ -185,8 +229,6 @@ We tried replicating this issue in Dev but there we could see process getting Fa
 
 Attaching Process Export too for your reference.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to redesign the process to avoid using Jump steps in the fault path.</li><li>Referenced documentation on restrictions related to Jump steps and examples for better design practices were provided.</li><li>Case is being soft closed since there has been no response from the customer.</li></ul>
 <h2>References:</h2>
@@ -194,7 +236,15 @@ Attaching Process Export too for your reference.
 
 ---
 
-## 4852423 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process failed to Publish Process_iHUB_D365_customerV3_Update_main - 2025-07-02
+# CAI process failed to Publish Process_iHUB_D365_customerV3_Update_main
+
+**Case Number:** 4852423
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-07-02
 
 **Description:**
 Org ID: kDoSzQdObwUf3aZWGFLyIC
@@ -204,26 +254,38 @@ Since I want to use the latest CAI process, I deleted the two old process and wh
 
 Process_iHUB_D365_customerV3_Update_main - Unable to match signature for Port Type {http://services.informatica.com/spi/2013/12/spi-process/}spiPortType and Operation null for Plan 1125148955500720128 with given parameters.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to select the IPD Process option while creating the schedule for processes developed using Cloud Application Integration Designer.</li><li>The issue was resolved by the customer by scheduling the process using IPD Process option</li></ul>
 
 ---
 
-## 4845747 - P3 - 1PvDLigbbUMlt6GfKWsb4C - We are having issues with a CAI Processes  in PRODUCTION stuck on a wait status - we're trying to understand the best way to clear the buffer for these CAI processes - 2025-06-18
+# We are having issues with a CAI Processes  in PRODUCTION stuck on a wait status - we're trying to understand the best way to clear the buffer for these CAI processes
+
+**Case Number:** 4845747
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-06-18
 
 **Description:**
 Informatica had a short outage last weekend and due to this, we have a Salesforce outbound message-triggered CAI process which was programmed to wait and retry under certain conditions...  we have it set to wait for 8 minutes whenever it calls a CDI taskflow and that taskflow is already running from an older CAI process.  The problem we have is that it is now waiting indefinitely and keeps on retrying.  We just want to somehow clear the cache/buffer of these CAI processes that are in wait state. We tried unpublishing and publishing the CAI process but that didn't work.  This CAI process runs in the cloud.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ul><li>It was advised for the customer to review and update the logic of their CAI process based on their requirements.</li><li>Discussion included stopping long-running processes from the Process Console if necessary.</li><li>The case is being soft closed due to no response from the customer.</li></ul>
 
 ---
 
-## 4842996 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Process server restart after public certificate import - 2025-06-13
+# Process server restart after public certificate import
+
+**Case Number:** 4842996
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-06-13
 
 **Description:**
 Hi Team,
@@ -232,8 +294,6 @@ After placing  3 party certificate in /infa1/infaagent/apps/process-engine/conf/
 
 Do we any other solution where we don't need restart the process server and certificate take effect
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised that restarting the process server is necessary for the recently added certificates to take effect, as per design.</li><li>A reference document was provided for further guidance: <a href="https://docs.informatica.com/cloud-common-services/administrator/current-version/secure-agent-services/process-server/configuring-public-certificates-and-private-keys-for-process-ser.html" target="_blank">Configuring Public Certificates and Private Keys for Process Server</a></li><li>The case was closed at the customer&#39;s request.</li></ul>
 <h2>References:</h2>
@@ -241,7 +301,15 @@ Do we any other solution where we don't need restart the process server and cert
 
 ---
 
-## 4833135 - P3 - 1PvDLigbbUMlt6GfKWsb4C - API Request failing - 2025-05-22
+# API Request failing
+
+**Case Number:** 4833135
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-05-22
 
 **Description:**
 Hi Team,
@@ -252,14 +320,20 @@ API request are failing  .Please call.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to enable &#39;Test on Borrow&#39; and &#39;Test On Idle&#39; with a validation query for both app connection and service connector.</li><li>The customer applied JVM tuning parameters on the process server, which initially caused startup issues. However, after setting specific JVM properties, the server restarted successfully.</li><li>The issue was resolved by applying these custom properties:</li><li>-XX:+UseG1GC</li><li>-XX:MaxGCPauseMillis=200</li><li>-XX:+ParallelRefProcEnabled</li><li>-XX:+UnlockExperimentalVMOptions</li><li>-XX:+AlwaysPreTouch</li><li>-XX:+DisableExplicitGC</li><li>-XX:+UseStringDeduplication</li><li>-Xms6g</li><li>-Xmx9g</li><li>The customer planned to apply these changes to another server and monitor performance.</li><li>We did not hear back so case is being soft closed .</li></ul>
 
 ---
 
-## 4827730 - P3 - 1PvDLigbbUMlt6GfKWsb4C - pap-infocloud2 process server issue - 2025-05-12
+# pap-infocloud2 process server issue
+
+**Case Number:** 4827730
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-05-12
 
 **Description:**
 Please call me +91-8105259235
@@ -275,8 +349,6 @@ We're unable to upon process server pap-infocloud2 . Please check.
    <message>The ActiveVOS Server is currently not running or still starting and so is unable to handle service requests.</message>
 </erro
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The issue was resolved by the customer manually restarting the process server.</li><li>To mitigate heavy heap consumption in XQuery expressions:<ul><li>Simplify and optimize queries by reducing nested operations, removing redundancies, and validating expressions for efficiency.</li><li>Adjust JVM Heap Configuration: Set appropriate memory allocation (e.g., increasing -Xmx) to provide more heap memory suitable for high workloads.</li></ul>
 </li></ul>
@@ -285,7 +357,15 @@ We're unable to upon process server pap-infocloud2 . Please check.
 
 ---
 
-## 4822467 - P2 - kDoSzQdObwUf3aZWGFLyIC - CAI processed failed with error  Suspended (Limit Exceeded) - 2025-04-29
+# CAI processed failed with error  Suspended (Limit Exceeded)
+
+**Case Number:** 4822467
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2025-04-29
 
 **Description:**
 I have CAI process to send the transaction details to a cloud application.
@@ -299,8 +379,6 @@ This is running on cloud,  executing this on local agent is my last option, we a
 
 Org ID: kDoSzQdObwUf3aZWGFLyIC
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The issue was resolved by the customer by moving the process to a local agent, where it worked fine.</li></ul>
 <h2>References:</h2>
@@ -308,7 +386,15 @@ Org ID: kDoSzQdObwUf3aZWGFLyIC
 
 ---
 
-## 4817144 - P3 - kDoSzQdObwUf3aZWGFLyIC - from Explore, CAI process staus invalid, but the process is valid - 2025-04-16
+# from Explore, CAI process staus invalid, but the process is valid
+
+**Case Number:** 4817144
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-04-16
 
 **Description:**
 Hi, with the new modern view we are experiencing many issues, my my development effort is 4 hours, but dealing with all informatica CAI product related issues taking 8 hours. 
@@ -331,14 +417,20 @@ Please let me know how can I find the reason for invalid process.
 
 I really appreciate someone from your product team can check these things.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to create a separate connection for the object and use an object filter to reduce the frequency of issues.</li><li>The customer was asked to implement this solution and monitor if it resolves their problem.</li></ul>
 
 ---
 
-## 4815159 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI process failing post upgrade - 2025-04-13
+# CAI process failing post upgrade
+
+**Case Number:** 4815159
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-04-13
 
 **Description:**
 Hi Team ,
@@ -353,8 +445,6 @@ Process id - 1096080495579885568
 
 Process log attached .
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The customer resolved the issue by republishing all processes.</li><li>It was advised to check if this issue recurs during future upgrades and to execute specific queries in PostgreSQL DB for further analysis if needed.</li></ul>
 <h2>References:</h2>
@@ -362,19 +452,33 @@ Process log attached .
 
 ---
 
-## 4813566 - P3 - kDoSzQdObwUf3aZWGFLyIC - Process Process_Schoox_Qualtrix_Integration  stuck in validation in progress state after opening it for a long time - 2025-04-09
+# Process Process_Schoox_Qualtrix_Integration  stuck in validation in progress state after opening it for a long time
+
+**Case Number:** 4813566
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-04-09
 
 **Description:**
 Process Process_Schoox_Qualtrix_Integration  stuck in validation in progress state after opening it for a long time. Please let us know the reason for this and how to resolve it.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ul><li>The issue was resolved without any action from customer side</li><li>It was requested to collect HAR log in case of the issue seen again in future by referring to KB https://knowledge.informatica.com/s/article/628183?language=en_US</li></ul>
 
 ---
 
-## 4810160 - P3 - 1PvDLigbbUMlt6GfKWsb4C - How to handle the time out exception in process - 2025-04-02
+# How to handle the time out exception in process
+
+**Case Number:** 4810160
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-04-02
 
 **Description:**
 if ( upper-case( $output.faultInfo[1]/code )= 'TIMEOUTEXCEPTION' )     then
@@ -393,8 +497,6 @@ else
 
 910000
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to use the tokenize function on the details ($output.faultInfo[1]/detail) and utilize the contains function to handle exceptions effectively.</li><li>Relevant links were provided for further guidance:</li><li>
 <ul><li><a href="https://knowledge.informatica.com/s/article/626217?language=en_US" target="_blank">Tokenize Function</a></li><li><a href="https://docs.informatica.com/integration-cloud/application-integration/current-version/process-developer/part-2--creating-and-modifying-processes/data-manipulation/using-the-expression-builder/string-functions/contains-string-string-.html" target="_blank">Contains Function</a></li></ul></li></ul>
@@ -402,7 +504,15 @@ else
 
 ---
 
-## 4809617 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI porcess Process_Schoox_Qualtrix_Integration not exporting the CAI connections - 2025-04-01
+# CAI porcess Process_Schoox_Qualtrix_Integration not exporting the CAI connections
+
+**Case Number:** 4809617
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-04-01
 
 **Description:**
 When I export this CAI process 'Process_Schoox_Qualtrix_Integration', it's not exporting the CAI service connector "SVCConn_Post_Qualtrics" and the app connector "AppConn-Post-Qualtrics".
@@ -415,26 +525,38 @@ I imported the prod code to dev, applied new code changes and tried export, but 
 
 This is going live on Thursday, I really appreciate your quick response on this. My teammate "Ravinder Singh" will provide you any details if need during IST.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The issue was resolved by reselecting and correctly linking the App Connection on all relevant steps in DEV.</li><li>A separate case (04813566) has been raised to address another issue related to a stuck process.</li></ul>
 
 ---
 
-## 4804243 - P3 - kDoSzQdObwUf3aZWGFLyIC - Error while publishing outdated cai process to change logging to verbose - 2025-03-21
+# Error while publishing outdated cai process to change logging to verbose
+
+**Case Number:** 4804243
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-03-21
 
 **Description:**
 Trying to set Advanced logging to Verbose or Normal in order to troubleshoot a faulting CAI Process.  However, when I do this, it fails to publish and gives the error message.  Once this happens, I am no longer able to publish this CAI process even after changing logging back to None.  I have to export a copy of the code from another environment and import into DEV to get a working copy.  However, since I am unable to change the logging, I cant troubleshoot this process.  Not sure if this has something to do with the Modern View UI setting which was recently changed.
-
-**Status:** Closed
 
 **Closing Notes:**
 Case is being soft closed since there has been no response from the customer.
 
 ---
 
-## 4801065 - P3 - kDoSzQdObwUf3aZWGFLyIC - Access Control - 2025-03-14
+# Access Control
+
+**Case Number:** 4801065
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-03-14
 
 **Description:**
 Hi, 
@@ -444,14 +566,20 @@ Also we have read only access in UAT org, but want to allow the users to Publish
 
 Please advice how can we achieve this.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>Users can manually unselect the connections during import to avoid overwriting.</li><li>To gain publish access, a user must have both update and run permissions as users with read-only access cannot publish or unpublish assets.</li><li>A feature request will be raised with the engineering team for future product releases to consider implementing an overwrite restriction feature and publishing access in read-only permission.</li></ul>
 
 ---
 
-## 4801049 - P3 - 1P2DhYcNZRfbIr1qDvuSkg - Salesforce Platform event not listening to evetns - 2025-03-14
+# Salesforce Platform event not listening to evetns
+
+**Case Number:** 4801049
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2025-03-14
 
 **Description:**
 UKG-SFConnection-PlatformEvent  we have this CAI connection in IICS UAT (org id: 1P2DhYcNZRfbIr1qDvuSkg) , it was working and at one stage it stopped working not sure when and why. 
@@ -460,14 +588,20 @@ we republished it, but still not processing the salesforce events.
 
 please advice the steps to make it working.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The customer updated the consumer key and secret from connected app to CAI connection.</li><li>After resetting the connected APP in Salesforce, IICS CAI started consuming data successfully.</li><li>The case was closed upon confirmation from the customer that this resolved their issue.</li></ul>
 
 ---
 
-## 4801001 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process failed to publish and failed to open - 2025-03-14
+# CAI process failed to publish and failed to open
+
+**Case Number:** 4801001
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-03-14
 
 **Description:**
 I working on some code changes on this process from past one week and I was able to make changes and publish until Thursday March 12. But when I made some changes yesterday (Thursday March13) and publishes , it failed to publish with the below error message. I tried several times, but no luck.
@@ -483,15 +617,21 @@ Is there any recent changes on CAI product?
 
 I really appreciate your quick response.
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue is resolved by reselecting the connections in the process, which restored its functionality.
 <h2>References:</h2><ul><li><a href="https://knowledge.informatica.com/s/article/628183?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/628183?language=en_US</a></li><li><a href="https://knowledge.informatica.com/s/article/000230105" target="_blank">https://knowledge.informatica.com/s/article/000230105</a></li></ul>
 
 ---
 
-## 4792260 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process failed to  publish - 2025-02-25
+# CAI process failed to  publish
+
+**Case Number:** 4792260
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-02-25
 
 **Description:**
 I have this process "sub_SaaSHR_InvoiceGenerator_Create"  in our Dev Org (kDoSzQdObwUf3aZWGFLyIC). I copied it from production, made some changes, trying to publish , but it failed to publish with this error 
@@ -503,14 +643,20 @@ Plan 'sub_SaaSHR_InvoiceGenerator_Create.pdd' is invalid and will not be deploye
 
 The process is valid, please advise how to publish this process.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to switch from Modern UI to Classic UI to identify and fix any broken links.</li><li>After switching, the customer identified and fixed the broken links.</li><li>The updated process was successfully published after these corrections.</li></ul>
 
 ---
 
-## 4786291 - P3 - 1PvDLigbbUMlt6GfKWsb4C - 504 Gateway Time-out - 2025-02-13
+# 504 Gateway Time-out
+
+**Case Number:** 4786291
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-02-13
 
 **Description:**
 Hi,
@@ -520,20 +666,24 @@ we have some exception framework and that sends notifications based on the API e
 
 Please help me to understand why the Error message changed in production.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to increase the &#39;Web Service Reply Timeout&#39; and &#39;Web Service Invoke Timeout&#39;.</li><li>The customer updated their code logic to handle different fault codes.</li><li>The issue with changing error messages remains unresolved as it requires further investigation with API logs.</li></ul>
 <h2>References:</h2><ul><li><a href="https://knowledge.informatica.com/s/article/610782?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/610782?language=en_US</a></li><li><a href="https://knowledge.informatica.com/s/article/000217252" target="_blank">https://knowledge.informatica.com/s/article/000217252</a></li></ul>
 
 ---
 
-## 4781296 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Azure service Bus events are not captured by IICS - 2025-02-04
+# Azure service Bus events are not captured by IICS
+
+**Case Number:** 4781296
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-02-04
 
 **Description:**
 CAI listener process is not triggered while the events are getting accumulated in the queue.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 14px; font-family: tahoma;">From our Internal analysis we can see that azure sent back the &quot;</span><strong style="font-size: 14px; font-family: tahoma;">Receiver emitted terminal completion</strong><span style="font-size: 14px; font-family: tahoma;">.&quot; hence we didn&#39;t retry. Thus the processing of messages was stopped. After republish the connection established back and started processing messages.</span>
@@ -541,7 +691,15 @@ CAI listener process is not triggered while the events are getting accumulated i
 
 ---
 
-## 4777703 - P2 - 1PvDLigbbUMlt6GfKWsb4C - API Request failing - 2025-01-28
+# API Request failing
+
+**Case Number:** 4777703
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2025-01-28
 
 **Description:**
 Hi Team,
@@ -552,8 +710,6 @@ API request are failing  .Please call.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 I&#39;m following up again on my suggestions/inquiries sent on 23 April, 2025, as I have not yet received a response. I also sent a subsequent follow-up on 2025-04-28 08:58:11+00:00.
 Could you please let me know if further assistance is required for this service request, or if the issue has already been resolved? Your feedback would be greatly appreciated.
@@ -562,7 +718,15 @@ Could you please let me know if further assistance is required for this service 
 
 ---
 
-## 4775794 - P3 - 5mSeGwC5wLNftiAWL1ddup - Throw step not faulting the Process - 2025-01-23
+# Throw step not faulting the Process
+
+**Case Number:** 4775794
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2025-01-23
 
 **Description:**
 One of Our CAI Process is not faulting on reaching the Throw step. This process listens to a server path & picks files for processing once present. If there is any error while processing the file, we move our flow to error path & try to fault the Process using 'Throw'. 
@@ -572,8 +736,6 @@ It was working fine earlier, not sure what started happening suddenly.
 Have attached the screenshot for refrence.
 Please reach out to karthik.vangala@ukg.com in EST time to connect & discuss this issue.
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>
 One of the CAI processes is not faulting upon reaching the Throw step. This process listens to a server path and picks files for processing. If an error occurs while processing, it moves to an error path and attempts to fault using &#39;Throw&#39;. However, the file remains in camelLock on the server and does not move to a separate folder as intended. The process must be stopped manually for the file to move.
@@ -582,7 +744,15 @@ One of the CAI processes is not faulting upon reaching the Throw step. This proc
 
 ---
 
-## 4771951 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Slow response in CAI process when using DAS connector - 2025-01-15
+# Slow response in CAI process when using DAS connector
+
+**Case Number:** 4771951
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-01-15
 
 **Description:**
 Hi Team,
@@ -590,15 +760,21 @@ We are facing slow response when we are using DAS connector to get the data from
 Process take around 1 min of time to get the 8K records with 115 columns. Same query which we are passing to DAS connector, runs in 10 seconds in database.
 Process name - Process_API_UKGPro_Get_Employees
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2><span style="font-size: 12.25px;">Slow response in CAI process when using DAS connector</span>
 <h2>Root Cause:</h2>Java heap space error due to insufficient JVM max heap size configuration.<h2>Resolution:</h2><ul><li>It was advised to increase the JVM max heap size from 3072M to 4096M.</li><li>After increasing the Java max heap size, performance improved significantly, reducing response time from approximately 1 minute and 30 seconds to around 45 seconds.</li><li>The customer confirmed that they are satisfied with this improvement for now and requested case closure.</li></ul><h2>References:</h2><ul><li><a href="https://knowledge.informatica.com/s/article/604635" target="_blank">https://knowledge.informatica.com/s/article/604635</a></li></ul>
 
 ---
 
-## 4769690 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Installing SSL certificate - 2025-01-09
+# Installing SSL certificate
+
+**Case Number:** 4769690
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-01-09
 
 **Description:**
 we have New App Integration which is connecting to a external cloud application using Rest API. the Application owner mentioned we have to install SSL certificate which they have provided.
@@ -608,20 +784,24 @@ we have many integrations and agent restart may impact them, so trying to find i
 
 We have a code deployment in progress, your quick response is really appreciated.
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2><span style="font-size: 11px;">Resolution:</span></h2><ul><li>It was advised that restarting the Process Server Service from the Informatica Org UI might help in removing the SSL certificate error.</li><li>If this did not work, it was suggested that a complete restart of the secure agent from its hosted server side would be necessary.</li><li>Additional options included stopping and starting the Process Server service from IICS UI or making a small update to Process Server settings (e.g., JVM heap values).</li><li>The issue was resolved by restarting the secure agent as confirmed by the customer.</li></ul><h2><span style="font-size: 11px;">References:</span></h2><ul><li><a href="https://knowledge.informatica.com/s/article/595629?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/595629?language=en_US</a></li></ul>
 
 ---
 
-## 4756783 - P3 - 5mSeGwC5wLNftiAWL1ddup - Data Exception Error when Inserting into SQL Table - 2024-12-04
+# Data Exception Error when Inserting into SQL Table
+
+**Case Number:** 4756783
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-12-04
 
 **Description:**
 We are getting this error in our CAI process while trying to insert records into our SQL database table. 
 After further digging, we were able to see the insert statement being executed and noticed Informatica is trying to insert into these 2 fields which we have already dropped from the table.  (We dropped and recreated the table without the 2 fields).  We re-published the CAI SQL connection and we no longer wee it in the metadata...we also do not have this in the CAI process code assignment for the create task.  Please let us know what we need to do to get informatica to use the most current metadata for this create call.  <aetgt:automatedStepRequest xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" xmlns:sf="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd"><sf:userId>informaticaobm@ukg.com.stest</sf:userId><sf:correlationId/><sf:serviceName>ConnIHUB-SRCSTGCreatePSA_SF_OPP_RESOURCEALLOCATIONService</sf:serviceName><sf:avosServiceName>ConnIHUB-SRCSTGCreatePSA_SF_OPP_RESOURCEALLOCATIONService</sf:avosServiceName><sf:processId>177003224</sf:processId><sf:stepId>l1p61xoi</sf:stepId><sf:hostContext xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:aetgt="http://schemas.informatica.com/spi/types/2013/12/spi-interface/" xmlns:type="http://schemas.informatica.com/spi/types/2013/12/spi-interface/"><sf:arg name="ObjectId">aB1Dl000000CrNkKAK</sf:arg><types11:arg xmlns:types11="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" name="OrganizationId">00D740000000Pa1EAE</types11:arg><types11:arg xmlns:types11="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" name="SessionId">00D740000000Pa1!AQ8AQIK2IFmBMp25otZ2MBd7O1p1AjxhjmGhYQQIuuAT.o8M5D_xliU9YCXrc5iyksmfa9oOY.WNx5L5HkNoEQf0NJMnaid6</types11:arg><types11:arg xmlns:types11="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" name="SessionURL">https://ukgsf--stest.sandbox.my.salesforce.com/services/Soap/c/54.0/00D740000000Pa1</types11:arg><types11:arg xmlns:types11="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" name="UserId">informaticaobm@ukg.com.stest</types11:arg><types11:arg xmlns:types11="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd" name="ExtraInfo">New Project</types11:arg><sf:arg name="INFA_DESIGN_GUID">0yrHllBkEJhb0g3gOVAtQT</sf:arg><sf:arg name="ObjectType">Conn-UKGSFPSAOBM-Salesforce:Resource_Allocation__c</sf:arg></sf:hostContext><sf:parameters><sf:parameter name="_createObjectType">ConnIHUB-SRCSTG:PSA_SF_OPP_RESOURCEALLOCATION</sf:parameter><sf:parameter name="SF_OPPQUOTE_RECORDID">10</sf:parameter><sf:parameter name="OPPORTUNITY_ID">006Dl00000Hj4zSIAR</sf:parameter><sf:parameter name="QUOTE_ID">aAVDl0000004HtrOAE</sf:parameter><sf:parameter name="RES_ALLOC_ID">aB1Dl000000CrNkKAK</sf:parameter><sf:parameter name="OPPORTUNITY_NAME">W-024990</sf:parameter><sf:parameter name="ROLE_NAME__C">Project Manager</sf:parameter><sf:parameter name="PART_NUMBER__C">9990118-PRO</sf:parameter><sf:parameter name="PROD_CATEGORY_SEGMENT4">PS</sf:parameter><sf:parameter name="CAFSL_CONTRACT_TYPE__C">FC</sf:parameter><sf:parameter name="TOTAL_QUANTITY__C">31.00</sf:parameter><sf:parameter name="ASSIGNMENT__C">PM Hours| |UKG Pro Timekeeping Hourly|PM|Not Applicable</sf:parameter><sf:parameter name="ASSIGNMENT__C_1">PM Hours</sf:parameter><sf:parameter name="ASSIGNMENT__C_2"> </sf:parameter><sf:parameter name="ASSIGNMENT__C_3">UKG Pro Timekeeping Hourly</sf:parameter><sf:parameter name="ASSIGNMENT__C_4">PM</sf:parameter><sf:parameter name="ASSIGNMENT__C_5">Not Applicable</sf:parameter><sf:parameter name="SERVICE_REQUEST_NUMBER"/><sf:parameter name="BILLABLE_QUANTITY__C">31</sf:parameter><sf:parameter name="CONTIGENCY_QUANTITY__C">0</sf:parameter><sf:parameter name="PROMOTION_QUANTITY__C">0</sf:parameter><sf:parameter name="CREATE_DATE">2024-12-03T09:45:59.652-05:00</sf:parameter></sf:parameters></aetgt:automatedStepRequest>
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -633,15 +813,21 @@ The metadata used by Informatica was not updated to reflect the changes made to 
 
 ---
 
-## 4752164 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI process with tracing Verbose executed on Cloud not showing any data in the process console - 2024-11-22
+# CAI process with tracing Verbose executed on Cloud not showing any data in the process console
+
+**Case Number:** 4752164
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-11-22
 
 **Description:**
 it seems Informatica released a new version couple of weeks back and we are seeing changes to the UI.
 After this release, the CAI process with Verbose tracing that runs on Cloud doesn't show any execution steps (green tick) and not showing the data.
 But the process executed on local agent shows them as expected.  
 We have some critical jobs that runs on last day of every month and we need this fixed to support the month end production issues.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -655,15 +841,21 @@ Changes at the product level after the November Informatica release affected how
 
 ---
 
-## 4742826 - P3 - kDoSzQdObwUf3aZWGFLyIC - OData connector  Could not find the requested connector plugin b93e0491-8bb5-41a0-ba60-50cfb4102180. - 2024-11-04
+# OData connector  Could not find the requested connector plugin b93e0491-8bb5-41a0-ba60-50cfb4102180.
+
+**Case Number:** 4742826
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-11-04
 
 **Description:**
 I have a "OData-Enabled" SQL server connection "employees-sys". I have created a Odata connection "AppConn-oData-Raj-POC" with the ServiceRootUri as the URL from the connection "employees-sys". but while testing/publishing I am getting this error "Could not find the requested connector plugin b93e0491-8bb5-41a0-ba60-50cfb4102180."
 
 From the below Infa KB article, I have checked in my Dev org JDBC_IC is already enabled.
 https://knowledge.informatica.com/s/article/000174974?language=en_US
-
-**Status:** Closed
 
 **Closing Notes:**
 This case is marked for soft closure. Please reopen it if you get further queries in future.
@@ -673,7 +865,15 @@ This case is marked for soft closure. Please reopen it if you get further querie
 
 ---
 
-## 4740128 - P3 - kDoSzQdObwUf3aZWGFLyIC - Azure Service Bus New Connector Issue - 2024-10-28
+# Azure Service Bus New Connector Issue
+
+**Case Number:** 4740128
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-10-28
 
 **Description:**
 Hi Team, 
@@ -687,21 +887,25 @@ it is Published under Integrations\Connections
 
 Attached Error screenshot
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>The customer faced issues connecting to the Azure Service Bus queue using the latest connector in AI, receiving a misleading error message: &#39;java.net.UnknownHostException: Dynamics-S-TEST&#39;. Additionally, they encountered an issue where messages sent in JSON format from Azure were being received in XML format.<h2>Resolution:</h2><ul><li>It was advised to use the fully qualified hostname (e.g., namespace.servicebus.windows.net) instead of the short hostname to resolve connection issues.</li><li>For converting XML data back to JSON, it was suggested to use the <strong><em>util:toJSON()</em></strong> xquery function. A reference link to a Knowledge Base article (<a href="https://knowledge.informatica.com/s/article/540893?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/540893?language=en_US</a>) was provided for further guidance.</li></ul>
 
 ---
 
-## 4734334 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI schedule process disabled after upgrade - 2024-10-16
+# CAI schedule process disabled after upgrade
+
+**Case Number:** 4734334
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-10-16
 
 **Description:**
 process scheduled on the agent was automatically disabled after the upgrade, and when I tried to enable it, I received the following error. Resolved after republishing. 
 
 Could you check RCA.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -715,7 +919,15 @@ Outage from the Informatica side while triggering a process and UI issues.
 
 ---
 
-## 4734299 - P3 - 1PvDLigbbUMlt6GfKWsb4C - LMS event process didn't trigger after upgrade - 2024-10-16
+# LMS event process didn't trigger after upgrade
+
+**Case Number:** 4734299
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-10-16
 
 **Description:**
 Hi Team,
@@ -734,8 +946,6 @@ Attaching log .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>
 The Salesforce event process did not trigger after an upgrade. Despite platform events being received, the CAI process stopped triggering. The issue began on 2024-10-13 and was reported by business users on October 16, 2024.
@@ -746,7 +956,15 @@ An outage from the Informatica side while triggering a process and UI issues.
 
 ---
 
-## 4734151 - P3 - kDoSzQdObwUf3aZWGFLyIC - Passing input parameters in the cai process without creating respective input field names - 2024-10-16
+# Passing input parameters in the cai process without creating respective input field names
+
+**Case Number:** 4734151
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-10-16
 
 **Description:**
 Hi Team,
@@ -759,8 +977,6 @@ Org ID : kDoSzQdObwUf3aZWGFLyIC
 Location : Integrations\HRMS
 Process name : Process_API_UKGPro_Get_Employees
 
-**Status:** Closed
-
 **Closing Notes:**
 The API center one is possible only for APIs that support such custom query parameters. However, I am sorry to inform that CAI does not support such query parameters.
 I have raised a feature request:<strong><em> ICAI-47848</em></strong> for this. Requested feature would be decided and implemented in one of the future releases by Product Management and R&amp;D teams, depending on the complexity and effort involved.
@@ -768,7 +984,15 @@ You can track bugs/enhancements on the Informatica support site at <a 
 
 ---
 
-## 4732982 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Sub-process failing with error "The server sent HTTP status code 404: at" - 2024-10-14
+# Sub-process failing with error "The server sent HTTP status code 404: at"
+
+**Case Number:** 4732982
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-10-14
 
 **Description:**
 After Process server restart in IDMC upgrade process with sub process failing with below error . I checked the sub-process and it's published .Could you please check
@@ -783,14 +1007,20 @@ SubProcess_PSA_SF_SR_Repeat_Resource_Openair_Objects
 
 Error Calling OpenAir API for RR: com.sun.xml.ws.client.ClientTransportExceptionThe server sent HTTP status code 404: com.sun.xml.ws.client.ClientTransportException: The server sent HTTP status code 404: at org.activebpel.rt.metro.tube.AeHttpTransportTube.isFaultResponse(AeHttpTransportTube.java:828) at org.activebpel.rt.metro.tube.AeHttpTransportTube.process(AeHttpTransportTube.java:232) at org.activebpel.rt.metro.tube.AeHttpTransportTube.processRequest(AeHttpTransportTube.java:175) at com.sun.xml.ws.transport.DeferredTransportPipe.processRequest(DeferredTransportPipe.java:116) at com.sun.xml.ws.api.pipe.Fiber.__doRun(Fiber.java:598) at com.sun.xml.ws.api.pipe.Fiber._doRun(Fiber.java:557) at com.sun.xml.ws.api.pipe.Fiber.doRun(Fiber.java:542) at com.sun.xml.ws.api.pipe.Fiber.runSync(Fiber.java:439) at com.sun.xml.ws.api.pipe.helper.AbstractTubeImpl.process(AbstractTubeImpl.java:112) at
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>Sub-processes failing with error &#39;The server sent HTTP status code 404&#39; after Process server restart in IDMC upgrade process. Specific sub-processes affected include Subprocess_PSA_SR_iHUB_TRGSTG_OpenAir_ResourceQueue_Insert, Subprocess_PSA_SR_iHUB_TRGSTG_OpenAir_ResourceSearch_Update, and SubProcess_PSA_SF_SR_Repeat_Resource_Openair_Objects. Additionally, the process Process_Employees_Everbridge_DataSync failed with error &#39;Partner link with name &#39;ProcessConsumer&#39; and id &#39;26&#39; is missing a partner link type.&#39;<h2>Resolution:</h2><ul><li>It was advised to republish the processes which resolved some of the issues.</li><li>The issue has been identified as a bug (ICAI-47938) and will be fixed in a future release.</li><li>The customer can track the bug via Informatica&#39;s network portal using this <a href="https://network.informatica.com/s/ideadetail?id=087VM000001AGkaYAG" target="_blank">link</a>.</li><li>Case is being soft closed since there has been no response from the customer.</li></ul><h2>References:</h2><ul><li><a href="https://knowledge.informatica.com/s/article/515132?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/515132?language=en_U</a>S</li></ul>
 
 ---
 
-## 4732955 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able to open Application integration - 2024-10-14
+# Not able to open Application integration
+
+**Case Number:** 4732955
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-10-14
 
 **Description:**
 Hi Team ,
@@ -799,8 +1029,6 @@ While opening CAI , we're getting below error .Please check.
 
 Error executing expression (sff:getCachedResource("AeEntityListDiscovery", $entitySearchParameters)/types1:entityDiscoveryResponse). Reason: Java heap space
 
-**Status:** Closed
-
 **Closing Notes:**
 Problem Statement:Customer was unable to open the Application Integration (CAI) and encountered an error: &#39;Error executing expression (sff:getCachedResource(&quot;AeEntityListDiscovery&quot;, $entitySearchParameters)/types1:entityDiscoveryResponse). Reason: Java heap space&#39;. Additionally, they faced issues terminating long-running and suspended processes in their production Org.
 Resolution:The issue with opening CAI was identified and reported to the engineering team. Switching to the modern view allowed processes to be opened but failed during publishing.Resources on the pod were increased as per engineering team&#39;s update.Terminate REST API and Activevos console methods were attempted but did not resolve the issue.Processes were eventually cleared from the backend by internal teams.
@@ -808,21 +1036,35 @@ References:<a href="https://knowledge.informatica.com/s/article/000206991?langua
 
 ---
 
-## 4731551 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Azure Service Bus Connection not working - 2024-10-09
+# Azure Service Bus Connection not working
+
+**Case Number:** 4731551
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-10-09
 
 **Description:**
 In Cloud Application Integration (CAI), when attempting to establish a connection using the AMQP connector to Azure Service Bus, the following error is displayed:
 
 We checked the solution from Knowledge base for this issue, But, it's still not working
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Resolution:</h2><ul><li>It was advised to verify if all prerequisites mentioned in this <a href="https://knowledge.informatica.com/s/article/HOW-TO-Create-AMQP-connection-for-Azure-Service-Bus-in-Application-Integration?language=en_US" target="_blank">KB Article</a> are met.</li></ul>Case is being soft closed since there has been no response from the customer.<h2>References:</h2><ul><li><a href="https://knowledge.informatica.com/s/article/HOW-TO-Create-AMQP-connection-for-Azure-Service-Bus-in-Application-Integration?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/HOW-TO-Create-AMQP-connection-for-Azure-Service-Bus-in-Application-Integration?language=en_US</a></li></ul>
 
 ---
 
-## 4723816 - P3 - 1P2DhYcNZRfbIr1qDvuSkg - Cloud Application Integration Server certificate for US East 4 - 2024-09-24
+# Cloud Application Integration Server certificate for US East 4
+
+**Case Number:** 4723816
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2024-09-24
 
 **Description:**
 Hi Team,
@@ -840,8 +1082,6 @@ One of our service is exposed through Cloud Application integration so just want
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>
 A customer has raised concerns regarding potential modifications to the Cloud Application Integration Server certificate for US East 4 due to recent SSL updates. They are uncertain whether these changes would affect their services that are exposed via Cloud Application Integration.
@@ -854,7 +1094,15 @@ N/A
 
 ---
 
-## 4722059 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Upcoming Database Maintenance with Downtime for all services on NA West 1, NA East 2, US West 3, US East 4, US West 5, US East 6 and CDGC AWS US Pods - 2024-09-19
+# Upcoming Database Maintenance with Downtime for all services on NA West 1, NA East 2, US West 3, US East 4, US West 5, US East 6 and CDGC AWS US Pods
+
+**Case Number:** 4722059
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-09-19
 
 **Description:**
 Hello support team,
@@ -875,8 +1123,6 @@ Thank you,
 Regards
 Raj
 
-**Status:** Closed
-
 **Closing Notes:**
 Please find below response to your queries.<ol><li><span style="font-size: 14px;">we have a SF connection in CAI, that is listening to Salesforce platform events, please advise what is the best way of handling this for upcoming IICS downtime. Can we leave that as it? or do we have to disable the listener? and enable it after the maintenance or any other action?: [GCS]: As a best practice you can stop the source events under Application Integration Console-&gt;Connections tab. Refer to below screenshot. After the maintenance you can start it</span></li><li><span style="font-size: 14px;">Also, we have many CAI scheduled jobs, that runs on IICS Cloud and local agent, do we have to disable them?: [GCS]: As a best practice you can disable the schedules</span></li><li><span style="font-size: 14px;">CDI scheduled job, can we leave them as it or set blackout period?: [GCS]: Configure black out period</span></li><li><span style="font-size: 14px;">we have some external applications calling IICS CAI endpoint, if the IICS endpoint is being called during the downtime, what error message the calling application will receive?: [GCS]: You should get a error message with 503 or 500 series http status code</span></li></ol><img src="/servlet/rtaImage?eid=500VM00000KDEPt&amp;feoid=00N3f000000Jhqg&amp;refid=0EMVM00000AZ97V"></img>
 You can refer to KB <a href="https://knowledge.informatica.com/s/article/HOW-TO-Manually-restart-the-executi?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/HOW-TO-Manually-restart-the-executi?language=en_US</a> to replay platform event from specific replayid.
@@ -884,7 +1130,15 @@ You can refer to KB <a href="https://knowledge.informatica.com/s/article/HO
 
 ---
 
-## 4710613 - P2 - kDoSzQdObwUf3aZWGFLyIC - CAI DAS connector failed intermittently (SQLSTATE_08S01: Connection reset) - 2024-08-27
+# CAI DAS connector failed intermittently (SQLSTATE_08S01: Connection reset)
+
+**Case Number:** 4710613
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-08-27
 
 **Description:**
 Hi Team,
@@ -892,14 +1146,20 @@ Hi Team,
 We are using SC_Conn_IHUB DAS service connection in CAI to connect SQL Server and observed that it is failing intermittently in between throwing SQLSTATE_08S01: Connection reset error message. 
 We checked with our DBAs and there is no issues at the DB end. Requesting your help with this issue? Kindly schedule a call in IST timezone.
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>A customer has brought to our attention an inconsistent behavior with their Cloud Application Integration (CAI) DAS connector. The connection to the SQL Server via the SC_Conn_IHUB DAS service was unexpectedly terminating midway through, displaying the error message &quot;Connection reset&quot;. Despite confirmations from the Database Administrators that there were no issues on their side, the problem persisted.<h2>Root Cause:</h2>Upon investigation, we found that the root cause of this issue was related to the configuration settings of the connection pool. Specifically, the initial connection pool size and max active connections parameters were not optimized correctly. This led to occasional disconnections during the execution process.<h2>Resolution:</h2>We have configured the SQL Validation query and enabled test on borrow to Yes. This will not allow the issue to reoccur.
 
 ---
 
-## 4708533 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI process sub_SaaSHR_IHUB_Orderline_Update_Success failing in production - 2024-08-21
+# CAI process sub_SaaSHR_IHUB_Orderline_Update_Success failing in production
+
+**Case Number:** 4708533
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-08-21
 
 **Description:**
 sub_SaaSHR_IHUB_Orderline_Update_Success  This CAI process is started failing in production recently. It's not failing always, and here is my observation.
@@ -936,8 +1196,6 @@ The job is failing in production, production org id is: 1PvDLigbbUMlt6GfKWsb4C
 
 I have attached the code and the failed instance with the data and the success instance with the data.
 
-**Status:** Closed
-
 **Closing Notes:**
 This case is marked for soft closure to avoid inactivity. Please reopen the case if you get more queries on it in future. I will work on it from the point we have left off.
 <strong><u>Analysis:</u></strong>Please provide below information to analyze further<ol><li style="text-align: justify;">Process execution log of the faulted process instance using KB <a href="https://knowledge.informatica.com/s/article/497350?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/497350?language=en_US</a></li><li style="text-align: justify;">Process execution log of a successful process instance</li><li style="text-align: justify;">Temp, input, and output variable data for the faulted instance and a successful run instance of the process with same or similar input data. Refer to KB <a href="https://knowledge.informatica.com/s/article/000221721" target="_blank">https://knowledge.informatica.com/s/article/000221721</a></li><li style="text-align: justify;">Export of the process sub_SaaSHR_IHUB_Orderline_Update_Success</li></ol>
@@ -945,7 +1203,15 @@ This case is marked for soft closure to avoid inactivity. Please reopen the case
 
 ---
 
-## 4706477 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process validation taking long time when I add or remove temp variables - 2024-08-16
+# CAI process validation taking long time when I add or remove temp variables
+
+**Case Number:** 4706477
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-08-16
 
 **Description:**
 ProcessName: SFDCtoFalconOrderPublisherProcess
@@ -958,14 +1224,20 @@ Is there a way I can stop this auto validation? or a better way of removing un-u
 ORG ID: kDoSzQdObwUf3aZWGFLyIC
 Process name: SubProcess_Salesforce_LMS_DataMigration
 
-**Status:** Closed
-
 **Closing Notes:**
 The process opened successful without any issue on my side using the support user. Which isolate the issue being resource crunch on your computer. Please try to open the process with sufficient resource (CPU, Memory) availability to confirm the same.
 
 ---
 
-## 4704666 - P3 - 5mSeGwC5wLNftiAWL1ddup - Salesforce CAI connection publish failing - 2024-08-13
+# Salesforce CAI connection publish failing
+
+**Case Number:** 4704666
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-08-13
 
 **Description:**
 Hi Team,
@@ -977,8 +1249,6 @@ We have a salesforce CAI connection KronosSFConnection .Publish process is faili
  Additional Details - SQL State: 'XX002' and Vendor Code: '0' 
 
  Additional Details - SQL State: 'XX002' and Vendor Code: '0'
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -992,7 +1262,15 @@ N/A
 
 ---
 
-## 4700356 - P2 - kDoSzQdObwUf3aZWGFLyIC - Odata filter not working in Application integration - 2024-08-02
+# Odata filter not working in Application integration
+
+**Case Number:** 4700356
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-08-02
 
 **Description:**
 Odata filter is not working in application integration.
@@ -1001,14 +1279,20 @@ Service connector path - Integrations/Connections/SCD365FO
 
 Action - GetBuzoneInvoices
 
-**Status:** Closed
-
 **Closing Notes:**
 The Space in the query parameter value was causing the issue. Replacing it by URL encoded value %20 has resolved the issue.
 
 ---
 
-## 4698591 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process validation taking long time when I add or remove temp variables - 2024-07-30
+# CAI process validation taking long time when I add or remove temp variables
+
+**Case Number:** 4698591
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-07-30
 
 **Description:**
 I have a CAI process with lots of temp fields, I am trying to remove all un-used temp fields, I have to remove this one by one and every field I remove  the process is getting validated , on top shows "Validation in progress" it take 10-30 seconds, just to delete the temp fields I have to spend hours, which is a very bad user experience.  
@@ -1019,14 +1303,20 @@ Is there a way I can stop this auto validation? or a better way of removing un-u
 ORG ID: kDoSzQdObwUf3aZWGFLyIC
 Process name: SubProcess_Salesforce_LMS_DataMigration
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li>The issue with mapping opening as invalid intermittently was resolved by removing cache</li><li>You can refer to KB <a href="https://knowledge.informatica.com/s/article/000228444?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000228444?language=en_US</a></li><li>You can also refer to KB <a href="https://knowledge.informatica.com/s/article/000207632?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000207632?language=en_US</a></li><li>If you still face issue you can collect HAR log using KB <a href="https://knowledge.informatica.com/s/article/628183?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/628183?language=en_US</a> to analyze further</li></ol>
 
 ---
 
-## 4690041 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS CAI process fails during Bulk Salesforce OBM calls - 2024-07-12
+# IICS CAI process fails during Bulk Salesforce OBM calls
+
+**Case Number:** 4690041
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-07-12
 
 **Description:**
 We have a IICS CAI process which is called via Salesforce outbound messages. This process called from  a custom queue created in Salesforce. When a record is created in the queue, it calls the CAI process.
@@ -1034,15 +1324,21 @@ We have a IICS CAI process which is called via Salesforce outbound messages. Thi
 We have observed that whenever we try to process records in bulk some of the instances of process fails with error "AeAgentTunnelHttpException". Due to this some of the records are not getting processed.
 CAI process name: Process_Shared_SFIntegrationQueueOBM_MainProcess
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 16px; font-family: tahoma;">Our Internal team has opened a Bug ICAI-46948 to resolve this, Please check and reopen the case if issue persists</span><h2>
 </h2>
 
 ---
 
-## 4678742 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI process processing morethan 100 records from database - 2024-06-18
+# CAI process processing morethan 100 records from database
+
+**Case Number:** 4678742
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-06-18
 
 **Description:**
 Process name: sub_SaaSHR_InvoiceGeneratoritems_Create
@@ -1055,14 +1351,20 @@ we are suspecting CAI is sending the records from 101 thru 113 as second batch.
 This CAI process runs on Cloud, is there any settings on CAI process  to process all these 113 in the same batch?
 I know by default CAI reads first 100 records only,  but in my case it's reading all the records, but sending them in two batches.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li style="text-align: justify;">Based on analysis of advance view Activity Execution Limit exceeded error message was seen</li><li style="text-align: justify;">So, it was concluded that the no of records mismatch between source and destination was due to this limit</li><li style="text-align: justify;">You can refer to KBs <a href="https://knowledge.informatica.com/s/article/000217382?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000217382?language=en_US</a> and <a href="https://knowledge.informatica.com/s/article/512333?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/512333?language=en_US</a> to resolve this issue</li></ol>
 
 ---
 
-## 4674119 - P3 - kDoSzQdObwUf3aZWGFLyIC - Enable Microsoft Azure Blob Storage Type C connector - 2024-06-07
+# Enable Microsoft Azure Blob Storage Type C connector
+
+**Case Number:** 4674119
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-06-07
 
 **Description:**
 Please enable Microsoft Azure Blob Storage Type C connector for UKG in Dev Org.
@@ -1070,14 +1372,20 @@ DEV- kDoSzQdObwUf3aZWGFLyIC
 
 Type C connector / endpoints are covered by the Org license.
 
-**Status:** Closed
-
 **Closing Notes:**
 The Microsoft Azure Blob Storage connector has been provisioned on the org <span style="font-size: 14px;">kDoSzQdObwUf3aZWGFLyIC.</span>
 
 ---
 
-## 4669495 - P2 - kDoSzQdObwUf3aZWGFLyIC - CAI is very slow - 2024-05-29
+# CAI is very slow
+
+**Case Number:** 4669495
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-05-29
 
 **Description:**
 Org ID: kDoSzQdObwUf3aZWGFLyIC
@@ -1086,14 +1394,20 @@ CAI process in IICS Dev is very slow. I am working on a POC, created a small pro
 
 process name: Process_POC_FileMovetoSF
 
-**Status:** Closed
-
 **Closing Notes:**
 The customer confirmed that the issue is not occurring now
 
 ---
 
-## 4664250 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Process failed throwing "missingReply" Error message in CAI - 2024-05-17
+# Process failed throwing "missingReply" Error message in CAI
+
+**Case Number:** 4664250
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-05-17
 
 **Description:**
 Received "missingReply" Error message at the last step of a particular CAI process named as Subprocess_Post_User_Update_Schoox.
@@ -1107,15 +1421,21 @@ Article link: https://knowledge.informatica.com/s/article/000138521?language=en_
 
 But this is not the case here.
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Resolution:</h2><span style="font-size: 16px;">We should not use the jump step in the fault path. If we want to handle the fault scenario, we must merge the fault path to the main path and use the jump step.</span>
 <h2>References:</h2><ul><li><a href="https://docs.informatica.com/integration-cloud/application-integration/current-version/design/designing_processes/adding_process_steps/jump_step.html" target="_blank">https://docs.informatica.com/integration-cloud/application-integration/current-version/design/designing_processes/adding_process_steps/jump_step.html</a></li><li><a href="https://knowledge.informatica.com/s/article/000138521?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000138521?language=en_US</a></li></ul>
 
 ---
 
-## 4656102 - P3 - kDoSzQdObwUf3aZWGFLyIC - Using other IDPs while configuring OAuth in IICS Process. - 2024-05-01
+# Using other IDPs while configuring OAuth in IICS Process.
+
+**Case Number:** 4656102
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-05-01
 
 **Description:**
 Hi,
@@ -1126,15 +1446,21 @@ We are unable to find how we can achieve that.
 
 Is there a way to use other IDPs instead of the in-built IDP for Token creation while configuring OAuth Authentication method for IICS processes? & How can we do that?
 
-**Status:** Closed
-
 **Closing Notes:**
 This case is marked for soft closure to avoid inactivity. Please reopen the case if you get more queries on it in future. I will work on it from the point we have left off.
 <strong><u>Analysis:</u></strong>Custom Oauth provider is not supported in API Manager
 
 ---
 
-## 4635612 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Service Connector (App connection) when tested, is able to connect to Vendor Rest API endpoint and able to pull the data, but failing when called from a AI process. - 2024-03-19
+# Service Connector (App connection) when tested, is able to connect to Vendor Rest API endpoint and able to pull the data, but failing when called from a AI process.
+
+**Case Number:** 4635612
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-03-19
 
 **Description:**
 The service Connector SC_SimpleLegal_TokenAuth ( App Connection - AppConn-SimpleLegal-TokenAuth) when tested, is able to connect to Vendor Rest API endpoint and able to pull the data, but failing when called from an AI process "Process-SimpeLegal-GetAllApprovedInvoices".
@@ -1151,14 +1477,20 @@ Code : HTTP_500
 
 Reason : SSL error when delivering request targeted for URI: https://app.simplelegal.com/api/v1/invoices/
 
-**Status:** Closed
-
 **Closing Notes:**
 This issue is fixed from your side.
 
 ---
 
-## 4616581 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Advanced taskflow rest API response difference - 2024-02-09
+# Advanced taskflow rest API response difference
+
+**Case Number:** 4616581
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-02-09
 
 **Description:**
 Hi Team,
@@ -1176,14 +1508,20 @@ Please check and let us know the issue .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">The issue is while converting the JSON response from status api to XML, it is rounding off the last 2 digits of the runid. We have raised a bug for this </span><a href="https://infajira.informatica.com/browse/ICAI-42967" target="_blank" style="font-size: 14px;">ICAI-42967</a>. Workaround provided to customer..
 
 ---
 
-## 4615801 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI schedule process not starting process - 2024-02-08
+# CAI schedule process not starting process
+
+**Case Number:** 4615801
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-02-08
 
 **Description:**
 CAI schedule no able to trigger the process . Please call me +91-8105259235
@@ -1191,8 +1529,6 @@ CAI schedule no able to trigger the process . Please call me +91-8105259235
 
 00:42:03.919	Info	System	Engine	pap-infocloud1.us.kronos.com	Scheduled execution for 'Sch_OEBSToBuzoneInvoiceProcess ' [id=102] not able to acquire lock. Tenant '$public', last process 51332103.
 2024/02/08 00:42:03.919	Info	System	Engine	pap-infocloud1.us.kronos.com	Scheduled execution for 'Sch_OEBSToBuzoneInvoiceProcess ' [id=102] completed. Tenant '$public', last process 51332103, deadline '2/7/24 7:57 PM', endDate 'null'.
-
-**Status:** Closed
 
 **Closing Notes:**
 Problem Statement: The user reported an issue with the CAI schedule process not starting. The process was unable to acquire a lock and the scheduled execution for &#39;Sch_OEBSToBuzoneInvoiceProcess&#39; [id=102] was not completed. The user also reported errors in the Catalina log and the agentcore.
@@ -1202,7 +1538,15 @@ Closing this case since we did not hear back from you, for any further queries o
 
 ---
 
-## 4612207 - P2 - kDoSzQdObwUf3aZWGFLyIC - SQL server supports - 2024-02-01
+# SQL server supports
+
+**Case Number:** 4612207
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-02-01
 
 **Description:**
 Hi Team,
@@ -1212,14 +1556,20 @@ We're planning to upgrade MS SQL server to 2017 or 2019 ,or 2022 version  .Pleas
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 ﻿SQL Server 2016,2017,2019 are supported.
 
 ---
 
-## 4611427 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Secure agent postgres database user password issue - 2024-01-31
+# Secure agent postgres database user password issue
+
+**Case Number:** 4611427
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-01-31
 
 **Description:**
 Hi Team,
@@ -1235,8 +1585,6 @@ Please let us know how can reset default password again .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Below are the steps to 
 
@@ -1245,7 +1593,15 @@ Below are the steps to
 
 ---
 
-## 4609839 - P2 - 1PvDLigbbUMlt6GfKWsb4C - CAI activity execution instance is not opening - 2024-01-27
+# CAI activity execution instance is not opening
+
+**Case Number:** 4609839
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-01-27
 
 **Description:**
 We deployed a code to production 2 hours back and it's not working as expected, its picking the value from the service connector that are from Dev, from where the code was exported.
@@ -1255,14 +1611,20 @@ Our deployment will impact external customers and this is a high priority integr
 
 thank you
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue is fixed from our Ops end.
 
 ---
 
-## 4605718 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able to Publish message to RabbitMQ - 2024-01-18
+# Not able to Publish message to RabbitMQ
+
+**Case Number:** 4605718
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-01-18
 
 **Description:**
 Hi Team,
@@ -1274,8 +1636,6 @@ Can you please help us to know why we are getting this error. Is is because of i
 Also let us know the format of 'event' we need to send to RabbitMQ.
 Attached are the screenshot of service connector, the message event and error we are receiving
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">I see that the &lt;event&gt; and &lt;/event&gt; tags are now removed from the process.</span>
 <span style="font-size: 14px;">Did you make these changes recently?</span>
@@ -1285,7 +1645,15 @@ Attached are the screenshot of service connector, the message event and error we
 
 ---
 
-## 4603566 - P2 - kDoSzQdObwUf3aZWGFLyIC - Not able to pass nested object in the JSON input to Service Connector action in CAI - 2024-01-12
+# Not able to pass nested object in the JSON input to Service Connector action in CAI
+
+**Case Number:** 4603566
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-01-12
 
 **Description:**
 I have a CAI process which takes the below JSON payload :
@@ -1309,14 +1677,20 @@ I have a CAI process which takes the below JSON payload :
 I need the CAI process to pass the contents of "reqBody" as the body to an action in Service connector. Note that the contents of the reqBody can have different fields. I want to pass whatever is coming in the reqBody to the endpoint defined in ServiceConnector.
 The process is called Process1 (dev_sandbox/KV/Process1) is the name of the CAI process.
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 16px;">Is it possible for you to provide the temporary credentials for your ORG to troubleshoot the issue?</span><span style="font-size: 16px;">As we have not heard back from your side, we are soft closing this case. Please re-open within 30 days if you need any assistance in future.</span>
 
 ---
 
-## 4592900 - P3 - kDoSzQdObwUf3aZWGFLyIC - Service Connector unable to POST the data to D365 - 2023-12-13
+# Service Connector unable to POST the data to D365
+
+**Case Number:** 4592900
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-13
 
 **Description:**
 I am trying to send the batch updates to D365 cloud application. I have the attached payload, which works fine in POSTMAN, but failed with the error "Result  Failed. Binding body expression error.". 
@@ -1326,8 +1700,6 @@ Binding Type: Custom
 Payload is attached. 
 This is to update the multiple records in D365 using the batch request.
 Here is the Microsoft documentation for batch request:  https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/execute-batch-operations-using-web-api
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">I am marking this case for a soft closure as we have not heard back from you on this issue.</span>
@@ -1344,12 +1716,18 @@ Here is the Microsoft documentation for batch request:  https://learn.microsoft.
 
 ---
 
-## 4592822 - P3 - kDoSzQdObwUf3aZWGFLyIC - Application Integration API for monitoring and Splunk - 2023-12-13
+# Application Integration API for monitoring and Splunk
+
+**Case Number:** 4592822
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-13
 
 **Description:**
 Would like information on how monitoring can be done for Application Integration outside of the Application Integration Console. Are there APIs that can be used to access the monitoring information? Would like to be able to use api to process running and also failed processes. Is there a way to integrate monitor data from Application Integration with Splunk? Would like to learn about integration Splunk with IICS overall to improve monitoring capabilites.
-
-**Status:** Closed
 
 **Closing Notes:**
 Unfortunately, we don&#39;t have integration with Splunk or any BI tool.Please see Operational Insights on the IICS helps in getting the job stats.
@@ -1359,14 +1737,20 @@ Currently we don&#39;t have integration with Splunk for CAI
 
 ---
 
-## 4592803 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI process is not getting invoked from File Listener - 2023-12-13
+# CAI process is not getting invoked from File Listener
+
+**Case Number:** 4592803
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-12-13
 
 **Description:**
 We have a file listener that is monitoring a shared folder in the IICS agent server. It loads the file into file object (memory) and transfers the file to an Archive folder. 
 There is a CAI process that is configured to starts from the file listener, but we have noticed that the file listener is working fine, it is reading the file from the folder and moving it to the Archive folder, but the CAI process is not starting.
 It's a prod issue. we do not see any log which can provide the details of why the process is not starting.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">Thank you for joining the call today. Kindly find the summary of our discussion and the next steps listed below.</span><span style="font-size: 16px;"> </span><strong style="font-size: 16px;"><u>Attendees</u></strong>
@@ -1384,12 +1768,18 @@ It's a prod issue. we do not see any log which can provide the details of why th
 
 ---
 
-## 4589460 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Service Connector using basic authentication need upgrade - 2023-12-06
+# Service Connector using basic authentication need upgrade
+
+**Case Number:** 4589460
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-12-06
 
 **Description:**
 Due to security upgrade we have apply Basic Authentication to OAuth2
-
-**Status:** Closed
 
 **Closing Notes:**
 I see that you are invoking CAI APIs from the service connector. Currently, we dont have the OAuth2 authentication supported for these APIs.Only basic authentication is supported as of now.  
@@ -1397,7 +1787,15 @@ I see that you are invoking CAI APIs from the service connector. Currently, we d
 
 ---
 
-## 4589105 - P3 - 5mSeGwC5wLNftiAWL1ddup - unable to publish the connection - 2023-12-06
+# unable to publish the connection
+
+**Case Number:** 4589105
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-12-06
 
 **Description:**
 Hi Team,
@@ -1409,19 +1807,23 @@ The asset [Conn-UKGSFPSAOBM-Salesforce] was not published because of the followi
 
 Attaching log in case
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer has resolved the issue.
 
 ---
 
-## 4576167 - P3 - kDoSzQdObwUf3aZWGFLyIC - Create Process List in CAI - 2023-11-07
+# Create Process List in CAI
+
+**Case Number:** 4576167
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-11-07
 
 **Description:**
 We are creating a process that queries a SQL Server table and retrieves multiple records to use specific field data to then pass to another process. We want to iterate, or loop through, each execution id that is received from the SQL server table and run the subprocess for every entry in that list. We are having trouble getting the list to work properly in the SQL Server Service Connection in order to pass the list to the subprocess. Would like some help with resolving this issue. Would like to setup a call to review the current setup and make corrections to solve this.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ol><li style="text-align: justify;">Use the expression for SubmittedPackages output field of type Object List -&gt; row and value as {$Response//row}. Refer to below screenshot</li><li style="text-align: justify;">Unpublish the main process and then the sub-process</li><li style="text-align: justify;">Change Applies To value to row</li><li style="text-align: justify;">Delete the input field and create a temp field of type text</li><li style="text-align: justify;">Assign the value execution_id to the temp field and use this temp field in the subsequent steps in the process instead of the Input field. Refer to below screenshot</li></ol><img src="/servlet/rtaImage?eid=5006S00002LAOGD&amp;feoid=00N3f000000Jhqg&amp;refid=0EM6S000009VHIs"></img><img src="/servlet/rtaImage?eid=5006S00002LAOGD&amp;feoid=00N3f000000Jhqg&amp;refid=0EM6S000009VHJH"></img>
@@ -1429,7 +1831,15 @@ We are creating a process that queries a SQL Server table and retrieves multiple
 
 ---
 
-## 4576101 - P3 - kDoSzQdObwUf3aZWGFLyIC - Cannot find Knowledge Article and links from other documents broken - 2023-11-07
+# Cannot find Knowledge Article and links from other documents broken
+
+**Case Number:** 4576101
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-11-07
 
 **Description:**
 Hi,
@@ -1445,8 +1855,6 @@ Please provide the correct link to the KB article describing how to setup an ema
 Thanks,
 Anita
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">This should help you in setting up the email service and emails.</span>
 <span style="font-size: 14px;">Below is the article for reference of the document on alert service.</span>
@@ -1457,12 +1865,18 @@ Anita
 
 ---
 
-## 4575239 - P3 - kDoSzQdObwUf3aZWGFLyIC - AMQP Azure Service Bus Acknowledgement - 2023-11-06
+# AMQP Azure Service Bus Acknowledgement
+
+**Case Number:** 4575239
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-11-06
 
 **Description:**
 We are using an AMQP app connection in CAI to load queued messages from Azure Service Bus to SQL Server database table. We need to be able to control the Acknowledgement from AMQP connection back to the Azure Service Bus queue so that we can guarantee that the messages are loaded to SQL Server table and no messages are lost incase of bad inserts or any network issues. How can we control this acknowledgement so that the messages are not deleted from the queue until it is guaranteed that the message has been inserted into the SQL server table?
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 14px; font-family: verdana;">After further debugging and investigation we found below observations.</span><ol><li style="text-align: justify;"><span style="font-size: 14px; font-family: verdana;">When we send message to azure service with headers com.microsoft:schedule-message its not getting scheduled this happens on Azure service bus UI too. not only with our AMQP connector.</span></li><li style="text-align: justify;"><span style="font-size: 14px; font-family: verdana;">When we send message to azure service bus with headers com.microsoft:schedule-message and com.microsoft:server-timeout even this time also its not getting scheduled with our AMQP and azure service bus explorer.</span></li></ol><span style="font-size: 14px; font-family: verdana;">The way to send a scheduled message is to set broker properties not message properties. The headers we set on AMQP connection will go as message properties.</span><span style="font-size: 14px; font-family: verdana;">Though azure service bus documentation says we have to set these two properties to schedule a message its not completely true to amqp because the documentation also says below points</span><span style="font-size: 14px; font-family: verdana;"><img src="/servlet/rtaImage?eid=5006S00002L9wZN&amp;feoid=00N3f000000Jhqg&amp;refid=0EMVM000001OUsP"></img></span><span style="font-size: 14px; font-family: verdana;">Also under AMQP guide these schedule message properties comes under message annotations not under message properties.</span><span style="font-size: 14px; font-family: verdana;"><img src="/servlet/rtaImage?eid=5006S00002L9wZN&amp;feoid=00N3f000000Jhqg&amp;refid=0EMVM000001OUvd"></img></span><span style="font-size: 14px; font-family: verdana;">Due to the way azure service bus handles scheduling message with broker properties, the general AMQP we have doesn&#39;t schedule a message. This would be a feature request for us. Currently at this point we don&#39;t support scheduling message with azure service bus.</span>
@@ -1472,12 +1886,18 @@ We are using an AMQP app connection in CAI to load queued messages from Azure Se
 
 ---
 
-## 4572762 - P3 - kDoSzQdObwUf3aZWGFLyIC - AMQP Connector to Azure Service Bus - 2023-10-31
+# AMQP Connector to Azure Service Bus
+
+**Case Number:** 4572762
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-31
 
 **Description:**
 We are trying to make an application connection in Application Integration to Microsoft Azure Service Bus but are getting an unsuccessful connection when testing the connection properties. The app connection we are using is AMQP connection. The connection credentials pass validation when tested from Mulesoft, but when testing from IICS the connection is unsuccessful. Need assistance in getting this connection properly setup and validated.
-
-**Status:** Closed
 
 **Closing Notes:**
 <strong style="font-size: 16px;">Shared the following analysis/solution with the customer on this issue for the queries/raised:</strong>
@@ -1503,12 +1923,18 @@ We are trying to make an application connection in Application Integration to Mi
 
 ---
 
-## 4569330 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI Service Connector & Application Connection Questions - 2023-10-24
+# CAI Service Connector & Application Connection Questions
+
+**Case Number:** 4569330
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-24
 
 **Description:**
 We are building a few CAI processes that will facility many integrations for upload data from Oracle to Microsoft D365. We have built a service connector and application connection to handle all of the API functionality between IICS CAI, Azure Blob, and Microsoft D365. My question is if there are any performance constraints that need to be taken into consideration when building this type of integration? Meaning, should a service connector be limited to amount of Actions that is has, or should difference application connections be created for different processes? Should we consider the amount of integrations that will be call a single service connector and a single application connection? Or are these IICS CAI components build to scale and shouldn't get overloaded by the amount or Actions and then amount of time these connector are being called? Thank you in advance for your insights.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">I have checked internally with the team on this issue.</span>
@@ -1524,12 +1950,18 @@ We are building a few CAI processes that will facility many integrations for upl
 
 ---
 
-## 4568041 - P3 - kDoSzQdObwUf3aZWGFLyIC - Load File from Secure Agent using CAI - 2023-10-20
+# Load File from Secure Agent using CAI
+
+**Case Number:** 4568041
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-20
 
 **Description:**
 We have a data integration job that is creating a .zip file and loading it to the secure agent folder location. We want to pickup that .zip file from the secure agent using an application integration process and use it as an attachment when calling an Azure Blob API command. Need help and expertise on how this can be done from CAI. Any and all help is appreciated. Please let me know if you need additional information.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ol><li style="text-align: justify;">I have showed you how to use a file parser Source Event for a file app connection to read the zip file as attachment</li><li style="text-align: justify;">The process has been modified as an event driven process by using the file parse event source</li><li style="text-align: justify;">Appropriate modification has been made in other parts of the process to cater to the use case</li><li style="text-align: justify;">A sample run of the process has been successful</li></ol>
@@ -1537,7 +1969,15 @@ We have a data integration job that is creating a .zip file and loading it to th
 
 ---
 
-## 4566846 - P3 - kDoSzQdObwUf3aZWGFLyIC - Data Access Service Connector not working - 2023-10-18
+# Data Access Service Connector not working
+
+**Case Number:** 4566846
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-18
 
 **Description:**
 We setup a data access service connector to Microsoft SQL Server. Previously, when running the Test connection it was successful for the SQL Statement submitted and a response was returned with the correct Output values for each Output field. Upon adding additional Output fields and retesting the response it is now sending an error message in the SQL Response.
@@ -1546,14 +1986,20 @@ Please advise on why the response is no longer working. The current SQL response
 
 Error validating variable "bconnDef" cvc-complex-type.2.4.b: The content of element 'binding' is not complete. One of '{"http://schemas.informatica.com/socrates/data-services/2014/05/business-connector-model.xsd":sqlStatement}' is expected.
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue is resolved by customer. 
 
 ---
 
-## 4566131 - P3 - kDoSzQdObwUf3aZWGFLyIC - Service Connector for SQL Server Setup - 2023-10-17
+# Service Connector for SQL Server Setup
+
+**Case Number:** 4566131
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-17
 
 **Description:**
 Working on setting up a service connector in IICS Application Integration to connect to Microsoft SQL Server. I have gone through what documentation I can find but the test of the connection is not successful. 
@@ -1565,8 +2011,6 @@ What specific JAR file needs to be uploaded here? Any additional feedback or doc
 
 This is the documentation I have gone through: https://docs.informatica.com/integration-cloud/application-integration/current-version/design/designing-service-connectors/creating-a-data-access-service-connector.html
 
-**Status:** Closed
-
 **Closing Notes:**
 Please download the MS SQL JDBC jar from the Microsoft official site. the Jar should be java 8 compliant
 Reference - <a href="https://learn.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server-support-matrix?view=sql-server-ver16#java-and-jdbc-specification-support" target="_blank">https://learn.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server-support-matrix?view=sql-server-ver16#java-and-jdbc-specification-support</a>
@@ -1574,7 +2018,15 @@ Later, there was an issue related to login and that was resolved after providing
 
 ---
 
-## 4559765 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI is not reading data from Salesforce platform event - 2023-10-04
+# CAI is not reading data from Salesforce platform event
+
+**Case Number:** 4559765
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-10-04
 
 **Description:**
 Environment Production
@@ -1583,8 +2035,6 @@ Org ID: 1PvDLigbbUMlt6GfKWsb4C
 In our CAI production the CAI connection to listen to Salesforce platform event is not processing new events after 04-Oct-2023 00:05:54.320.
 hundreds of users are impacted, and we want to fix this ASAP. 
 I request a call back ASAP to timely address this issue.
-
-**Status:** Closed
 
 **Closing Notes:**
 The issue was due to failed reconnect request to salesforce platform event. Below is the log snippet that you have provided.
@@ -1602,7 +2052,15 @@ Note that the above jar file gets overridden when a new process-engine package i
 
 ---
 
-## 4555203 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Operational Insights >> Application Integration is not visible - 2023-09-25
+# Operational Insights >> Application Integration is not visible
+
+**Case Number:** 4555203
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2023-09-25
 
 **Description:**
 Hi All,
@@ -1617,14 +2075,20 @@ Thanks
 Mafiq Ali
 614-329-9142
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue was resolved after adding the &quot;service consumer&quot; role.
 
 ---
 
-## 4548954 - P2 - kDoSzQdObwUf3aZWGFLyIC - Unable to save App Connector - 2023-09-12
+# Unable to save App Connector
+
+**Case Number:** 4548954
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2023-09-12
 
 **Description:**
 ORG ID: kDoSzQdObwUf3aZWGFLyIC
@@ -1633,14 +2097,20 @@ when I edit & save any app connector am getting this error message
 
 Failed. The app connection was not saved because of the following error: [Invalid value for property 'value'.
 
-**Status:** Closed
-
 **Closing Notes:**
 The connection is now getting saved.
 
 ---
 
-## 4518462 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI is not reading data from Salesforce platform event - 2023-07-11
+# CAI is not reading data from Salesforce platform event
+
+**Case Number:** 4518462
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-07-11
 
 **Description:**
 we have real time integration, listening to Salesforce platform events, this process is not reading data since this morning (2023-07-11 00:05:03.077).
@@ -1648,8 +2118,6 @@ we have real time integration, listening to Salesforce platform events, this pro
 This integration creates the users records in LMS (Learning management system), where users expected to login immediately.  Since the integration is not working, the customers/users unable to login to LMS.
 Appreciate your quick response. 
 you can reach out to me on 1 978 483 7968.
-
-**Status:** Closed
 
 **Closing Notes:**
 Please find below analysis on this issue.
@@ -1666,7 +2134,15 @@ Note that the above jar file gets overridden when a new process-engine package i
 
 ---
 
-## 4514301 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Export/Import with Rest API for CAI - 2023-07-03
+# Export/Import with Rest API for CAI
+
+**Case Number:** 4514301
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-07-03
 
 **Description:**
 Hi Team,
@@ -1680,8 +2156,6 @@ Please let us know how can can tackle this issue
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 -You are trying to import the CAI assets via REST API.-When there is a process and subprocess dependency you are facing an issue where the CICD script is not able to to check if the process is dependent on a subprocess or not to import the subprocess first.-We have discussed about the REST API where it will list the dependent assets of a particular asset which you can use in your script to identify if the specific process is dependent on any other process or not.-Below is the documentation for the REST API:
 <a href="https://docs.informatica.com/integration-cloud/data-integration/current-version/rest-api-reference/platform-rest-api-version-3-resources/objects/finding-asset-dependencies.html" target="_blank">https://docs.informatica.com/integration-cloud/data-integration/current-version/rest-api-reference/platform-rest-api-version-3-resources/objects/finding-asset-dependencies.html</a>
@@ -1689,7 +2163,15 @@ Inderjeet Singh
 
 ---
 
-## 4511801 - P3 - kDoSzQdObwUf3aZWGFLyIC - Multipart API call from AI process - 2023-06-27
+# Multipart API call from AI process
+
+**Case Number:** 4511801
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-06-27
 
 **Description:**
 Hi Team,
@@ -1700,14 +2182,20 @@ We think that the file is being attached in binary format. We need the file to b
 Thanks
 Prudhvi
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue is we are assigning a value to fileEvent&gt;Attachment which is causing the issue:<img src="/servlet/rtaImage?eid=5006S00002FJw9W&amp;feoid=00N3f000000Jhqg&amp;refid=0EM6S000008XL0D"></img>Rather then using the fileEvent&gt;Attachment can you declare the temp variable as Attachment name and use a formulae as shown below:<img src="/servlet/rtaImage?eid=5006S00002FJw9W&amp;feoid=00N3f000000Jhqg&amp;refid=0EM6S000008XL0X"></img>Above suggestion helped to resolve the issue.
 
 ---
 
-## 4505516 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Lookup REST API Throwing Bad Request While Fetching Job - 2023-06-14
+# Lookup REST API Throwing Bad Request While Fetching Job
+
+**Case Number:** 4505516
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2023-06-14
 
 **Description:**
 Hi Team,
@@ -1743,15 +2231,21 @@ Accept
 
 I have tried multiple combination but still it is not working. Please guide me through this.
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 12px;">The base URL provided by the customer is incorrect we suggested to use the exact base URL that is available in the response of the user call.</span>
 <span style="font-size: 12px;">Reference Document: </span>https://docs.informatica.com/cloud-common-services/administrator/current-version/rest-api-reference/platform-rest-api-version-3-resources/lookup.html#GUID-046FAA85-5EA1-49D0-8CFC-CE14375B03F5
 
 ---
 
-## 4500155 - P3 - kDoSzQdObwUf3aZWGFLyIC - Multipart API call from AI process - 2023-06-02
+# Multipart API call from AI process
+
+**Case Number:** 4500155
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-06-02
 
 **Description:**
 Hi Team,
@@ -1762,8 +2256,6 @@ We think that the file is being attached in binary format. We need the file to b
 Thanks
 Prudhvi
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px; font-family: verdana;">I could see the below error in Catalina log:</span>
 <span style="font-size: 14px; font-family: verdana;">ERROR [DefaultWorkManager-WorkerThread-84] [AeException] [{</span><a href="https://mdc.engine.id/" target="_blank" style="font-size: 14px; font-family: verdana;">mdc.engine.id</a><span style="font-size: 14px; font-family: verdana;">=1, mdc.loc.path=/process/eventHandlers/onSignal/scope[instance()=1]/sequence/if/else/if/if-condition/scope/sequence/assign, mdc.mutex=AeMutex[17903], </span><a href="https://mdc.process.id/" target="_blank" style="font-size: 14px; font-family: verdana;">mdc.process.id</a><span style="font-size: 14px; font-family: verdana;">=48317141, </span><a href="https://mdc.process.name/" target="_blank" style="font-size: 14px; font-family: verdana;">mdc.process.name</a><span style="font-size: 14px; font-family: verdana;">={urn:screenflow:process:Process_UKG_Castellan_DataSync}Process_UKG_Castellan_DataSync, </span><a href="https://mdc.tenant.id/" target="_blank" style="font-size: 14px; font-family: verdana;">mdc.tenant.id</a><span style="font-size: 14px; font-family: verdana;">=$public}] - SaxonApiUncheckedException, Expression: </span><span style="font-size: 14px; font-family: verdana;">        for $p in ($parameters.response/type:modifiedInputs/sf:parameter[@name=&quot;fileEvent&quot;]/element()/attachment/text())</span><span style="font-size: 14px; font-family: verdana;">        return</span><span style="font-size: 14px; font-family: verdana;">         let $cids := tokenize($p, &#39;;&#39;)</span><span style="font-size: 14px; font-family: verdana;">         for $cid in $cids</span><span style="font-size: 14px; font-family: verdana;">         return </span><span style="font-size: 14px; font-family: verdana;">           abx:copyAttachment(&quot;initiate&quot;, abx:getAttachmentIdByContentID(&quot;initiate&quot;, substring-after($cid, &quot;cid:&quot;)), &quot;parameters&quot;)</span><span style="font-size: 14px; font-family: verdana;">       xquery 3.1 expression evaluation failuretenantId: $public message:Error evaluating function getAttachmentIdByContentID ProcessId:48317141</span><span style="font-size: 14px; font-family: verdana;">net.sf.saxon.s9api.SaxonApiUncheckedException: Error evaluating function getAttachmentIdByContentID</span>
@@ -1773,14 +2265,20 @@ Prudhvi
 
 ---
 
-## 4493037 - P3 - UKG - Issue with Multipart Form Data API call from IICS - 2023-05-18
+# Issue with Multipart Form Data API call from IICS
+
+**Case Number:** 4493037
+
+**Priority:** P3
+
+**Environment:** NA
+
+**Created Date:** 2023-05-18
 
 **Description:**
 Hi Team,
 
 We are trying to call an external API from IICS AI component. We are not able to see the attachment included in the payload. We selected Form as Binding type in the request. Can you please connect to check on this issue? Let us know if you need any additional information.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">I am marking this case for closure as we have not heard back from you on this issue after following up</span>
@@ -1797,7 +2295,15 @@ We are trying to call an external API from IICS AI component. We are not able to
 
 ---
 
-## 4489843 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Process_ESR_DC_UKG_SF_Q_A_KNOWLEDGE___Kav__Master failed - 2023-05-12
+# Process_ESR_DC_UKG_SF_Q_A_KNOWLEDGE___Kav__Master failed
+
+**Case Number:** 4489843
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-05-12
 
 **Description:**
 Hi Team ,
@@ -1813,15 +2319,21 @@ Please call me on +91-8105259235
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">-- The process name contained 3 underscores together.</span><span style="font-size: 14px;">-- We renamed the process to contain single underscore, post that the process started running fine.</span>
 
 
 ---
 
-## 4480935 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Critical milestone support - 2023-04-24
+# Critical milestone support
+
+**Case Number:** 4480935
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-04-24
 
 **Description:**
 Critical milestone support required
@@ -1836,29 +2348,41 @@ Nature of support needed is Standby support between May 8 and May 19, 2023.  As 
 
 Let me know any questions.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li style="text-align: justify;">Your production deployment spans across a few days which does not fit into Critical milestone support as it will be for 8 hr continuously</li><li style="text-align: justify;">You can raise a P1 case as and when the issue happens to get prompt response from available engineer for the production issue after deployment</li></ol>
 
 
 ---
 
-## 4475203 - P3 - 5mSeGwC5wLNftiAWL1ddup - CAI Salesforce streaming connection sometimes not consuming SF platform events - 2023-04-12
+# CAI Salesforce streaming connection sometimes not consuming SF platform events
+
+**Case Number:** 4475203
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-04-12
 
 **Description:**
 we have a salesforce connection "UKG-SFConnection-PlatformEvent" to read the data from salesforce platform event. Sometimes this connection is not reading data from platform event, if we publish the connection then it starts reading the events, it happened two time in last two weeks. Please help us to understand where is the issue, also can we provide 'replay id' on this connection?
 
 our IICS QA org: 5mSeGwC5wLNftiAWL1ddup
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li>The issue was that the connection on the agent 1 was not set to offline</li><li>After issue in step 1 got resolved it still gave error while publishing the connection in the catalina log w.r.t ClientId (Consumer Key)</li><li>Please update Consumer Key and Consumer Secret and let us know how it goes for you</li><li>If you run into issue please provide latest Catalina Logs : {Agent installation directory}\apps\process-engine\logs\catalina.{date}.log for your analysis</li><li>Pleas provide the timestamp with time zone when the issue happened for faster analysis</li></ol>
 
 ---
 
-## 4469600 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Production Jobs are running from Long time --Cloud Server Only - 2023-03-30
+# Production Jobs are running from Long time --Cloud Server Only
+
+**Case Number:** 4469600
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-03-30
 
 **Description:**
 We recently noticed that some jobs running in the Informatica server take a very long time -- It hangs there for about 7-8 hours.
@@ -1870,32 +2394,42 @@ Thanks
 Mafiq Ali
 +1 614-329-9142
 
-**Status:** Closed
-
 **Closing Notes:**
 The problem was resolved after restarting the jobs. It was caused by a known bug. &quot;ICAI-35047 : CTP-202465: CAI calls are taking long time and retry&quot; 
 
 ---
 
-## 4468213 - P3 - Kronos Incorporated UAT - Error in CAI Query Assignment to SQL DB - 2023-03-28
+# Error in CAI Query Assignment to SQL DB
+
+**Case Number:** 4468213
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2023-03-28
 
 **Description:**
 We are getting this error in the Application Integration Console log for one of our CAI processes which was recently deployed to our Informatica UAT environment as part of our cutover rehearsal.  This is working without incident in both Informatica DEV and QA Environments.  The CAI Process is: Subprocess_PSA_SFOBM_SRCSTG_RESALLOC_Validate and this is just in a simple Assignment task which reads from a table in ConnIHUB-ETLXREF CAI connection.  We have tried republishing this connection but still we get this error.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ol><li style="text-align: justify;">This issue usually happens if there is any change in the primary key column on the database level which is configured in a JDBC_IC connector</li><li style="text-align: justify;">Please try to export and import all the affected process and connection to the higher environment and see if it works</li><li style="text-align: justify;">You can also try to delete related processes and the connection from UAT and redeploy them if step 1 does not wor</li><li style="text-align: justify;">You can use new connector, DAS Service connector which can avoid this issue. Please use online help document <a href="https://onlinehelp.informatica.com/IICS/prod/CAI/en/index.htm#page/cc-design/Creating_a_Data_Access_Service_Connector.html" target="_blank">https://onlinehelp.informatica.com/IICS/prod/CAI/en/index.htm#page/cc-design/Creating_a_Data_Access_Service_Connector.html</a> on this</li><li style="text-align: justify;">The JDBC_IC connector is in maintenance mode. This means that we may not be able to provide a fix for the issue faced here</li></ol>
 
 ---
 
-## 4467783 - P3 - 4u7KR8y6Z2IhkdypSRWIUl - GITHUB for IICS - 2023-03-28
+# GITHUB for IICS
+
+**Case Number:** 4467783
+
+**Priority:** P3
+
+**Environment:** PEPM
+
+**Created Date:** 2023-03-28
 
 **Description:**
 Hi 
 We would like to use GITHUB as source control for IICS code. but seems don't have the Source control License.
-
-**Status:** Closed
 
 **Closing Notes:**
 The GitRepoConnectApp_R1 package has been enabled on the org <span style="font-size: 14px;">4u7KR8y6Z2IhkdypSRWIUl</span>
@@ -1904,7 +2438,15 @@ If you have questions or need assistance with the feature please open up a GCS C
 
 ---
 
-## 4460922 - P3 - kDoSzQdObwUf3aZWGFLyIC - Unable to get Org Id in CAI process - 2023-03-14
+# Unable to get Org Id in CAI process
+
+**Case Number:** 4460922
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-03-14
 
 **Description:**
 Hi,
@@ -1916,8 +2458,6 @@ How do I get the org id in a CAI process?
 Thanks,
 Anita
 
-**Status:** Closed
-
 **Closing Notes:**
 Currently the way this function is implemented, it is intended to run only on the Cloud Server. That&#39;s why you see the value as public when the process is run on the agent.
 Following KB has a workaround for this issue<a href="https://knowledge.informatica.com/s/article/000171497?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000171497?language=en_US</a>
@@ -1927,14 +2467,20 @@ The tentative timeline to fix this issue is the next major release i.e. in the A
 
 ---
 
-## 4454275 - P3 - 5mSeGwC5wLNftiAWL1ddup - CAI Salesforce streaming connection sometimes not consuming SF platform events - 2023-02-28
+# CAI Salesforce streaming connection sometimes not consuming SF platform events
+
+**Case Number:** 4454275
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-02-28
 
 **Description:**
 we have a salesforce connection "UKG-SFConnection-PlatformEvent" to read the data from salesforce platform event. Sometimes this connection is not reading data from platform event, if we publish the connection then it starts reading the events, it happened two time in last two weeks. Please help us to understand where is the issue, also can we provide 'replay id' on this connection?
 
 our IICS QA org: 5mSeGwC5wLNftiAWL1ddup
-
-**Status:** Closed
 
 **Closing Notes:**
 This case has been marked for soft closure. Please reopen the case if you see the issue again in future. I will work on it from the point we have left off if you choose to reopen.
@@ -1943,19 +2489,33 @@ This case has been marked for soft closure. Please reopen the case if you see th
 
 ---
 
-## 4453794 - P3 - KRONOS Incorporated Dev - CAI Writing Date field to SQL Database Table - 2023-02-27
+# CAI Writing Date field to SQL Database Table
+
+**Case Number:** 4453794
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2023-02-27
 
 **Description:**
 In CAI Process, writing a date value to SQL Database table datetime field is resulting in Date value calculated to previous date.
-
-**Status:** Closed
 
 **Closing Notes:**
 Please follow KB <a href="https://knowledge.informatica.com/s/article/000187346?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000187346?language=en_US</a> to resolve this issue.
 
 ---
 
-## 4449702 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process missing portions of response in output variables returned - 2023-02-18
+# CAI process missing portions of response in output variables returned
+
+**Case Number:** 4449702
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-02-18
 
 **Description:**
 We have a CAI process "OEBStoBuzoneInvoicePublisherProcess" that makes an API call to a SOAP API endpoint. The service connector defined for the API has output variables defined to capture the API response data and return it to the calling process. But we are seeing that when SOAP API response contains validation errors (http status is 200, but data validation errors are returned) then the list of errors is not being returned to the CAI process. Other output variables containing short simple string of data are being returned, just not the error list. The service connector used by the AI process is "BuzoneSvcCon". When testing directly from the service connector (test result tab) with same input, all the output variables are correctly populated as  expected but when the process is run and API call is made from the process, the response gotten back does not contain the error list. We need the error list to save in the database for further action.
@@ -1971,8 +2531,6 @@ For online review and troubleshooting please include the below people in meeting
 sravan.ramachalla@ukg.com
 anita.mascarenhas@ukg.com
 
-**Status:** Closed
-
 **Closing Notes:**
 We have made the same request from the Service connector, by passing the same input fields and we couldn&#39;t get expected response which caused the issue in output variables.
 Later showed how to capture request on server logs and how to check input message passed in advance view logs. On your confirmation marking case for closure.
@@ -1981,7 +2539,15 @@ Later showed how to capture request on server logs and how to check input messag
 
 ---
 
-## 4449224 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Procces server in hung state - 2023-02-17
+# Procces server in hung state
+
+**Case Number:** 4449224
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-02-17
 
 **Description:**
 Hi Team,
@@ -1996,8 +2562,6 @@ at org.activebpel.rt.bpel.impl.AeAbstractBpelObject.executeExpression(AeAbstract
 at org.activebpel.rt.bpel.impl.AeAbstractBpelObject.executeExpression(AeAbstractBpelObject.java:820)
 at org.activebpel.rt.bpel.impl.activity.assign.AeCopyOperationContext.executeExpression(AeCopyOperationContext.java:94)
 at org.activebpel.rt.bpel.impl.activity.assign.from.AeFromExpression.getFromData(AeFromExpression.java:44)
-
-**Status:** Closed
 
 **Closing Notes:**
 <strong>For org:</strong><strong style="font-size: 14px;">1PvDLigbbUMlt6GfKWsb4C</strong>
@@ -2016,19 +2580,33 @@ This is the cause of OOM. To prevent this, following is our recommendation,<ol><
 
 ---
 
-## 4441879 - P3 - KRONOS Incorporated Test - Need help publishing Salesforce Connection - 2023-02-02
+# Need help publishing Salesforce Connection
+
+**Case Number:** 4441879
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-02-02
 
 **Description:**
 Had to change password/token in our CAI Salesforce Connection but we are getting an internal error when we tried to publish.  Need urgent help because this is blocking UAT testing that is supposed to start today.
-
-**Status:** Closed
 
 **Closing Notes:**
 Following things were tried in Customer&#39;s environment,1) Created a copy of the existing Salesforce connection and tried to Publish. It got successfully published.2) Unpublish the associated Process of the failing Salesforce connection.3) Verified any existing Process that use the Salesforce connection and terminated it.4) Then we tried Publishing the salesforce connection and it got successfully published.
 
 ---
 
-## 4441553 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI schedule automatically disabled - 2023-02-02
+# CAI schedule automatically disabled
+
+**Case Number:** 4441553
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-02-02
 
 **Description:**
 In Prod ,CAI  scheduled Sch_OEBSToBuzoneInvoiceProcess  automatically  disabled .
@@ -2037,8 +2615,6 @@ Date time - 2023-01-29 2:05 AM UTC.
 
 
 Could you please let us know what was the issue .
-
-**Status:** Closed
 
 **Closing Notes:**
 Seems this network issue happened for the particular time frame when this process was scheduled to run:OEBStoBuzoneInvoicePublisherProcess
@@ -2049,7 +2625,15 @@ Please verify once with network admin if there was any network error seen around
 
 ---
 
-## 4440760 - P2 - 5mSeGwC5wLNftiAWL1ddup - How to add TLS1.2 SSL for CAI connection - 2023-02-01
+# How to add TLS1.2 SSL for CAI connection
+
+**Case Number:** 4440760
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2023-02-01
 
 **Description:**
 Hi Team ,
@@ -2058,8 +2642,6 @@ We recently enabled TLS1.2 for SQL data base .Now we need to update CAI connecti
 
 Note -CDI has already done .
 
-**Status:** Closed
-
 **Closing Notes:**
 -- If this DB is being used in any CAI JDBC connection, you can add/modify the TLS parameter. Please check with your DB team to suggest the necessary parameter in JDBC URL.
 
@@ -2067,7 +2649,15 @@ Note -CDI has already done .
 
 ---
 
-## 4436092 - P3 - 5mSeGwC5wLNftiAWL1ddup - CAI process not reading morethan 100 records - 2023-01-23
+# CAI process not reading morethan 100 records
+
+**Case Number:** 4436092
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-01-23
 
 **Description:**
 We have CAI process "Process_ESR_DC_UKG_SF_How_to__Kav" that works fine in IICS DEV , reading all the records from SQL server database (around 2000 records) but in QA it's reading only 100 records and we have to execute the process manually for every 100 records.  we are using LIMIT in the Query as mentioned in once of the KB and that worked in IICS Dev.
@@ -2075,14 +2665,20 @@ We have CAI process "Process_ESR_DC_UKG_SF_How_to__Kav" that works fine in IICS 
 Process name: Process_ESR_DC_UKG_SF_How_to__Kav 
 IICS QA Org ID: 5mSeGwC5wLNftiAWL1ddup
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li style="text-align: justify;">We saw some browser issue on your Firefox browser while trying to debug the issue</li><li style="text-align: justify;">Please try in some other browser like EDGE and let us know the behavior</li><li style="text-align: justify;">If the issue is still there please collect har using KB <a href="https://knowledge.informatica.com/s/article/628183?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/628183?language=en_US</a> and raise a separate case to analyze UI issue. This is to keep different issue separate for better management and tracking</li><li style="text-align: justify;">For this issue please collect process log using KB <a href="https://knowledge.informatica.com/s/article/497350?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/497350?language=en_US</a> and attach it to the case to analyze more on this</li></ol>
 
 ---
 
-## 4425371 - P2 - nan - Please replicate licnese in new org - 2022-12-22
+# Please replicate licnese in new org
+
+**Case Number:** 4425371
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-12-22
 
 **Description:**
 Hi Team,
@@ -2094,8 +2690,6 @@ Could you please enable license to our existing QA org - 5mSeGwC5wLNftiAWL1ddup
 Thanks
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Via the order 00035715 an additional sub-org was purchased. Since you are an Admin User for both orgs you would need to link the Org 4u7KR8y6Z2IhkdypSRWIUl to the existing Org 5mSeGwC5wLNftiAWL1ddup. The org 4u7KR8y6Z2IhkdypSRWIUl will then become the sub-org of the Parent 5mSeGwC5wLNftiAWL1ddup inheriting all its licenses. Attached are instructions on how to link Orgs.
 If you have questions or need assistance with the linking of the orgs please open up a GCS Cloud &quot;Technical&quot; case and one of our Global Support Engineers can help you further.
@@ -2103,12 +2697,18 @@ If you have questions or need assistance with the linking of the orgs please ope
 
 ---
 
-## 4424474 - P3 - 5mSeGwC5wLNftiAWL1ddup - Error publishing Salesforce Connection - 2022-12-21
+# Error publishing Salesforce Connection
+
+**Case Number:** 4424474
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-12-21
 
 **Description:**
 We have Imported/deployed the connection a few months ago from our Informatica DEV instance to QA along with many other objects.  However, when we are trying to deploy a new release which uses this same connection, the DBA replaced instead of reused the existing connection.  Now, even though the connection tests successfully, it won't publish.
-
-**Status:** Closed
 
 **Closing Notes:**
 <ol><li style="text-align: justify;">The issue was that the salesforce connection was not getting published a generic error was thrown</li><li style="text-align: justify;">Looking at the catalina log, there were no entries for the publish operation and looking at the publish system process I saw that the previous publish was still in progress.</li><li style="text-align: justify;">The publish process was kind of hung which was published on 12th Dec. So we terminated the running process from legacy screen and republished the app connection.</li><li style="text-align: justify;">The connection got published as expected.</li></ol>
@@ -2116,12 +2716,18 @@ As per your confirmation, I will go ahead and mark this case for closure.Once th
 
 ---
 
-## 4422546 - P3 - kDoSzQdObwUf3aZWGFLyIC - Support for Integration with Aha! REST API - 2022-12-15
+# Support for Integration with Aha! REST API
+
+**Case Number:** 4422546
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-12-15
 
 **Description:**
 Trying to test posting attachments to Aha! via new Service Connector for Aha! REST API - trying to see if other customers have done this
-
-**Status:** Closed
 
 **Closing Notes:**
 
@@ -2133,7 +2739,15 @@ If we pass the field name as attachment only with [data] the API fails (we have 
 
 ---
 
-## 4408558 - P2 - 5mSeGwC5wLNftiAWL1ddup - ICRT postgre files cleanup - 2022-11-15
+# ICRT postgre files cleanup
+
+**Case Number:** 4408558
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2022-11-15
 
 **Description:**
 Hi Team,
@@ -2153,15 +2767,21 @@ Please let us know how can we do cleanup .
 50G     PostGreSql
 0       upgraded_to_v4_marker
 
-**Status:** Closed
-
 **Closing Notes:**
 -&gt;The issue is seen due to memory usages and as discussed you shouldn&#39;t delete the folders under the Agent drive.-&gt;The same will be cleared when we execute vacuum over postgresql-&gt;The same had helped in clearing off the same .-&gt;However please clear off the postgresql folders with postgresql_old/backup etc.
 
 
 ---
 
-## 4404168 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Process Not passing data to Subprocess. - 2022-11-04
+# Process Not passing data to Subprocess.
+
+**Case Number:** 4404168
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-11-04
 
 **Description:**
 Process Process_ConcurSAE_OpenAir_Expense_SummaryEmail reads a db table and interates the data to called subprocess Subprocess_OpenAir_Read_iHUB_Expense_Lines. 
@@ -2170,90 +2790,132 @@ This is working in our dev environment orgid kDoSzQdObwUf3aZWGFLyIC with the sam
 
 I will attach a couple of screenshots.
 
-**Status:** Closed
-
 **Closing Notes:**
 We confirmed that the subprocess was handling data differently in PROD vs DEV. Upon comparing exports from both environments we confirmed that there was difference in the metadata, which indicate that the import/export did not complete correctly.
 After reimporting the assets into PROD, the issue was resolved.
 
 ---
 
-## 4402046 - P3 - kDoSzQdObwUf3aZWGFLyIC - IICS is not responsive - 2022-11-01
+# IICS is not responsive
+
+**Case Number:** 4402046
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-11-01
 
 **Description:**
 Trying to open any process shows as opening but never loads the page at all. Cannot open any process or run any jobs.
-
-**Status:** Closed
 
 **Closing Notes:**
 The operations team fixed the bug on the pod and all customers are fully operational now.
 
 ---
 
-## 4399744 - P2 - KRONOS Dev - Outbound Message Error - 2022-10-26
+# Outbound Message Error
+
+**Case Number:** 4399744
+
+**Priority:** P2
+
+**Environment:** DEV
+
+**Created Date:** 2022-10-26
 
 **Description:**
 When sending an outbound message from salesforce, the endpoint URL is triggering however, Informatica is unable to see the fields from the object it applies to.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 10.5pt;">When the salesforce object is updated, if the object itself is being deleted/locked on the Salesforce side, then CAI will not be able to find the object. This can happen when the object is associated with an OBM, because the salesforce trigger for the object may have logic to lock the object. Hence, kindly check with your salesforce team if the trigger can cause a lock on the object temporarily after it sends the OBM.</span><span style="font-family: Roboto; font-size: 9pt;"> </span><span style="font-size: 10.5pt;">From the CAI side, we can implement a retry mechanism to query for the object and update if it is available. Guidelines for the same:</span><ol><li><span style="font-size: 10.5pt;">Create a salesforce field, and a number field for counting number of retries.</span></li><li><span style="font-size: 10.5pt;">Before updating the salesforce object, use the salesforce field to query the same object. If it is not found, increase counter by 1.</span></li><li><span style="font-size: 10.5pt;">If counter has not reached a limit, jump back to query step. Else, stop the process</span></li><li><span style="font-size: 10.5pt;">If object is found, proceed further.</span></li></ol>
 
 ---
 
-## 4399139 - P2 - KRONOS Dev - Outbound Message Error - 2022-10-25
+# Outbound Message Error
+
+**Case Number:** 4399139
+
+**Priority:** P2
+
+**Environment:** DEV
+
+**Created Date:** 2022-10-25
 
 **Description:**
 When sending an outbound message from salesforce, the endpoint URL is triggering however, Informatica is unable to see the fields from the object it applies to.
-
-**Status:** Closed
 
 **Closing Notes:**
 Customer confirmed that it is working now.
 
 ---
 
-## 4397833 - P2 - KRONOS Incorporated Dev - How to call a SQL Server Function from CAI - 2022-10-21
+# How to call a SQL Server Function from CAI
+
+**Case Number:** 4397833
+
+**Priority:** P2
+
+**Environment:** DEV
+
+**Created Date:** 2022-10-21
 
 **Description:**
 I need to call a system function (NewId()) to generate a unique id before I can call a Create Function to create a record in a SQL Server Table with the id.  Is this possible in CAI?
-
-**Status:** Closed
 
 **Closing Notes:**
 Customer found a solution on their side and were able to use the same.
 
 ---
 
-## 4397625 - P3 - kDoSzQdObwUf3aZWGFLyIC - Service Connector not downloading response as attachment - 2022-10-21
+# Service Connector not downloading response as attachment
+
+**Case Number:** 4397625
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-10-21
 
 **Description:**
 I have this service connector "SC_EMP_SYS", under that I have one action "GET Employees", I want to download the entire response as Attachment and the attachment size is around 150mb, it works on Postman. but when I test it from  "Test Results" , and test server is local agent , it runs almost for a minute or two, but not showing any result.
 
 ORg ID: kDoSzQdObwUf3aZWGFLyIC
 
-**Status:** Closed
-
 **Closing Notes:**
 Application Integration is not suitable to handle data. You have below two approaches to resolve this issue in Data Integration<ol><li>Use REST V2 Connector</li><li>Use an command task or Pre-processing command to invoke curl or other command to fetch the response and load it to a file. Use this file as source to perform subsequent processing</li></ol>
 
 ---
 
-## 4391053 - P3 - kDoSzQdObwUf3aZWGFLyIC - Unable to Update OpenAir User for AccessFlag - 2022-10-07
+# Unable to Update OpenAir User for AccessFlag
+
+**Case Number:** 4391053
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-10-07
 
 **Description:**
 We are attempting to update an OpenAir User and the correct values are not being set.  Subprocess SubProcess_PSA_MIG_OpenAir_UserAccessControl_Update
 appears to be passing the correct values to the adapter service Integrations>Connection>AppCon-SCOpenAirXML-PSA Action Modify User AccessControlFlag
-
-**Status:** Closed
 
 **Closing Notes:**
 This issue is resolved from your side after reverting the changes you have made.
 
 ---
 
-## 4389663 - P2 - Kronos Incorporated Dev - Need help creating CAI Service Connector to JIRA API - 2022-10-05
+# Need help creating CAI Service Connector to JIRA API
+
+**Case Number:** 4389663
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-10-05
 
 **Description:**
 We are trying to test Service Connector to JIRA API through our staging server... we are able to call GET successfully via Postman but getting weird response below when we try the same call in Informatica (see below): 
@@ -2329,19 +2991,23 @@ lang="en-US"&gt;
     }
 ...
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer confirmed that it is a certificate issue, and they were able to resolve it on their end.
 
 ---
 
-## 4374011 - P3 - Kronos Incorporated Dev - Informatica CAI Subprocess - not catching fault correctly - 2022-09-01
+# Informatica CAI Subprocess - not catching fault correctly
+
+**Case Number:** 4374011
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-09-01
 
 **Description:**
 We have processes that call a Task flow and when it fails, we are setting a custom error message and throwing an exception with this custom fault info.  However, the calling process is unable to catch this and so the error message propagated up to the main caller is blank/incorrect.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 14px; font-family: sans-serif;">We found that the issue did not occur when we deleted and re-created the subprocess. The fault details seem to be coming correctly now.</span>
@@ -2349,7 +3015,15 @@ We have processes that call a Task flow and when it fails, we are setting a cust
 
 ---
 
-## 4372834 - P3 - 5mSeGwC5wLNftiAWL1ddup - Deletion of postgre-old directory in secure agent - 2022-08-30
+# Deletion of postgre-old directory in secure agent
+
+**Case Number:** 4372834
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-08-30
 
 **Description:**
 Hi Team,
@@ -2366,8 +3040,6 @@ drwxrwxr-x. 5 infoadm infoadm 39 Mar  5  2021 postgre-old
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 1)Rename the postgre-old folder by adding a suffix or prefix2)Monitor if the Process Server is still Up and Running.
 The Process Server will go to error state if the scripts still points to or uses postgre-old folder. If not, The Process Server will be up and running.
@@ -2375,12 +3047,18 @@ The Process Server will go to error state if the scripts still points to or uses
 
 ---
 
-## 4368170 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process talking long time to validate and show invalid - 2022-08-19
+# CAI process talking long time to validate and show invalid
+
+**Case Number:** 4368170
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-08-19
 
 **Description:**
 CAI process taking 4-10 minutes to open &  validate and many time it shows invalid, and after browser refresh it shows fine. This is happening very frequently, we are spending more time to deal with it compare with development effort.
-
-**Status:** Closed
 
 **Closing Notes:**
 I have reviewed the details of this issue and this issue is related to the defect we are having. The defect is being tracked with change request ICAI-29865.
@@ -2388,7 +3066,15 @@ You can track the change request through <a href="https://network.informatica.c
 
 ---
 
-## 4367069 - P3 - 5mSeGwC5wLNftiAWL1ddup - CAI process deployed to QA is failing - 2022-08-17
+# CAI process deployed to QA is failing
+
+**Case Number:** 4367069
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-08-17
 
 **Description:**
 Process name: Process_Salesforce_LMS, sub Process name: Subprocess_Post_Account_Schoox ,
@@ -2404,28 +3090,40 @@ Reason	Unexpected exception found.
 Source	/process/flow/scope[@name='l1ga1ncn']/scope[@name='Subprocess_Post_Account_Schoox']/sequence/scope[@name='HostRead_l1ga1ncs']/sequence/invoke[@name='Read_For_l1ga1ncs']
 Fault Info	Web service message '{http://wsdl.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.wsdl}readRequest' generated errors during validation: The message part 'request' produced the following error during validation: cvc-complex-type.2.4.b: The content of element 'aetgt:readRequest' is not complete. One of '{"http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd":runAsUser, "http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd":read}' is expected.
 
-**Status:** Closed
-
 **Closing Notes:**
 Suggested to the customer to un-check &#39;Validate Input/Output messages against schema&#39; and save. Then, re run the process.
 
 ---
 
-## 4360244 - P3 - kDoSzQdObwUf3aZWGFLyIC - Connector not returning output in AI - 2022-08-02
+# Connector not returning output in AI
+
+**Case Number:** 4360244
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-08-02
 
 **Description:**
 For service connector SCOpenAirXML_PSA Application ConnectionAppConn-SCOpenAirXML-PSA
 
 It is not returning output in CAI for ModifyResourceQueues
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li>It was found that there was a service step which needed one input but it was not assigned. Which is the reason it did not produce correct output</li><li>After assigning input to the service step it gave correct result</li></ol>
 
 ---
 
-## 4354549 - P3 - 5mSeGwC5wLNftiAWL1ddup - Subprocess_OpenAir_Read_iHUB_Expense_Lines Suspended - 2022-07-20
+# Subprocess_OpenAir_Read_iHUB_Expense_Lines Suspended
+
+**Case Number:** 4354549
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-07-20
 
 **Description:**
 When calling process  Subprocess_OpenAir_Read_iHUB_Expense_Lines, it suspends when trying to execute :
@@ -2436,14 +3134,20 @@ This is working in our development environment: kDoSzQdObwUf3aZWGFLyIC
 
 Please let me know what other information I can provide.
 
-**Status:** Closed
-
 **Closing Notes:**
 The process has been recreated from your side to resolve this issue.
 
 ---
 
-## 4349365 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI subprocess getting failed with the runtime error "All primary keys are not specified.". It does not show up in console. - 2022-07-11
+# CAI subprocess getting failed with the runtime error "All primary keys are not specified.". It does not show up in console.
+
+**Case Number:** 4349365
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-07-11
 
 **Description:**
 Hi Team,
@@ -2454,8 +3158,6 @@ Reason	All primary keys are not specified.
 Source	/process/flow/scope[@name='l5ciaklo']/scope[@name='Subprocess_PSA_SR_TRGSTG_OpenAir_Repeat_Insert']/sequence/scope[@name='HostRead_l584nuqn']/sequence/invoke[@name='Read_For_l584nuqn']
 Fault Info	Error executing cloud process [hostRuntime] with id [41969577]: All primary keys are not specified.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li style="text-align: justify;">We looked at the previous faults of the CAI process and we see that the DB query assignment step had fetched 2 records. This is because the temp field is of type LIST and the query fetched 2 records</li><li style="text-align: justify;">Since multiple records data was provided to the read request i.e. while calling the sub process, you are passing 2 inputs from that assignment step resulting in the error</li><li style="text-align: justify;">We have verified that when the query fetches only one row then its working as expected.</li><li style="text-align: justify;">As discussed, please make sure that the query returns only record or if it is returning multiple records then you need to loop through each record.</li></ol>
 As per your confirmation, we will go ahead and mark this case for closure.
@@ -2463,7 +3165,15 @@ As per your confirmation, we will go ahead and mark this case for closure.
 
 ---
 
-## 4346489 - P3 - kDoSzQdObwUf3aZWGFLyIC - Please kill ICRT long running process on cloud server - 2022-07-04
+# Please kill ICRT long running process on cloud server
+
+**Case Number:** 4346489
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-07-04
 
 **Description:**
 Hi Team ,
@@ -2480,19 +3190,23 @@ Process -id
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Have worked with Ops team to kill the running processes which are now terminated from the backend. Hence marking this case for closure.
 
 ---
 
-## 4343071 - P3 - KRONOS Incorporated Dev - CAI Error during assignment - 2022-06-27
+# CAI Error during assignment
+
+**Case Number:** 4343071
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2022-06-27
 
 **Description:**
 While testing the PROJECTID blank issue, we are now encountering an error during assignment for the same SQL iHUB table, PROCAUDIT.PSA_OPENAIR_SYNC.  See attached.
-
-**Status:** Closed
 
 **Closing Notes:**
 This issue is identified as a defect and it is being tracked with the change request ICAI-30864.
@@ -2501,12 +3215,18 @@ As per your confirmation, we will go ahead and mark this case for closure.
 
 ---
 
-## 4341097 - P3 - KRONOS Incorporated Dev - Fault error in CAI Process during Query Assignment from SQL - 2022-06-22
+# Fault error in CAI Process during Query Assignment from SQL
+
+**Case Number:** 4341097
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2022-06-22
 
 **Description:**
 Fault error happening in some of SQL Query assignments which have been running normally until today.
-
-**Status:** Closed
 
 **Closing Notes:**
 This issue is identified as a defect and it is being tracked with change request ICAI-30620.
@@ -2516,7 +3236,15 @@ As per your confirmation, we will go ahead and mark this case for closure.
 
 ---
 
-## 4340705 - P2 - kDoSzQdObwUf3aZWGFLyIC - CAI Process Read timed out at java.net.SocketInputStream - 2022-06-22
+# CAI Process Read timed out at java.net.SocketInputStream
+
+**Case Number:** 4340705
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-06-22
 
 **Description:**
 I have a CAI process "Process_ESR_DC_UKG_SF_How_to__Kav " (org kDoSzQdObwUf3aZWGFLyIC), that reads the SF record ID from SQL database and downloads a image from on eSF org and  creates them in another SF org. we have around 1000+ records in this database. When I run this process, after some time I am getting this error message.
@@ -2528,22 +3256,26 @@ Process Input:test
     Error Message:Error delivering request targeted for URI: https://use4-cai.dm-us.informaticacloud.com/active-bpel/public/rt/kDoSzQdObwUf3aZWGFLyIC/Process_ESR_DC_UKG_SF_How_to_Kav
     Reason:java.net.SocketTimeoutException: Read timed out at java.net.SocketInputStream.socketRead0(Native Method) at java.net.SocketInputStream.socketRead(SocketInputStream.java:116) at java.net.SocketInputStream.read(SocketInputStream.java:171) at java.net.SocketInputStream.read(SocketInputStream.java:141) at sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:476) at sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:470) at sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70) at sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1364) at sun.security.ssl.SSLSocketImpl.access$300(SSLSocketImpl.java:73) at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:973) at org.apache.http.impl.io.SessionInputBufferImpl.streamRead(SessionInputBufferImpl.java:137) at org.apache.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:153) at org.apache.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280) at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:138) at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:56) at org.apache.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:259) at org.apache.http.impl.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:163) at org.apache.http.impl.conn.CPoolProxy.receiveResponseHeader(CPoolProxy.java:157) at org.apache.http.protocol.HttpRequestExecutor.doReceiveResponse(HttpRequestExecutor.java:273) at org.apache.http.protocol.HttpRequestExecutor.execute(HttpRequestExecutor.java:125) at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:272) at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186) at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89) at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110) at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185) at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83) at org.activebpel.rt.http.AeHttpClient.execute(AeHttpClient.java:108) at org.activebpel.rt.http.AeHttpSendHandlerBase.deliver(AeHttpSendHandlerBase.java:98) at org.activebpel.rt.http.handler.AeHttpPostHandler.prepareAndDeliver(AeHttpPostHandler.java:59) at org.activebpel.rt.http.handler.AeHttpPostHandler.handle(AeHttpPostHandler.java:38) at org.activebpel.rt.http.AeHttpServiceManager.send(AeHttpServiceManager.java:169) at com.activee.rt.rest.invoke.AeRestInvokeHandler.handleInvoke_aroundBody0(AeRestInvokeHandler.java:77) at com.activee.rt.rest.invoke.AeRestInvokeHandler.handleInvoke_aroundBody1$advice(AeRestInvokeHandler.java:51) at com.activee.rt.rest.invoke.AeRestInvokeHandler.handleInvoke_aroundBody2(AeRestInvokeHandler.java:1) at com.activee.rt.rest.invoke.AeRestInvokeHandler.handleInvoke_aroundBody3$advice(AeRestInvokeHandler.java:52) at com.activee.rt.rest.invoke.AeRestInvokeHandler.handleInvoke(AeRestInvokeHandler.java:1) at com.activee.rt.hub.cloud.service.client.rest.invoke.AeIICSPlatformInvokeHandler.handleInvoke_aroundBody0(AeIICSPlatformInvokeHandler.java:82) at com.activee.rt.hub.cloud.service.client.rest.invoke.AeIICSPlatformInvokeHandler.handleInvoke_aroundBody1$advice(AeIICSPlatformInvokeHandler.java:51) at com.activee.rt.hub.cloud.service.client.rest.invoke.AeIICSPlatformInvokeHandler.handleInvoke_aroundBody2(AeIICSPlatformInvokeHandler.java:1) at com.activee.rt.hub.cloud.service.client.rest.invoke.AeIICSPlatformInvokeHandler.handleInvoke_aroundBody3$advice(AeIICSPlatformInvokeHandler.java:52) at com.activee.rt.hub.cloud.service.client.rest.invoke.AeIICSPlatformInvokeHandler.handleInvoke(AeIICSPlatformInvokeHandler.java:1) at org.activebpel.rt.bpel.server.engine.invoke.AeInvoker.handleInvoke(AeInvoker.java:171) at org.activebpel.rt.bpel.server.engine.AeInMemoryQueueManager$1.run(AeInMemoryQueueManager.java:287) at org.activebpel.work.AeDelegatingWork.run_aroundBody0(AeDelegatingWork.java:58) at org.activebpel.work.AeDelegatingWork.run(AeDelegatingWork.java:58) at org.activebpel.work.AeProcessWorkManager$AeProcessWork.run(AeProcessWorkManager.java:322) at org.activebpel.work.AeDelegatingWork.run_aroundBody0(AeDelegatingWork.java:58) at org.activebpel.work.AeDelegatingWork$AjcClosure1.run(AeDelegatingWork.java:1) at com.activee.aspectj.aspects.trace.AeWorkTraceAspect.ajc$around$com_activee_aspectj_aspects_trace_AeWorkTraceAspect$1$52292547proceed(AeWorkTraceAspect.aj:38) at com.activee.aspectj.aspects.trace.AeWorkTraceAspect.ajc$around$com_activee_aspectj_aspects_trace_AeWorkTraceAspect$1$52292547(AeWorkTraceAspect.aj:45) at org.activebpel.work.AeDelegatingWork.run(AeDelegatingWork.java:58) at org.activebpel.work.AeExceptionReportingWork.run_aroundBody0(AeExceptionReportingWork.java:54) at org.activebpel.work.AeExceptionReportingWork$AjcClosure1.run(AeExceptionReportingWork.java:1) at com.activee.aspectj.aspects.trace.AeWorkTraceAspect.ajc$around$com_activee_aspectj_aspects_trace_AeWorkTraceAspect$1$52292547proceed(AeWorkTraceAspect.aj:38) at com.activee.aspectj.aspects.trace.AeWorkTraceAspect.ajc$around$com_activee_aspectj_aspects_trace_AeWorkTraceAspect$1$52292547(AeWorkTraceAspect.aj:45) at org.activebpel.work.AeExceptionReportingWork.run(AeExceptionReportingWork.java:46) at org.activebpel.work.AeWorkerThread.run(AeWorkerThread.java:152)
 
-**Status:** Closed
-
 **Closing Notes:**
 When a process runs on cloud server, it has a timeout limit of about 95 seconds. Any process running longer than this limit will respond with a timeout error. However, it will continue in the backend, and can be verified on the Application Integration Console.
 Please refer to the following KB article for more details on this behavior and possible workarounds:<a href="https://knowledge.informatica.com/s/article/552590?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/552590?language=en_US</a>
 
 ---
 
-## 4339294 - P3 - kDoSzQdObwUf3aZWGFLyIC - CAI process stopped after 20 mins - 2022-06-17
+# CAI process stopped after 20 mins
+
+**Case Number:** 4339294
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-06-17
 
 **Description:**
 I have a CAI process that reads data from local sql server table that have 200 records and that is from Salesforce source. my process reads record by record and migrate the image from one SF org to another SF org.   My process "Process_ESR_DC_UKG_SF_How_to__Kav" shows completed after around 20-25mins, by that time it processed only around 50 records. we created this process for a data migration project from SF to SF that have images.
 please advise any setting that should be enabled to keep the process running until it reads all the records.
 my IICS Dev org is:  "kDoSzQdObwUf3aZWGFLyIC".
-
-**Status:** Closed
 
 **Closing Notes:**
 The reason for fetching only 100 records as that by default the assignment step fetch 100 records and if all the records needs to be fetched then the keyword &#39;LIMIT 0&#39;
@@ -2552,24 +3284,36 @@ Later there was one more issue noticed after fetching more than 100 records i.e.
 
 ---
 
-## 4335728 - P2 - kDoSzQdObwUf3aZWGFLyIC - Unable to publish the process in IICS CAI - 2022-06-10
+# Unable to publish the process in IICS CAI
+
+**Case Number:** 4335728
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-06-10
 
 **Description:**
 We are trying to publish the processes and are unable to publish them.
-
-**Status:** Closed
 
 **Closing Notes:**
 Customer was able to identify and resolve the issue on their end.
 
 ---
 
-## 4325829 - P3 - KRONOS Incorporated DEV - Recurring issue where assignment task not able to read starting object data - 2022-05-19
+# Recurring issue where assignment task not able to read starting object data
+
+**Case Number:** 4325829
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-05-19
 
 **Description:**
 We have reported this problem earlier but it seemed to only happen when one of the CAI processes is outdated.  Currently, it is happening even after we publish all the processes. Will need a zoom meeting so I can show the issue.
-
-**Status:** Closed
 
 **Closing Notes:**
 Currently the project ID field is working as expected. You also have a workaround in place to retry the project Id if the data is not returned in the initial run
@@ -2578,36 +3322,54 @@ As per your confirmation, I will go ahead and soft close this case.Please feel f
 
 ---
 
-## 4324279 - P3 - Kronos Incorporated DEV - Error when reading faultinfo field after catching fault - 2022-05-17
+# Error when reading faultinfo field after catching fault
+
+**Case Number:** 4324279
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-05-17
 
 **Description:**
 This problem just started happening this week - we are throwing faults in subprocesses propagating up to the main process - when we catch the fault at the process level and read the faultinfo data, we get this error.
-
-**Status:** Closed
 
 **Closing Notes:**
 This issue was identified as a defect arising out of latest Monthly release. The cause of the defect was identified on our side (on Cloud side) and the fix was deployed across all PODs to resolve this issue.
 
 ---
 
-## 4312956 - P3 - KRONOS Dev Incorporated - Intermittent Issues with CAI Assignment - 2022-04-25
+# Intermittent Issues with CAI Assignment
+
+**Case Number:** 4312956
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2022-04-25
 
 **Description:**
 We are seeing intermittent issues with CAI processes assignment task not seeing all the data during assignment. We see the data in the SQL table but for some reason, the assignment is failing to read some fields into the temp variable declared as the connection type.  Please schedule a zoom call so we can show the issue... we will upload a document that shows the screenshots but it is easier to explain during a call.  Please send zoom to lilybell.calderon@gmail.com - between 8am-10am EST
-
-**Status:** Closed
 
 **Closing Notes:**
 The final solution was to use a subprocess instead of head and tail list processing. After doing this, it was consistently failing only if our main listener process was not published/outdated. The issue got resolved after publishing the outdated asset
 
 ---
 
-## 4312394 - P3 - KRONOS Dev Incorporated - Querying List of Process Objects - 2022-04-22
+# Querying List of Process Objects
+
+**Case Number:** 4312394
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2022-04-22
 
 **Description:**
 I used to be able to query a list of process objects - I created a custom process object which I load with data from a SQL lookup table.  I am trying to avoid connecting to the DB and querying the SQL table for every record I process so I load the data into the ProcessObject list and pass it on to the subprocess for lookup - I want to lookup from the Process Object instead of the SQL table.  I remember we used to be able to read the list of PO using Query to  find my data - but now Query is no longer a choice? What am I doing wrong?
-
-**Status:** Closed
 
 **Closing Notes:**
 We don&#39;t have a query option on the custom process objects. It will be through XQuery
@@ -2615,19 +3377,33 @@ The Xquery shared on the call is helpful for this requirement.
 
 ---
 
-## 4309606 - P2 - Kronos Incorporated Dev - Issue with Informatica CAI Cloud Process - 2022-04-18
+# Issue with Informatica CAI Cloud Process
+
+**Case Number:** 4309606
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-04-18
 
 **Description:**
 Getting this System Timeout Exception on our cloud process which is called from Salesforce Outbound Message. This was originally calling subprocesses running SecureAgent. Process takes more than 5 minutes to complete and so as per recommendation from Informatica, tried moving first 2 called subprocesses to Cloud to avoid timeout. It worked once – but ended up with TimeoutException again.  However, it hasn’t ran again since.  We are now consistently getting this NullSubflow error and we are no longer able to run this successfully.
-
-**Status:** Closed
 
 **Closing Notes:**
 I informed Bey that the 5 minute timeout when a Cloud process invokes an agent subprocess is not configurable and if subprocess runtimes are &gt; 5minutes a workaround is necessary (milestone step or other solution).
 
 ---
 
-## 4309095 - P3 - Kronos Incorporated Dev - Performance degradation in DEV - 2022-04-15
+# Performance degradation in DEV
+
+**Case Number:** 4309095
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-04-15
 
 **Description:**
 Performance degradation in DEV. Team experiencing intermittent issues with editing and publishing CAI processes. It takes more than a minute just to edit a process - longer to publish processes. Sometimes, after making changes, need to log out and log back into Informatica in order to see the changes.
@@ -2636,8 +3412,6 @@ Due to several projects in progress in parallel, number of developers working in
 Performance issues / slowness will directly impact our dev efforts and impact timelines. 
 
 Please advise.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">The following analysis was shared with the customer on this issue:</span>
@@ -2655,38 +3429,56 @@ You can also track the change request ICAI-29865 through https://network.informa
 
 ---
 
-## 4308828 - P2 - Kronos Incorporated - Issue with Informatica CAI Salesforce Connection - 2022-04-14
+# Issue with Informatica CAI Salesforce Connection
+
+**Case Number:** 4308828
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-04-14
 
 **Description:**
 Issues with Salesforce Connection from Informatica CAI not synching correctly.  Field in custom object in Salesforce showing up with different data type in Metadata - also not appearing in Informatica process when trying to use in assignment.  Also, experiencing intermittent issues with editing and publishing CAI processes. It takes more than a minute just to edit a process - longer to publish processes. Sometimes, after making changes, need to log out and log back into Informatica in order to see the changes.
-
-**Status:** Closed
 
 **Closing Notes:**
 The Autonumber field in Salesforce shows as a string in the CAI connection. You can convert the string auto number to integer using xs:int($stringVariableGoesHere)
 
 ---
 
-## 4303977 - P2 - kDoSzQdObwUf3aZWGFLyIC - Fault  All Primary keys are not specified. - 2022-04-05
+# Fault  All Primary keys are not specified.
+
+**Case Number:** 4303977
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-04-05
 
 **Description:**
 Process Subprocess_PSA_SFOppOBMClosedLost_OpenAir_Update (in OpenAir Folder), queries a set of database records, data is returned. The set of records are passed to subprocess
 SubProcess_OpenAir_Read_iHUB_PSA_OpenAir_Sync via Run on each object in list until ...
 The of SubProcess_OpenAir_Read_iHUB_PSA_OpenAir_Sync  fails with the error.
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue was with the passing of temp.temp_OpenAirSyncObjects2.OPENAIR_OBJECTID. as an input field. Once removed, the issue was resolved.
 
 ---
 
-## 4298068 - P2 - kDoSzQdObwUf3aZWGFLyIC - Meta-data for CONNIHUB-SRCSTG Not Found - 2022-03-24
+# Meta-data for CONNIHUB-SRCSTG Not Found
+
+**Case Number:** 4298068
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-24
 
 **Description:**
 Several times today, Mar 24 2022, we have received this message. The connect tests ok.
-
-**Status:** Closed
 
 **Closing Notes:**
 The Subprocess <b style="font-size: 14px;">Subprocess_PSA_SFOppOBMNewProject_SRCSTG_Insert</b><span style="font-size: 14px;"> is published on the secure agent group (which has 2 secure agents), but the connection </span><b style="font-size: 14px;">ConnIHUB-SRCSTG</b><span style="font-size: 14px;"> is published only on </span>dap-infocloud1.us.kronos.com.
@@ -2696,15 +3488,21 @@ Once both subprocess and connection are on the same configuration, issue was res
 
 ---
 
-## 4288736 - P2 - kDoSzQdObwUf3aZWGFLyIC - XPST0003 XQuery syntax error when deploying valid Process - 2022-03-06
+# XPST0003 XQuery syntax error when deploying valid Process
+
+**Case Number:** 4288736
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-06
 
 **Description:**
 When attempting to deploy valid process Process_ConcurSAE_OpenAir_Expense_SummaryEmail(Location: 	
 Integrations\OpenAir) to receive the error.  The issue is with temp field temp_HTML_Style with content: 
 
 &lt;style type=&quot;text/css&quot;&gt; .TitleText{padding: 0px 10px 0px 10px;font: 10pt Arial,Helvetica;color: #000000;background-color: #FFFFFF;border-bottom: solid 1px #C4C4C4;border-right: solid 1px #E3E3E3;} .HeaderText{width: 250px;} .RowText { padding: 0px 10px 0px 10px; font: 10pt Arial,Helvetica; color: #000000; background-color: #FFFFFF; border-bottom: solid 1px #C4C4C4; border-right: solid 1px #E3E3E3;} &lt;/style&gt;
-
-**Status:** Closed
 
 **Closing Notes:**
 Thanks for your time over the meeting. Please find MOM below.
@@ -2714,26 +3512,38 @@ Feel free to add anything that I may have missed. I will keep this case open for
 
 ---
 
-## 4287036 - P3 - kDoSzQdObwUf3aZWGFLyIC - JIRA connection - 2022-03-02
+# JIRA connection
+
+**Case Number:** 4287036
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-02
 
 **Description:**
 I am trying to create a service connector to get the data form JIRA by using the below url and when testing it shows  " HTTP Status:200' which means success, but not showing the results from JIRA. I tested the same URL from postman and it shows the Issue related information for the issue 6642109. we are using basic auth to connect to JIRA.
 
 https://jirastage/rest/api/2/issue/6642109
 
-**Status:** Closed
-
 **Closing Notes:**
 The customer is working internally to find out JIRA stage server details, will open a new ticket if we still experience the jira connectivity.
 
 ---
 
-## 4285963 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Question on ICRT capability - 2022-03-01
+# Question on ICRT capability
+
+**Case Number:** 4285963
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-03-01
 
 **Description:**
 Hi Team, We have two secure agent and using secure agent group for Load balancing purpose but we're looking option to achieve HA Process server .Could you please let us know if Informatica cloud has any solution available for HA ? Another question on CAI process scheduled on agent level how can we have load balancing and HA for this ? Thanks, Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 For Load balancing and disaster recovery, you go ahead and install multiple agents in your Org and have them assigned under a single run time environment.(This need Agent group license)Make sure that all the resources(connections that you create, parameter files) are accessible from all the agents in the group.
@@ -2745,7 +3555,15 @@ With this setup, even if one the agents goes down for any reasons, the other age
 
 ---
 
-## 4281194 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CAI processes not opening in Application integration and console - 2022-02-18
+# CAI processes not opening in Application integration and console
+
+**Case Number:** 4281194
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-02-18
 
 **Description:**
 Hi Team,
@@ -2755,27 +3573,39 @@ We're not able to open CAI process in application integration and  application i
 Thanks
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Use4 latency issue as part of &quot;CTP-137402&quot; , which is resolved and not seen.
 
 ---
 
-## 4276342 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able to connect to Azure Service Bus using AMQP connector - 2022-02-09
+# Not able to connect to Azure Service Bus using AMQP connector
+
+**Case Number:** 4276342
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-02-09
 
 **Description:**
 Not able to subscribe to the messages in CAI process
 Not sure if the connection is configured correctly as test connection option is disabled for type AMQP
-
-**Status:** Closed
 
 **Closing Notes:**
 You have resolved the issue from your side.
 
 ---
 
-## 4257109 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS SSO configuration - 2022-01-03
+# IICS SSO configuration
+
+**Case Number:** 4257109
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-01-03
 
 **Description:**
 Hi Team,
@@ -2785,8 +3615,6 @@ Does Informatica provides vanity URL for SSO configuration or we only need creat
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 IICS generates a URL which is Informatica Cloud Platform SSO which is a unique url to login to the org.
 <img src="/servlet/rtaImage?eid=5006S00001qMpLX&amp;feoid=00N3f000000Jhqg&amp;refid=0EM6S000004Kb9i"></img>
@@ -2795,7 +3623,15 @@ If you require to have a vanity url for this. We request you to please reach out
 
 ---
 
-## 4235971 - P2 - kDoSzQdObwUf3aZWGFLyIC - CAI Salesforce connection from two different Salesforce Orgs - 2021-11-16
+# CAI Salesforce connection from two different Salesforce Orgs
+
+**Case Number:** 4235971
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-16
 
 **Description:**
 Hi,
@@ -2815,8 +3651,6 @@ You can change the linked Salesforce organization when you install a managed pac
 
 thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 Thanks for your time on the zoom meeting. Following is the meeting summary 
 <ol><li>Verified the ICRT managed package and it is available in the salesforce org </li><li>Looking at the user configured in the CAI App connection, the user belongs to a custom profile whereas it is expected to be an administrator profile </li><li>After testing the connection with your salesforce user id, the connection test worked as expected. </li></ol>Please check the profile for the user used in the CAI app connection and add it to the admin profile
@@ -2825,7 +3659,15 @@ Thanks for your time on the zoom meeting. Following is the meeting summary
 
 ---
 
-## 4233811 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Production job are failing intermittent since November 9th - 2021-11-11
+# Production job are failing intermittent since November 9th
+
+**Case Number:** 4233811
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-11-11
 
 **Description:**
 All the application integration jobs that are running on Cloud are failing intermittent  from Tuesday Nov 9th. They are failing in all environments, no change in the code. There is no error in the process, the last step showing the warning symbol. Attached the screen capture of production failed jobs and process flow execution for one of the process "SaaSHR_Account_Order_Integration_Process", and faulted process id: 643451608981954560
@@ -2838,14 +3680,20 @@ Duration (HH:MM:SS.sss): 	00:00:58.563
 Username: 	
 Runtime Environment: 	Cloud
 
-**Status:** Closed
-
 **Closing Notes:**
 This is a duplicate case of 04232926
 
 ---
 
-## 4232926 - P3 - 1PvDLigbbUMlt6GfKWsb4C - ICRT process intermittently failing - 2021-11-10
+# ICRT process intermittently failing
+
+**Case Number:** 4232926
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-11-10
 
 **Description:**
 Hi Team,
@@ -2862,14 +3710,20 @@ Process id -  642999832600240128
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
  The fix for the bug ICAI-27330 has been scheduled in the December Off cycle.
 
 ---
 
-## 4214994 - P2 - 1PvDLigbbUMlt6GfKWsb4C - ICRT Scheduled disabled in prod - 2021-10-06
+# ICRT Scheduled disabled in prod
+
+**Case Number:** 4214994
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2021-10-06
 
 **Description:**
 Hi Team,
@@ -2883,8 +3737,6 @@ Could you please check on cloud logs and let us know how can these schedule disa
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 We checked and found that the schedules were disabled due to a defect ICAI-26237 from our side, the same we can verify in our logs.
 This issue is already fixed and will be deployed in the November release.
@@ -2892,7 +3744,15 @@ This issue is already fixed and will be deployed in the November release.
 
 ---
 
-## 3631034 - P3 - kDoSzQdObwUf3aZWGFLyIC - Custom property missing in secure agent and CMI Streaming Agent agent in starting status - 2021-07-19
+# Custom property missing in secure agent and CMI Streaming Agent agent in starting status
+
+**Case Number:** 3631034
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-07-19
 
 **Description:**
 Hi Team 
@@ -2910,8 +3770,6 @@ Log and custom properties screenshot attached in case .
 Thanks.
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <a id="key-val" href="https://infajira.informatica.com/browse/ER-5896" target="_blank">ER-5896</a> has been opened for this issue 
 
@@ -2919,7 +3777,15 @@ Once you enable you will see those services in the enable/disable services. So y
 
 ---
 
-## 3631032 - P3 - 1PvDLigbbUMlt6GfKWsb4C - PostgreSQL database of Process Server post IICS release - 2021-06-29
+# PostgreSQL database of Process Server post IICS release
+
+**Case Number:** 3631032
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-06-29
 
 **Description:**
 Hi Team,
@@ -2933,8 +3799,6 @@ https://network.informatica.com/docs/DOC-18945
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 PostgresqlUpgrade12  
 no need to upgrade again post release to 12.6 since currently you are using 12.4.
@@ -2943,7 +3807,15 @@ That option of 12.6 is mostly applicable for the users with GLIBC version lower 
 
 ---
 
-## 3631027 - P2 - 1PvDLigbbUMlt6GfKWsb4C - <avHost:reason>kronos.my.salesforce.com: Name or service not known</avHost:reason> - 2021-05-07
+# <avHost:reason>kronos.my.salesforce.com: Name or service not known</avHost:reason>
+
+**Case Number:** 3631027
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2021-05-07
 
 **Description:**
 we have real time integration between Salesforce to ServiceNow implemented in Application Integration. sometimes the job is failing with the error message <avHost:reason>kronos.my.salesforce.com: Name or service not known</avHost:reason>.
@@ -2961,8 +3833,6 @@ Fault Part: <aetgt:faultResponse xmlns:aetgt="http://schemas.active-endpoints.co
    <avHost:reason>kronos.my.salesforce.com: Name or service not known</avHost:reason>
 </aetgt:faultResponse>
 
-**Status:** Closed
-
 **Closing Notes:**
 I checked internally and found that the error &lt;avHost:reason&gt;<a href="https://urldefense.com/v3/__https://kronos.my.salesforce.com/__;!!KpaPruflFCEp!0MkBy924MMee2BNl_IXD8FP8XtsTYSNPZ689XdoRbZ4q45tKA97ebQe3rWE6dff4rg$" target="_blank">kronos.my.salesforce.com</a>: Name or service not known&lt;/avHost:reason&gt; will occur normally if there&#39;s any issue at the Salesforce end.
 
@@ -2970,7 +3840,15 @@ Please involve Salesforce team in this issue, and check with them if they are ab
 
 ---
 
-## 3631056 - P1 - 1PvDLigbbUMlt6GfKWsb4C - App integration process failed to connect to Salesforce using Rest API - 2021-02-18
+# App integration process failed to connect to Salesforce using Rest API
+
+**Case Number:** 3631056
+
+**Priority:** P1
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-18
 
 **Description:**
 We recently deployed a process to production, we are using SF RestAPI to login to Salesforce, get Bearer token and call a APEX class. this is working in non-production. but this process is failed in production. When I test the Service Connector for login that is working fine. we republished Service Connector, App Connector, Child process and parent process but still failing. 
@@ -2986,8 +3864,6 @@ All the above are configured to run on local agent.
 
 This is impacting the business, your quick response is greatly appreciated.
 
-**Status:** Closed
-
 **Closing Notes:**
 Found this error in logs:
 
@@ -2997,7 +3873,15 @@ After reimporting the process and publishing it, the issue was resolved.
 
 ---
 
-## 3631057 - P1 - 2pXEyFTUC26jkSNDsVoPwO - IICS Feb'21 testing in preview environment - 2021-02-16
+# IICS Feb'21 testing in preview environment
+
+**Case Number:** 3631057
+
+**Priority:** P1
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-02-16
 
 **Description:**
 This ticket is opened to address the issues that we are facing in IICS preview environment for IICS Feb'21 Release
@@ -3009,14 +3893,20 @@ Org id: 2pXEyFTUC26jkSNDsVoPwO (preview environment)
 Same error when validating another process "sub-SFDC-FlexeraOrderProcess"
 sub-SFDC-FlexeraOrderProcess holds a reference that does not match the current name. Please select the intended target to correct this discrepancy
 
-**Status:** Closed
-
 **Closing Notes:**
 Fix was deployed for EBF ICAI-23493, which resolved the issue for customer.
 
 ---
 
-## 3631049 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Please share bug status -CLDDI-5567 - 2021-02-15
+# Please share bug status -CLDDI-5567
+
+**Case Number:** 3631049
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-15
 
 **Description:**
 Hi Team,
@@ -3026,8 +3916,6 @@ Please share Bug status -CLDDI-5567.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 
 Kindly be advised the bug referred CLDDI-5567 has been addressed in R36 which is February Major release 2021. You should no longer notice high CPU usage on downloading error files from UI when the the file does not exist. Can you please validate and let me know if you have any further queries.
@@ -3035,7 +3923,15 @@ Kindly be advised the bug referred CLDDI-5567 has been addressed in R36 which is
 
 ---
 
-## 3631059 - P3 - 1PvDLigbbUMlt6GfKWsb4C - question at (IICS) February 2021 major release on Feb 20 - 2021-02-12
+# question at (IICS) February 2021 major release on Feb 20
+
+**Case Number:** 3631059
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-12
 
 **Description:**
 For (IICS) February 2021 major release on Feb 20, what user needs to do?
@@ -3043,14 +3939,20 @@ For (IICS) February 2021 major release on Feb 20, what user needs to do?
 Our current PostgreSQL version is 9.5.2, to upgrade to 12.4 during release, can Informatica do it?
 If users to do upgrade, we have to do it on our eight agent servers one by one, do we need to shutdown application integration job before upgrade?
 
-**Status:** Closed
-
 **Closing Notes:**
 Provided information about postgreSQL upgrade
 
 ---
 
-## 3631062 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please enable MassIngestionRuntime license in pre release environment - 2021-02-10
+# Please enable MassIngestionRuntime license in pre release environment
+
+**Case Number:** 3631062
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-02-10
 
 **Description:**
 Hi Team,
@@ -3063,14 +3965,20 @@ Org id - 2pXEyFTUC26jkSNDsVoPwO
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 3631048 - P3 - kDoSzQdObwUf3aZWGFLyIC - Tracing Level Verbose is not showing any data in Service Corrector after the process has been ran - 2021-01-26
+# Tracing Level Verbose is not showing any data in Service Corrector after the process has been ran
+
+**Case Number:** 3631048
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-01-26
 
 **Description:**
 Hi,
@@ -3084,14 +3992,20 @@ and here is the process details
 2) This the sub process sub_SaaSHR_InvoiceGenerator_Create: Tracing Level set to Verbose . This process has a service connector and when the process is executed, it's not showing any input and output from the service connector
 3) This is sub process within the above sub process sub_SaaSHR_InvoiceGeneratoritems_Create: Tracing Level set to Verbose . This process has a service connector and when the process is executed, it's shows input and output from the service connector
 
-**Status:** Closed
-
 **Closing Notes:**
 ICAI-19355 &amp; ICAI-19356 were created to address the issue. Guided customer on how to check automatedstepinput to get the values. Marking this case as complete for now, please feel free to re-open if the issue is not completely resolved or observe the issue again.
 
 ---
 
-## 3631050 - P2 - kDoSzQdObwUf3aZWGFLyIC - Salesforce Advanced Approval API - 2021-01-20
+# Salesforce Advanced Approval API
+
+**Case Number:** 3631050
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-01-20
 
 **Description:**
 Salesforce released Advanced Approval API in Spring 2021 version. and that requires calling Approval API using RestAPI. Please let me know if Informatica Cloud Application integration supports calling salesforce Rest API.
@@ -3101,14 +4015,20 @@ Ii am available for a call Thursday 8-10am ET if needed.  Attached document show
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue got resolved after testing the login action from agent instead of cloud
 
 ---
 
-## 3631040 - P2 - kDoSzQdObwUf3aZWGFLyIC - java.net.SocketException: Connection reset - 2021-01-11
+# java.net.SocketException: Connection reset
+
+**Case Number:** 3631040
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-01-11
 
 **Description:**
 Hi Team,
@@ -3124,14 +4044,20 @@ We're consuming third party webservice in ICRT and recently vendor updated proto
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer has resolved the issue and have requested for case closure.
 
 ---
 
-## 3631038 - P3 - 1PvDLigbbUMlt6GfKWsb4C - bug ICAI-15893 status - 2020-12-23
+# bug ICAI-15893 status
+
+**Case Number:** 3631038
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-12-23
 
 **Description:**
 Hi Team,
@@ -3144,22 +4070,26 @@ As par case 02787497 ,this should fix in early Q1 2021.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 We heard back from our PM team and they informed us that the bug will be considered and tentatively planned this year during the prioritization phase.
  
 
 ---
 
-## 4018485 - P2 - kDoSzQdObwUf3aZWGFLyIC - http request for google protected cloud function - 2020-10-05
+# http request for google protected cloud function
+
+**Case Number:** 4018485
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-10-05
 
 **Description:**
 I have a google service account with json key and want to execute http request for google protected cloud function. I have checked the google connectors, but I don't see any thing specific to call a google cloud function. Please advise how can I call google cloud function.
 
 Thank you
-
-**Status:** Closed
 
 **Closing Notes:**
 Suggested to use the function dsig:signWithKeyString to generate the JWT token.
@@ -3168,7 +4098,15 @@ There was one issue observed i.e. invalidKeyException and that was because the K
 
 ---
 
-## 4018478 - P2 - 2pXEyFTUC26jkSNDsVoPwO - FileProcessor Connector missing in Sandbox (	 2pXEyFTUC26jkSNDsVoPwO) - 2020-09-25
+# FileProcessor Connector missing in Sandbox (	 2pXEyFTUC26jkSNDsVoPwO)
+
+**Case Number:** 4018478
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2020-09-25
 
 **Description:**
 Hi Team,
@@ -3183,26 +4121,38 @@ Dev org.- 	kDoSzQdObwUf3aZWGFLyIC
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018479 - P3 - 1P2DhYcNZRfbIr1qDvuSkg - Application Integration process payload is truncated - 2020-09-24
+# Application Integration process payload is truncated
+
+**Case Number:** 4018479
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2020-09-24
 
 **Description:**
 We have a process "UpsertSNToSFCase"  that integrated ServiceNow Incidents with Salesforce. This process running fine, but when I look at "Advanced view" of a process run I don't see any input data and it shows a message "<dataPayloadTruncated> + logMessageTruncated + </dataPayloadTruncated>". We have noticed this twice, please advise if any setting have to be updated.
-
-**Status:** Closed
 
 **Closing Notes:**
 ICAI-21127 has been created to address the issue with log message. Marking this case as complete for now, please feel free to re-open if the issue is not completely resolved or observe the issue again.
 
 ---
 
-## 4018467 - P2 - 1PvDLigbbUMlt6GfKWsb4C - How to clear suspended process from console - 2020-09-18
+# How to clear suspended process from console
+
+**Case Number:** 4018467
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-18
 
 **Description:**
 Hi Team,
@@ -3212,15 +4162,21 @@ We have so many processes in the suspended state in ICRT console. Could you plea
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Suspended processes can&#39;t be cleared using the console config 
 hence need to be cleared manually using the DB
 
 ---
 
-## 4018470 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Please reopen case 02813142 - 2020-09-11
+# Please reopen case 02813142
+
+**Case Number:** 4018470
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-11
 
 **Description:**
 Hi team,
@@ -3236,22 +4192,26 @@ Process-IOSD-IICS-AI-PROCESS -  12745898
 
 All logs attached .Please troubleshoot this .
 
-**Status:** Closed
-
 **Closing Notes:**
 <table border="0" cellpadding="0" cellspacing="0"><tbody><tr><th colspan="1" rowspan="1"><a href="" target="_blank">ICAI-20360</a></th></tr></tbody></table>
  is raised for this issue 
 
 ---
 
-## 4018468 - P3 - kDoSzQdObwUf3aZWGFLyIC - Update mapping config properties using Rest API - 2020-09-11
+# Update mapping config properties using Rest API
+
+**Case Number:** 4018468
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-09-11
 
 **Description:**
 I am trying to update Mapping config task using Rest API from Cloud Application Integration, but I am getting error message “<root><code>APP_13431</code><description>Type value should not be empty in the request body.</description><type>error</type><statusCode>403</statusCode></root>”.
  
 Please let me know how can I pass JSON in the body.
-
-**Status:** Closed
 
 **Closing Notes:**
 Customer was making use of a Service Connector in a CAI process to interact with the IICS Rest API.
@@ -3270,7 +4230,15 @@ Customer then confirmed for case closure
 
 ---
 
-## 4018461 - P2 - kDoSzQdObwUf3aZWGFLyIC - Bulk import option IICS - 2020-08-15
+# Bulk import option IICS
+
+**Case Number:** 4018461
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-08-15
 
 **Description:**
 Hi Team,
@@ -3296,8 +4264,6 @@ Second question ,While importing with Rest API ,if we have to reuse connection a
 Thanks .
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 &gt;Explained that there is no direct way to import/export multiple assets
 -&gt;Manually we can select all the assets and then import or export them in the org
@@ -3308,7 +4274,15 @@ As confirmed I am marking this for closure
 
 ---
 
-## 4018518 - P3 - 5mSeGwC5wLNftiAWL1ddup - ICRT process is stuck - 2020-07-22
+# ICRT process is stuck
+
+**Case Number:** 4018518
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-07-22
 
 **Description:**
 Hi Team,
@@ -3319,14 +4293,20 @@ ICRT process id - 465672143251046400 was long running and automatically faulted 
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 marking for soft closure since teh issue is not seen now,
 
 ---
 
-## 4018531 - P3 - kDoSzQdObwUf3aZWGFLyIC - Registering oauthcallback URL in informatica - 2020-06-17
+# Registering oauthcallback URL in informatica
+
+**Case Number:** 4018531
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-17
 
 **Description:**
 Hi,
@@ -3351,8 +4331,6 @@ https://<Informatica cloud hosting facility for your organization>/ma/proxy/oaut
 
 I would need help where we register this url?
 
-**Status:** Closed
-
 **Closing Notes:**
 As we follow the standard OAuth2 server-to-server Client Credentials Grant flow (<a href="https://urldefense.com/v3/__https://tools.ietf.org/html/rfc6749*section-4.4__;Iw!!KpaPruflFCEp!zXS47wyhp2DyBQPzpxraMepi5SZSAGq6Kh77FunSBiir7J4sCCi0s44ThmHdwOZLkQ$" target="_blank">https://tools.ietf.org/html/rfc6749#section-4.4</a>), there is no callback URL in this implementation of the standard flow.
 
@@ -3361,7 +4339,15 @@ Hence, currently there is no way to specify the callback url for Oauth authentic
 
 ---
 
-## 4018437 - P3 - kDoSzQdObwUf3aZWGFLyIC - API to get process details running on cloud server - 2020-06-16
+# API to get process details running on cloud server
+
+**Case Number:** 4018437
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-16
 
 **Description:**
 Hi Team ,
@@ -3372,19 +4358,23 @@ We're looking API to get process details which are running on cloud server .Plea
 Thanks,
 Inderjeet singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Based on the updates from our internal team, the fix for this bug will be made available by early Q1 2021 and you can track the updates in change tracking of informatica network portal. 
 
 ---
 
-## 4018502 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Cloud Rest API not returning process data - 2020-06-11
+# Cloud Rest API not returning process data
+
+**Case Number:** 4018502
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-06-11
 
 **Description:**
 we are using this api (http://localhost:7080/process-engine/services/AeProcessManagement)to fetch the process details running on the agent .A process started running on 9th june and was hanged so we killed that on 11 june but the data for that process is not returned in the api results .The data should be returned as the status of the process changed today to faulted but it was not returned. Need to understand why api has not returned this record because ideally as status got updated today it should return the record.
-
-**Status:** Closed
 
 **Closing Notes:**
 We troubleshooted and found that the process which is fetching process logs, will always fetch only last 300 records, with the current filter settings.
@@ -3414,26 +4404,38 @@ For example, you can have one process which queries your database and search for
 
 ---
 
-## 4018521 - P3 - kDoSzQdObwUf3aZWGFLyIC - In Application Integration : Create Step  is not listing all fields of Salesforce. - 2020-05-20
+# In Application Integration : Create Step  is not listing all fields of Salesforce.
+
+**Case Number:** 4018521
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-20
 
 **Description:**
 Hi,
 
 For CASE creation in Salesforce , I am using Create step but all the fields are not listed for creation step. Whereas if i create a temp variable of case type and use it in assignment it shows all the attributes which is strange.
 
-**Status:** Closed
-
 **Closing Notes:**
 Salesforce field permission issue
 
 ---
 
-## 4018522 - P3 - 5mSeGwC5wLNftiAWL1ddup - Not getting the Service connection Logs - 2020-05-12
+# Not getting the Service connection Logs
+
+**Case Number:** 4018522
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-05-12
 
 **Description:**
 I am not getting the log of the service connection always. Sometimes i get sometime i dont. I really need those logs to track the error. So please let me know why i am not able to see the logs always.
-
-**Status:** Closed
 
 **Closing Notes:**
 This issue is identified as a bug and it is being tracked through ICAI-19355.
@@ -3445,7 +4447,15 @@ Use the advanced view to look at the logs for service step 
 
 ---
 
-## 4018528 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Cloud Application Integration  Upgrading Salesforce API from version 39 to 45 - 2020-05-11
+# Cloud Application Integration  Upgrading Salesforce API from version 39 to 45
+
+**Case Number:** 4018528
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-05-11
 
 **Description:**
 On Cloud Application Integration, we are currently using Salesforce API version 39 and planning to upgrade to version 45, and have the below questiong
@@ -3464,14 +4474,20 @@ g) After we upgrade managed package, do we have to republish any objects on Clou
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 Answered all queries about Salesforce connection and managed package. Marking this case as complete for now, please feel free to re-open if the issue is not completely resolved or observe the issue again.
 
 ---
 
-## 4018527 - P3 - kDoSzQdObwUf3aZWGFLyIC - Process Management API - 2020-04-27
+# Process Management API
+
+**Case Number:** 4018527
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-04-27
 
 **Description:**
 Hi,
@@ -3483,8 +4499,6 @@ I want to get the names processes existing in my Application Integration Module 
 
 Let me know how can i get that or is there some other API for that?
 
-**Status:** Closed
-
 **Closing Notes:**
 Thanks for the time over the zoom meeting.
 
@@ -3492,7 +4506,15 @@ We were able to connect and query the AEPLAN table for the names of the processe
 
 ---
 
-## 4018530 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Long running process in ICRT - 2020-04-20
+# Long running process in ICRT
+
+**Case Number:** 4018530
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-04-20
 
 **Description:**
 Hi Team,
@@ -3505,8 +4527,6 @@ Please assign this case to offshore team.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Based on the further analysis of the logs and updates from our internal team, below are observations: 
 
@@ -3516,12 +4536,18 @@ To have more insight, not much details were available since the process instance
 
 ---
 
-## 4018436 - P3 - 5mSeGwC5wLNftiAWL1ddup - Not getting the Service connection Logs - 2020-04-16
+# Not getting the Service connection Logs
+
+**Case Number:** 4018436
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-04-16
 
 **Description:**
 I am not getting the log of the service connection always. Sometimes i get sometime i dont. I really need those logs to track the error. So please let me know why i am not able to see the logs always.
-
-**Status:** Closed
 
 **Closing Notes:**
 Since the issue is not occuring again, this case will be soft closed.
@@ -3530,7 +4556,15 @@ When the issue happens again, requested to re-open this case to check further 
 
 ---
 
-## 4018438 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Application Integration - Error message details - 2020-04-06
+# Application Integration - Error message details
+
+**Case Number:** 4018438
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-04-06
 
 **Description:**
 Hi,
@@ -3538,8 +4572,6 @@ Hi,
 Using API, how can we fetch the error details of a process? Currently, we are able to fetch process details but not the error messages.
 
 Thanks
-
-**Status:** Closed
 
 **Closing Notes:**
  This can be achieved using error handling at the process level, such that you put customer error handling so that as soon as process fails you will have the fault variable.
@@ -3554,7 +4586,15 @@ I have asked team to prioritize it but as of now we have these API&#39;s only av
 
 ---
 
-## 4018452 - P1 - kDoSzQdObwUf3aZWGFLyIC - Application integration console very slow - 2020-03-27
+# Application integration console very slow
+
+**Case Number:** 4018452
+
+**Priority:** P1
+
+**Environment:** Unknown
+
+**Created Date:** 2020-03-27
 
 **Description:**
 Hi Team,
@@ -3564,15 +4604,21 @@ Application integration is very slow on pod 4 .Could you please check if any act
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 VPN connectivity problem and slowness.
 Isuse resolved after disconnecting the VPN
 
 ---
 
-## 4018454 - P3 - 1PvDLigbbUMlt6GfKWsb4C - ICRT/ Application Integration - APIs - 2020-03-26
+# ICRT/ Application Integration - APIs
+
+**Case Number:** 4018454
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-03-26
 
 **Description:**
 Hi,
@@ -3582,8 +4628,6 @@ ICRT/ Application Integration - APIs:
 Is it possible to get process schedules using APIs? Example: Process1 runs every 30 mins, so we need to get this details.
 
 Thanks
-
-**Status:** Closed
 
 **Closing Notes:**
 &gt; Shared the Api to get shedule information -
@@ -3609,7 +4653,15 @@ We have asked team to prioritize it, as of now we have these API&#39;s only avai
 
 ---
 
-## 4018455 - P3 - 1PvDLigbbUMlt6GfKWsb4C - ICRT - Set alerts on Suspended Jobs - 2020-03-26
+# ICRT - Set alerts on Suspended Jobs
+
+**Case Number:** 4018455
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-03-26
 
 **Description:**
 Hi,
@@ -3617,8 +4669,6 @@ Hi,
 For ICRT/ Application Integration - How can we set up the alert notification for suspended jobs?
 
 Thanks
-
-**Status:** Closed
 
 **Closing Notes:**
 &gt; Helped configuring alert service.
@@ -3631,7 +4681,15 @@ Closing this case since we did not hear back from you after multiple follow ups,
 
 ---
 
-## 4018453 - P2 - 1PvDLigbbUMlt6GfKWsb4C - IICS AI processes stuck in Suspended state - 2020-03-26
+# IICS AI processes stuck in Suspended state
+
+**Case Number:** 4018453
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2020-03-26
 
 **Description:**
 Hello Support Team,
@@ -3641,8 +4699,6 @@ for few IICS processes showing in suspended state, while checking Advance view l
 So here my expectation is, in case of any fault main process should be in faulted state so ;we can take appropriate action on it.
 
 Refer attachments for few suspended processes.
-
-**Status:** Closed
 
 **Closing Notes:**
 I went through the logs and here is my analysis.
@@ -3661,7 +4717,15 @@ Please feel free to reopen if the issue occurs again. 
 
 ---
 
-## 4018446 - P3 - kDoSzQdObwUf3aZWGFLyIC - WSDL assistance required for Informatica Application Integration. - 2020-03-11
+# WSDL assistance required for Informatica Application Integration.
+
+**Case Number:** 4018446
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-03-11
 
 **Description:**
 Need Assistance for Informatica Cloud Application Integration. 
@@ -3672,14 +4736,20 @@ https://dap-infocloud1.us.kronos.com:7443/process-engine/services/AeProcessManag
 
 is not fetching the correct wsdl. When i tried to consume it for creating service connector it says malformed.
 
-**Status:** Closed
-
 **Closing Notes:**
 WSDL need to be exported in SOA API ,since all the required functions are not available in service connector
 
 ---
 
-## 4018444 - P3 - 1PvDLigbbUMlt6GfKWsb4C - ICRT process long running in prod - 2020-02-20
+# ICRT process long running in prod
+
+**Case Number:** 4018444
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-02-20
 
 **Description:**
 Hi Team,
@@ -3688,8 +4758,6 @@ Attached ICRT process running longer in IICS prod Org .Could you please check an
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 Please find our analysis on the issue -
@@ -3733,7 +4801,15 @@ Closing the case since we did&#39;t hear back from you, for any further queries 
 
 ---
 
-## 4018442 - P2 - 5mSeGwC5wLNftiAWL1ddup - assignment task property not visible with ready access - 2020-02-06
+# assignment task property not visible with ready access
+
+**Case Number:** 4018442
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2020-02-06
 
 **Description:**
 Hi Team,
@@ -3742,14 +4818,20 @@ In ICRT, Developers aren't able to see assignment task property in few assignmen
 
 Attached screenshot .
 
-**Status:** Closed
-
 **Closing Notes:**
 &#39;ICAI-17227&#39; has been opened for this issue where content type value is not visible with readonly permission
 
 ---
 
-## 4018443 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Discontinuation of the TLS 1.0 and 1.1 Security Protocols for Use with Cloud API Gateway Endpoints - 2020-02-04
+# Discontinuation of the TLS 1.0 and 1.1 Security Protocols for Use with Cloud API Gateway Endpoints
+
+**Case Number:** 4018443
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-02-04
 
 **Description:**
 Hi Team,
@@ -3764,8 +4846,6 @@ In Q4 2019, a communication was sent regarding the discontinuation of the TLS 1.
 Thanks,
 Mickey Hoter,
 Informatica Product Management
-
-**Status:** Closed
 
 **Closing Notes:**
 Clarified that the notification was regarding discontinuing of clinets which does not support TLS 1.2 and calling APIM processes.
