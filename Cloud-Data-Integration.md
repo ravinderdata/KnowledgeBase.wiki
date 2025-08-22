@@ -1,5 +1,3 @@
-# Cloud Data Integration
-
 # In Pull window commit hash not listed
 
 **Case Number:** 4874205
