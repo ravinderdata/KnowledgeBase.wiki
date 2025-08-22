@@ -1,6 +1,14 @@
 # CLAIRE GPT
 
-## 4822621 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Claire GPT not working as expected - 2025-04-29
+# Claire GPT not working as expected
+
+**Case Number:** 4822621
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2025-04-29
 
 **Description:**
 Hi Team,
@@ -9,8 +17,6 @@ We have been trying to explore Claire GPT by following IDMC demo on Claire GPT. 
 
 Attached an example of Data lineage request for which Claire responded with I didn't find any relevant information about the lineage
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to ensure that all prerequisites for exploring IDMC metadata in CLAIREGPT are followed as per the documentation provided: <a href="https://docs.informatica.com/data-governance-and-quality-cloud/claire-gpt/current-version/metadata-exploration/explore-metadata-of-assets-from-data-integration/prerequisites.html" target="_blank">Prerequisites for Metadata Exploration</a>.</li><li>Case is being soft closed since there has been no response from the customer.</li></ul>
 <h2>References:</h2>
@@ -18,12 +24,18 @@ Attached an example of Data lineage request for which Claire responded with I di
 
 ---
 
-## 4785539 - P2 - kDoSzQdObwUf3aZWGFLyIC - CLAIRE GPT - 2025-02-12
+# CLAIRE GPT
+
+**Case Number:** 4785539
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2025-02-12
 
 **Description:**
 Hi, can you please enable CLAIRE GPT for all UKG users.
-
-**Status:** Closed
 
 **Closing Notes:**
 <strong>Close Case Requested:</strong>I think it\&#39;s permission issue, I can access CLAIRE with admin access.
@@ -32,7 +44,15 @@ Hi, can you please enable CLAIRE GPT for all UKG users.
 
 ---
 
-## 4754203 - P2 - kDoSzQdObwUf3aZWGFLyIC - Requesting to enable ClaireGPT in our Dev Org - 2024-11-27
+# Requesting to enable ClaireGPT in our Dev Org
+
+**Case Number:** 4754203
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-11-27
 
 **Description:**
 As per Fareed Mohammed, we would like to request ClaireGPT to be enabled in our Informatica DEV Org.  See email below:
@@ -48,26 +68,38 @@ Please also check self service resources that could help with your testing:  CLA
 Regards,
 Fareed
 
-**Status:** Closed
-
 **Closing Notes:**
 The CLAIRE GPT has been enabled on the org kDoSzQdObwUf3aZWGFLyIC.
 
 ---
 
-## 4749340 - P2 - nan - IDMC Data Gateway Service not able to state - 2024-11-18
+# IDMC Data Gateway Service not able to state
+
+**Case Number:** 4749340
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-11-18
 
 **Description:**
 Please add idmc-data-gateway service custom license to the mentioned org
-
-**Status:** Closed
 
 **Closing Notes:**
 The IDMCDataGatewayService package has been enabled on the org kDoSzQdObwUf3aZWGFLyIC.
 
 ---
 
-## 4739807 - P2 - 1PvDLigbbUMlt6GfKWsb4C - IDMC Data Gateway Service not able to state - 2024-10-28
+# IDMC Data Gateway Service not able to state
+
+**Case Number:** 4739807
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-10-28
 
 **Description:**
 Hi 
@@ -75,8 +107,6 @@ Hi
 IDMC Data Gateway Service is starting state from last from Last Friday .Could you please check.
 
 Agentcore log and idmc log attached .
-
-**Status:** Closed
 
 **Closing Notes:**
 
