@@ -1,6 +1,14 @@
 # Cloud Data Integration
 
-## 4874205 - P2 - 5mSeGwC5wLNftiAWL1ddup - In Pull window commit hash not listed - 2025-08-20
+# In Pull window commit hash not listed
+
+**Case Number:** 4874205
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2025-08-20
 
 **Description:**
 Hi Team,
@@ -10,14 +18,20 @@ We're intermittently not seeing commit hash value in Pull section .Could you ple
 Thanks,
 Inderjeet Singh
 
-**Status:** Assess
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4855563 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Subtask not listed in Advanced task flow run in Monitor - 2025-07-10
+# Subtask not listed in Advanced task flow run in Monitor
+
+**Case Number:** 4855563
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2025-07-10
 
 **Description:**
 Hi team ,
@@ -28,14 +42,20 @@ taskflow run -id -TF_ukg_clarity_resources-1127841875305676800
 
 Attaching log file .
 
-**Status:** Research
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4843490 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Unable login on UI - 2025-06-16
+# Unable login on UI
+
+**Case Number:** 4843490
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2025-06-16
 
 **Description:**
 Hi Team ,
@@ -44,8 +64,6 @@ We unable to login on IICS UI POD 4
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 <ul><li>The issue has been resolved and access to the UI has been restored. </li><li>It is advised to stop the secure agent services if they are down, ensure no services are running on the agent machine, and then restart the secure agent. </li><li>If issues persist, refer to the following Knowledge Base articles for a clean restart:<ul><li>Windows: <a href="https://knowledge.informatica.com/s/article/000190627?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/000190627?language=en_US</a></li><li>Linux: <a href="https://knowledge.informatica.com/s/article/HOW-TO-Do-a-clean-restart-of-the-secure-agent-in-the-linux-server?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/HOW-TO-Do-a-clean-restart-of-the-secure-agent-in-the-linux-server?language=en_US</a></li></ul>
@@ -56,7 +74,15 @@ For further updates or details regarding this incident, please follow: <a href="
 
 ---
 
-## 4831738 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Operational insight alert - 2025-05-20
+# Operational insight alert
+
+**Case Number:** 4831738
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2025-05-20
 
 **Description:**
 Hi Team,
@@ -66,14 +92,20 @@ We're not receiving Operational insights alert after 05/11 .Could you please che
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The issue was identified as a known problem and a bug was raised for the same.</li><li>The issue has been resolved, and the customer was requested to verify if the alerts are now being received.</li></ul>
 
 ---
 
-## 4825867 - P3 - 1PvDLigbbUMlt6GfKWsb4C - User access review - 2025-05-07
+# User access review
+
+**Case Number:** 4825867
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-05-07
 
 **Description:**
 Hi Team,
@@ -92,14 +124,20 @@ Please let us know whether Informatica supports any such interface with third-pa
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised that Informatica does not have direct integration for IDMC users with third-party access governance platforms like Saviynt or Fast Path.</li><li>Suggested alternatives for identity management include using OKTA or AZURE IDP.</li><li>Case is being soft closed since there has been no response from the customer.</li></ul>
 
 ---
 
-## 4820998 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Best Practice for Git version control and deployment process - 2025-04-25
+# Best Practice for Git version control and deployment process
+
+**Case Number:** 4820998
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-04-25
 
 **Description:**
 Hi Team,
@@ -115,8 +153,6 @@ We are planning to configure
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to refer to the following resources for best practices on Git version/source control:<ul><li><a href="https://docs.informatica.com/integration-cloud/data-integration/current-version/asset-management/source-control/source-control-best-practices.html" target="_blank">Source Control Best Practices</a></li><li><a href="https://knowledge.informatica.com/s/article/Source-Control-in-IICS?language=en_US" target="_blank">Source Control in IICS</a></li><li><a href="https://success.informatica.com/success-accelerators/ci-cd--continuous-integration-and-continuous-deployment--in-idmc.html" target="_blank">CI/CD in IDMC</a></li></ul>
 </li><li>Case is being soft closed since there has been no response from the customer. The case can be reopened within 30 days if further assistance is needed.</li></ul>
@@ -125,7 +161,15 @@ inderjeet Singh
 
 ---
 
-## 4811620 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Deleting an Asset using Source Control - 2025-04-06
+# Deleting an Asset using Source Control
+
+**Case Number:** 4811620
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-04-06
 
 **Description:**
 We are currently conducting some POCs involving the use of IICS' built-in Source Control by integrating it with Azure DevOps Repos.
@@ -149,8 +193,6 @@ We would appreciate more information or clarification regarding this behavior.
 
 Please try to connect during IST hours, in case needed.
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>Verify if permissions are correctly configured for the user in the source control repository.</li><li>Regenerate the Personal Access Token and ensure it has appropriate access scopes.</li><li>Clear cache or reset configurations in IICS for the project involved.</li><li>Consider using &#39;Pull all assets&#39; when there are deletions or modifications in the source control repository.</li><li>Review source control logs available from UI to identify reasons for failure.</li><li>Check whether the assets are checked out or checked in.</li><li>Need to unlink those assests before deleting.</li></ul>
 Had a call with customer and explained the behaviour and upon agree for closure proceeding for closure.
@@ -159,7 +201,15 @@ Also we will do follow up and make progress on <span style="font-size: 14px;">04
 
 ---
 
-## 4808455 - P3 - kDoSzQdObwUf3aZWGFLyIC - Reading data from d365 finance and operations - 2025-03-29
+# Reading data from d365 finance and operations
+
+**Case Number:** 4808455
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-03-29
 
 **Description:**
 I have a mapping to extract data from d365 (d365 finance and operations)  composite entity VendorsV2. This entity has 320625 records. and it has 299 fields and writing the data to a flat file.
@@ -183,14 +233,20 @@ My question is, is informatica reading all the fields irrespective of what is be
 
 Attached the log file job with all fields
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>The issue was resolved by changing the source from D365 to Datalake.</li></ul>
 
 ---
 
-## 4798649 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Date time localization issue in CDI taskflow - 2025-03-11
+# Date time localization issue in CDI taskflow
+
+**Case Number:** 4798649
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-03-11
 
 **Description:**
 I need to capture job start and end durations in a CDI taskflow. Since fn:current-dateTime() returns the date time in UTC, I was looking for functions to convert it to US Eastern Time (Daylight OR Standard as applicable during the year) by providing it a timezone reference.
@@ -201,8 +257,6 @@ The problem with the above usage is that since daylight savings started this pas
 
 Is there a date time conversion function that accepts America/New_York as input and is able to accurately account for the daylights savings time changes twice a year?
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>It was advised to use the <code>util:format($temp.temp_UTC_Time, &quot;YYYY-MM-dd HH:mm:ss&quot;, &quot;America/New_York&quot;, &quot;US&quot;)</code> function for accurate conversion of date and time considering daylight savings.</li><li>A Knowledge Base article [<a href="https://knowledge.informatica.com/s/article/000197935?language=en_US%5D" target="_blank">https://knowledge.informatica.com/s/article/000197935?language=en_US]</a> was provided for further details on this method.</li><li>Additional reference link [<a href="https://www.iplocate.com/en/resources/timezones/timezone-profile/timezone/101%5D" target="_blank">https://www.iplocate.com/en/resources/timezones/timezone-profile/timezone/101]</a> was shared for various timezone formats.</li></ul>
 <h2>References:</h2>
@@ -210,7 +264,15 @@ Is there a date time conversion function that accepts America/New_York as input 
 
 ---
 
-## 4795353 - P2 - kDoSzQdObwUf3aZWGFLyIC - Please enable connector Microsoft Excel - 2025-03-04
+# Please enable connector Microsoft Excel
+
+**Case Number:** 4795353
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2025-03-04
 
 **Description:**
 Hi team,
@@ -222,15 +284,21 @@ Org id - kDoSzQdObwUf3aZWGFLyIC
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 The <span style="font-size: 14px;">Microsoft Excel is part of IDMC bundle ,so we are removing the Microsoft Excel trial license from the connector tab.</span>
 
 
 ---
 
-## 4791709 - P2 - 4u7KR8y6Z2IhkdypSRWIUl - Informatica Intelligent Cloud Services organization expiry notice - 2025-02-25
+# Informatica Intelligent Cloud Services organization expiry notice
+
+**Case Number:** 4791709
+
+**Priority:** P2
+
+**Environment:** PEPM
+
+**Created Date:** 2025-02-25
 
 **Description:**
 Hi Team , 
@@ -240,15 +308,21 @@ Please extend Org expire date : 31/Dec/2025
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Regarding the extension, you will have to reach out to your Account manger.
 Account Manager: <a href="https://infa.lightning.force.com/lightning/r/0053f0000015HQQAA2/view" target="_blank">Jason Stefani</a> &lt; jstefani@informatica.com &gt;
 
 ---
 
-## 4784881 - P2 - kDoSzQdObwUf3aZWGFLyIC - Unable to download IPU report with jar file - 2025-02-11
+# Unable to download IPU report with jar file
+
+**Case Number:** 4784881
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2025-02-11
 
 **Description:**
 Hi Team,
@@ -292,8 +366,6 @@ Caused by: com.fasterxml.jackson.databind.exc.InvalidDefinitionException: Cannot
         at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:380)
         ... 11 more
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>
 The customer was unable to download the IPU report using a jar file, encountering an error: <code>org.springframework.http.converter.HttpMessageConversionException</code> with a nested exception <code>com.fasterxml.jackson.databind.exc.InvalidDefinitionException</code>. This was related to the inability to construct an instance of <code>org.example.Modals.LoginResponse$UserGroup</code> due to it being a non-static inner class.
@@ -306,14 +378,20 @@ The issue was identified as being related to the user group configuration in the
 
 ---
 
-## 4783093 - P3 - kDoSzQdObwUf3aZWGFLyIC - Compatibility Check & Installation Steps for Databricks JDBC 2.6.40+ - 2025-02-07
+# Compatibility Check & Installation Steps for Databricks JDBC 2.6.40+
+
+**Case Number:** 4783093
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-02-07
 
 **Description:**
 We are currently using Databricks JDBC version 2.6.38 and need to confirm its compatibility with Informatica before upgrading to 2.6.40 or later.
 We are configuring an Informatica-to-Databricks connection using OAuth authentication, and our Databricks workspace is behind a private network (PrivateLink). As per Databricks Support, upgrading to JDBC 2.6.40.1071 is recommended since it resolves the issue where M2M authentication was not supported for PrivateLink workspaces in older versions.
 Could you confirm whether Informatica supports Databricks JDBC 2.6.40+, and if any specific configurations are needed? Additionally, please provide guidance on the proper steps to install and update the JDBC driver in Informatica.
-
-**Status:** Closed
 
 **Closing Notes:**
 <strong>Steps Taken:</strong>
@@ -325,15 +403,21 @@ Your input is incredibly valuable to us and plays a significant role in helping 
 
 ---
 
-## 4782819 - P3 - kDoSzQdObwUf3aZWGFLyIC - FileIo Connector - 2025-02-06
+# FileIo Connector
+
+**Case Number:** 4782819
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-02-06
 
 **Description:**
 Hi,
 I am working on a POC to copy the attachments from Salesforce to Google cloud storage, can you please enable FileIO connector in our Dev org kDoSzQdObwUf3aZWGFLyIC.
 
 Thank you,
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -343,7 +427,15 @@ The customer was working on a proof of concept to copy attachments from Salesfor
 
 ---
 
-## 4778788 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Enable Advanced Task Flow in our ORG - 2025-01-29
+# Enable Advanced Task Flow in our ORG
+
+**Case Number:** 4778788
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2025-01-29
 
 **Description:**
 Hi Support Team
@@ -353,14 +445,20 @@ Can you enable Advanced Task flow in the oRG?
 Org Name:	Kronos Incorporated Dev
 Org Id:	kDoSzQdObwUf3aZWGFLyIC
 
-**Status:** Closed
-
 **Closing Notes:**
 The Advanced Taskflow is already included via the Intelligent Data Management Cloud edition.
 
 ---
 
-## 4778273 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Pre-release testing regrading Library upgrades of JDK and Spring Boot - 2025-01-29
+# Pre-release testing regrading Library upgrades of JDK and Spring Boot
+
+**Case Number:** 4778273
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-01-29
 
 **Description:**
 Hi Team
@@ -374,8 +472,6 @@ The Secure Agent and other components of Informatica Data Management Cloud have 
 Thanks,
 Inderjeet SIngh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>
 The customer inquired about the need for specific pre-release testing due to library upgrades of JDK and Spring Boot as part of the February 2025 release of Administrator.
@@ -384,7 +480,15 @@ The customer inquired about the need for specific pre-release testing due to lib
 
 ---
 
-## 4773080 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Inquiry on Project Creation Limits in IICS - 2025-01-17
+# Inquiry on Project Creation Limits in IICS
+
+**Case Number:** 4773080
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2025-01-17
 
 **Description:**
 We would like to understand if there are any limits on the number of projects that can be created within IICS. Specifically, since source control can be managed at the project level, we are considering creating and managing over 200 projects independently through Git.
@@ -394,8 +498,6 @@ Could you please advise if there are any technical or performance implications o
 Also, is there any option to have separate source control on folder level?
 
 Looking forward to your insights.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -409,7 +511,15 @@ The issue was resolved by providing relevant documentation and best practices:
 
 ---
 
-## 4769449 - P3 - kDoSzQdObwUf3aZWGFLyIC - Hierarchy builder write to file option is not generating file - 2025-01-09
+# Hierarchy builder write to file option is not generating file
+
+**Case Number:** 4769449
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-01-09
 
 **Description:**
 Hi Team,
@@ -418,8 +528,6 @@ We have a requirement where our integration can generate an XML file which can b
 
 However, we have observed that sometimes it does not generate the file which cause the integration to fail. Requesting your help to look into this issue.
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>The &#39;write to file&#39; option in Hierarchy Builder is not consistently generating the XML file, causing subsequent integration steps to fail with an error message indicating that the file does not exist.<h2>Root Cause:</h2>The issue appears to be intermittent and related to timing conflicts between the Hierarchy Builder task and the command task that renames the generated file. Specifically, if a new instance of Hierarchy Builder starts before the previous rename command completes, it can cause a failure.<h2>Resolution:</h2><ul><li>Implemented a retry logic in taskflow which retries mapping tasks upon failure.</li><li>Added a &#39;sleep 15&#39; seconds command in the script to ensure sufficient time for file operations.</li><li>Suggested enabling debug mode (set -x) in scripts for further analysis.</li><li>Recommended working with UNIX team to capture commands and identify delays or conflicts.</li><li>Also suggested renaming the hierarchyBuilder generated file to a different name in the post-session command or can we copy to some other directory and we can use the copied file to process in the command task.</li></ul>
 <img src="/servlet/rtaImage?eid=500VM00000SMjO9&amp;feoid=00N3f000000Jhqg&amp;refid=0EMVM00000EpE0t"></img>
@@ -427,7 +535,15 @@ Note:We haven&#39;t heard from you since 20 Jan, 2025 on this case. Assuming the
 
 ---
 
-## 4768816 - P3 - kDoSzQdObwUf3aZWGFLyIC - Developer role user not able to see  blackout message under schedules - 2025-01-08
+# Developer role user not able to see  blackout message under schedules
+
+**Case Number:** 4768816
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2025-01-08
 
 **Description:**
 Hi Team ,
@@ -439,8 +555,6 @@ Attach screenshot for reference
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>
 Developer role users are not able to see the blackout message under schedules despite having read permission on schedule blackout privilege.
@@ -449,12 +563,18 @@ Developer role users are not able to see the blackout message under schedules de
 
 ---
 
-## 4747768 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS not parsing custom SOQL results properly resulting in duplicates - 2024-11-14
+# IICS not parsing custom SOQL results properly resulting in duplicates
+
+**Case Number:** 4747768
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-11-14
 
 **Description:**
 We have a SOQL query that was returning only 3 rows in worbench/inspector but iics is returning 6 rows for the same SOQL query.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Root Cause:</h2>The issue occurs when the SOQL source involves relationships (self-join). This has been identified as a design limitation of the current SOQL parser.<h2>
@@ -462,15 +582,21 @@ We have a SOQL query that was returning only 3 rows in worbench/inspector but ii
 
 ---
 
-## 4747157 - P3 - kDoSzQdObwUf3aZWGFLyIC - Azure Synapse connector query failing - 2024-11-13
+# Azure Synapse connector query failing
+
+**Case Number:** 4747157
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-11-13
 
 **Description:**
 Hi Team,
 We are using "Microsoft Azure Synapse SQL" and executing the query but mapping is failing due to error: 
 
 [ERROR] Exception: The query references an object that is not supported in distributed processing mode.
-
-**Status:** Closed
 
 **Closing Notes:**
 Hi Team,
@@ -482,7 +608,15 @@ Regards,Nithiesh Balasundaram.
 
 ---
 
-## 4734027 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CDI mapping failing after upgrade - 2024-10-16
+# CDI mapping failing after upgrade
+
+**Case Number:** 4734027
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-10-16
 
 **Description:**
 Hi team,
@@ -490,46 +624,62 @@ Process_Schoox_Qualtrix_Integration has been been failing since Monday. It is ca
 
 Operation failed: Object Class_Roster.txt is not valid: java.rmi.RemoteException: Maximum column length of 100,000 exceeded in column 0 in record 0. Set the SafetySwitch property to false if you're expecting column lengths greater than 100,000 characters to avoid this error.; nested exception is: com.informatica.saas.common.exception.SaasException: Maximum column length of 100,000 exceeded in column 0 in record 0. Set the SafetySwitch property to false if you're expecting column lengths greater than 100,000 characters to avoid this error...
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Resolution:</h2><ul><li>As a workaround, tried running the mapping with only one file containing in the file list</li><li>After successfully processing this single file, all files were processed without errors.</li></ul>To find the RCA for this issue it is required to share the source files, since you have mentioned that the source files are sensitive. Unfortunately without the source files, we will not able to able to provide an RCA on this.
 
 
 ---
 
-## 4724049 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Need license for Microsoft Azure Synapse SQL connector in all ORGs - 2024-09-24
+# Need license for Microsoft Azure Synapse SQL connector in all ORGs
+
+**Case Number:** 4724049
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-09-24
 
 **Description:**
 Need to enable license for Microsoft Azure Synapse SQL connector in all ORGs. Please advise the process and the quote for the same.
-
-**Status:** Closed
 
 **Closing Notes:**
 The connector has been provisioned on the org <span style="font-size: 14px;">1PvDLigbbUMlt6GfKWsb4C.</span>
 
 ---
 
-## 4717053 - P1 - kDoSzQdObwUf3aZWGFLyIC - Please add trial version for Microsoft Azure Synapse SQL connector in - 2024-09-10
+# Please add trial version for Microsoft Azure Synapse SQL connector in
+
+**Case Number:** 4717053
+
+**Priority:** P1
+
+**Environment:** Unknown
+
+**Created Date:** 2024-09-10
 
 **Description:**
 Please enable trial version for Microsoft Azure Synapse SQL connector in Dev Org.
 
 We need to replicate some issue as per Informatica Support.
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 13.3333px; font-family: Arial, sans-serif;">Thanks for your request. Shipping Support is not authorized to issue Trial/Temporary/POC license keys or extension or enablement via Customer request. Please contact your Sales Rep / CSM /to obtain any Trial/Temporary/POC license keys or extension or enablement.</span>
 
 ---
 
-## 4716370 - P3 - kDoSzQdObwUf3aZWGFLyIC - Business service throws java.lang.NullPointerException while consuming WSConsumer connection - 2024-09-09
+# Business service throws java.lang.NullPointerException while consuming WSConsumer connection
+
+**Case Number:** 4716370
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-09-09
 
 **Description:**
 We have created a WSConsumer connection to connector OpenAir via web service call in Data Integration. While saving the Business service, it throws java.lang.NullPointerException when we are trying to perform the "Read" Operation. Please check on this issue. Attaching the supported screenshots.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -542,7 +692,15 @@ Case is being soft closed since there has been no response from the customer.
 
 ---
 
-## 4713983 - P3 - 2pXEyFTUC26jkSNDsVoPwO - Connection test taking long time after ODBC driver upgrade - 2024-09-03
+# Connection test taking long time after ODBC driver upgrade
+
+**Case Number:** 4713983
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2024-09-03
 
 **Description:**
 Hi Team,
@@ -573,14 +731,20 @@ SQL>
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Root Cause:</h2>The issue appears to be related to the compatibility or performance of the upgraded ODBC driver when connecting to the Azure Synapse serverless pool.<h2>Resolution:</h2>It was advised to use a different driver manager and test with both DD and Unix ODBC 2.3.0 drivers for improved performance. Additionally, it was recommended to utilize the native SQL Server Synapse connector instead of ODBC for connecting to the Serverless SQL pool.<h2>References:</h2><ul><li><a href="https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-azure-synapse-sql-connector/connections-for-microsoft-azure-synapse-sql/prerequisites/serverless-sql-pool.html" target="_blank">https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-azure-synapse-sql-connector/connections-for-microsoft-azure-synapse-sql/prerequisites/serverless-sql-pool.html</a></li></ul>Regards,Santhoshini
 
 ---
 
-## 4712204 - P3 - 5mSeGwC5wLNftiAWL1ddup - Advanced task flow run status data - 2024-08-29
+# Advanced task flow run status data
+
+**Case Number:** 4712204
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-08-29
 
 **Description:**
 Hi Team,
@@ -591,8 +755,6 @@ https://use4.dm-us.informaticacloud.com/active-bpel/services/tf/status
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -606,7 +768,15 @@ It was advised to use the CAI service connector with Xqueries configured in the 
 
 ---
 
-## 4711373 - P3 - kDoSzQdObwUf3aZWGFLyIC - CDI mapping not reading data intermittently - 2024-08-28
+# CDI mapping not reading data intermittently
+
+**Case Number:** 4711373
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-08-28
 
 **Description:**
 Hi Team,
@@ -619,14 +789,20 @@ Attached log in verbose mode .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>Our customer encountered a sporadic issue where their Cloud Data Integration (CDI) mapping was not consistently retrieving data. The mapping configuration involved pulling data from Microsoft Dataverse through a SQL Server connection. However, there were instances when the mapping source qualifier reported no records, yet upon retry, the process successfully returned data. This inconsistency occurred during the execution of the mapping named MC_D365_ETLXREF_RELEASEDPRODUCTITEMGRP.<h2>Resolution:</h2>A solution was proposed to switch from MySQL to ODBC for connecting to Dataverse. Additionally, it was suggested to transition from the current SQL Server connection to a dedicated instance running SQL Server instead. These recommendations aim to address the inconsistencies experienced while working with the CDI mapping.Also customer confirmed that the issue is not with the dataverse we are marking this case for closure.<h2>References:</h2>N/A
 
 ---
 
-## 4708115 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS Hierarchy Builder transfer creating junk characters - 2024-08-21
+# IICS Hierarchy Builder transfer creating junk characters
+
+**Case Number:** 4708115
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-08-21
 
 **Description:**
 We are generating an XML file using the Hierarchy Builder transformation. However, some fields contain special characters that are being converted into garbled text by the Hierarchy Builder.
@@ -637,8 +813,6 @@ https://knowledge.informatica.com/s/article/000210168?language=en_US
 https://knowledge.informatica.com/s/article/How-to-set-INFACODEPAGENAME-in-IICS?language=en_US
 https://knowledge.informatica.com/s/article/509499?language=en_US
 With this adjustment, the data now appears correctly in the XML file. However, since this is a change at the agent level, we would like to understand the potential impacts of this modification.
-
-**Status:** Closed
 
 **Closing Notes:**
 The issue has been resolved by adding the INFA_CODEPAGENAME=UTF-8.Also the provided below information related to the customer query.Case closure confirmed.
@@ -652,7 +826,15 @@ Please find the below updates respect to the IICS server codepage that generally
 
 ---
 
-## 4707536 - P3 - 1P2DhYcNZRfbIr1qDvuSkg - Job failing in UAT - 2024-08-20
+# Job failing in UAT
+
+**Case Number:** 4707536
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2024-08-20
 
 **Description:**
 Hi Team,
@@ -664,21 +846,25 @@ Could you please help us to trouble shoo this .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer confirmed the case is not required .
 
 ---
 
-## 4706357 - P3 - 5mSeGwC5wLNftiAWL1ddup - Reopen  Case 04681011 - 2024-08-16
+# Reopen  Case 04681011
+
+**Case Number:** 4706357
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-08-16
 
 **Description:**
 After adding multi subnet failover .we are still observing job is long running .
 
 Attached logs
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>The customer reported that after adding multi-subnet failover, jobs are still running long. The issue was accompanied by logs and an error message indicating ongoing performance concerns.<h2>Root Cause:</h2>This is a product limitation, as the current version does not support custom properties or workarounds for handling SQL server failover effectively.<h2>Resolution:</h2>It was advised to track the feature request (CCON-100645) for future updates regarding this limitation. For immediate concerns, it is recommended to monitor job 
@@ -686,7 +872,15 @@ Regards,Santhoshini
 
 ---
 
-## 4703921 - P3 - jSbjNnZbYaBbDLZFfkSn2j - Query invalid issue ODBC connection - 2024-08-12
+# Query invalid issue ODBC connection
+
+**Case Number:** 4703921
+
+**Priority:** P3
+
+**Environment:** NA
+
+**Created Date:** 2024-08-12
 
 **Description:**
 Hi Team,
@@ -701,8 +895,6 @@ error message - ‘output does not contain any columns’  .Could you please hel
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>No Response from the customer.</h2><h2>Problem Statement:</h2>The customer faced intermittent failures while creating mappings using an ODBC connection for Dataverse, specifically receiving the error message &#39;output does not contain any columns&#39;. This issue was reported under case 04698958.<h2>Root Cause:</h2>The issue was related to the use of an unsupported SQL Server connector for Azure Synapse. The R&amp;D team confirmed that when connecting to a Synapse endpoint, the Microsoft Azure Synapse SQL connector should be used instead of the SQL Server connector.<h2>Resolution:</h2>Customer is connecting Dataverse SQL server, As we don&#39;t support with native connector suggested to install Microsoft drivers.Customer has created the ODBC connection and created the mapping Intermittently session is failing with below error READER_1_1_1&gt; CMN_1761 [2024-08-21 01:05:04.770] Timestamp Event: [Wed Aug 21 01:05:04 2024] READER_1_1_1&gt; RR_4035 [2024-08-21 01:05:04.770] SQL Error [ FnName: Fetch Optimize -- [Microsoft][ODBC Driver 13 for SQL Server]Communication link failure FnName: Fetch Optimize -- [Microsoft][ODBC Driver 13 for SQL Server]TCP Provider: Error code 0x2746 This issue is happening for the mapping which is running for more than 2 min ( this time is also randomn, sometimes its has failed around 2 min 50 sec, sometimes 3 min 5 sec). Requested customer to heck if there are any timeout set at the DB, they have confirmed that there are no timeouts. Two new client settings exposed as connection string keywords: ConnectRetryCount and ConnectRetryInterval are used to control the reconnect behavior.<span style="font-family: Symbol;">·</span><span style="font-size: 7pt;">      </span><strong>ConnectRetryCount</strong> controls the amount of reconnection attempts the client will try upon after identifying an idle connection failure. Its valid values range from 0 to 255. The maximum value is enforced to ensure that the client driver does not retry forever. It’s default is set to 1. It’s also important to note that a <strong>ConnectRetryCount</strong> of 0 (zero) means do not attempt to reconnect, giving the option to disable connection resiliency. In this case, ConnectRetryInterval is ignored;<span style="font-family: Symbol;">·</span><span style="font-size: 7pt;">      </span><strong>ConnectRetryInterval</strong> adds a wait time between each ConnectRetryCount attempt. Its range is from 1 (default) to 60 seconds and it’s applied <strong>after</strong> the first reconnection attempt:<span style="font-family: Symbol;">·</span><span style="font-size: 7pt;">      </span>When a broken connection is detected, the client immediately attempts to reconnect (this is the first reconnection attempt and only occurs if ConnectRetryCount &gt; 0);<span style="font-family: Symbol;">·</span><span style="font-size: 7pt;">      </span>If the first reconnection attempt fails, and ConnectRetryCount &gt; 1, then the client waits ConnectRetryInterval in order to try the second and subsequent reconnection attemptsAs per the document it is recommended to use the MS Azure Synapse SQL connector<a href="https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-azure-synapse-sql-connector/connections-for-microsoft-azure-synapse-sql/prerequisites.html" target="_blank">https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-azure-synapse-sql-connector/connections-for-microsoft-azure-synapse-sql/prerequisites.html</a>The issue is resolved after using the Microsoft Azure SQL synapse.
 Also, <span style="font-size: 14px;">Below is the suggestion from the R&amp;D team on this</span><span style="font-size: 14px;">&quot;If the endpoint is Synpase then you need to use Azure Synapse connection, we can not use SQL Server connector for Synapse endpoint.&quot;</span>
@@ -710,7 +902,15 @@ Also, <span style="font-size: 14px;">Below is the suggestion from the R&amp;D t
 
 ---
 
-## 4700219 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Mapping crashed with error FATAL ERROR : Signal Received: SIGSEGV (11) - 2024-08-02
+# Mapping crashed with error FATAL ERROR : Signal Received: SIGSEGV (11)
+
+**Case Number:** 4700219
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-08-02
 
 **Description:**
 Hi team,
@@ -726,14 +926,20 @@ Please call +91-8105259235
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>A customer has reported an unexpected failure of their mapping operation, accompanied by the error message &quot;SIGSEGV (11)&quot;. Despite attempts to locate a core file, none were found. The mapping task in question is named &quot;MC_SFDC_OEBS_BILLINGS-290175&quot;.<h2>Root Cause:</h2>Upon investigation, it appears that the root cause of the issue lies within the Sorter Transformation [lkp_orderitem_SBQQ__OrderedQuantity_c{{SRT}}]. This transformation necessitated a 2-pass sort procedure, which resulted in the observed error.<h2>Resolution:</h2>To address this issue, several potential solutions were proposed. Firstly, splitting the records into Srt_Invoice_lines allowed the job to complete successfully. Secondly, adjusting the DTM (Data Transformation Manager) buffer size at MCT (Mapping Configuration Task) from 1GB to 4GB did not rectify the situation. However, setting the cache size to 148 MB or higher for 1-pass in-memory sort seemed to alleviate the problem temporarily. Lastly, the customer was advised to manually input a larger sort cache size of 300MB as per the session log. 
 
 ---
 
-## 4698958 - P3 - kDoSzQdObwUf3aZWGFLyIC - CDI mapping not reading data intermittently - 2024-07-31
+# CDI mapping not reading data intermittently
+
+**Case Number:** 4698958
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-07-31
 
 **Description:**
 Hi Team,
@@ -746,15 +952,21 @@ Attached log in verbose mode .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2><span style="font-size: 14px;">No Response from the customer</span></h2><h2>Problem Statement:</h2>Our customer has brought to our attention an inconsistency they&#39;ve noticed when running a Cloud Data Integration (CDI) mapping. The mapping, named MC_D365_ETLXREF_RELEASEDPRODUCTITEMGRP, occasionally fails to retrieve data from MS Dataverse via a SQL server connection. This issue seems sporadic, with the mapping source qualifier sometimes reporting zero records before successfully completing the task upon retry.<h2>Resolution:</h2>To address this issue, it was suggested to the customer to attempt to create a connection using either ODBC/JDBC for the same endpoint (MS Dataverse). However, due to various reasons such as non-responsiveness over phone calls, the case remains open for further assistance.<h2>
 </h2>
 
 ---
 
-## 4693405 - P3 - kDoSzQdObwUf3aZWGFLyIC - OpenAir Native connector API limits Usage - 2024-07-19
+# OpenAir Native connector API limits Usage
+
+**Case Number:** 4693405
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-07-19
 
 **Description:**
 Hi Team,
@@ -767,22 +979,26 @@ We are connecting to OpenAir via Informatica OpenAir native connector, recently 
 
 Thanks
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2><span style="font-size: 14px;">Root Cause:</span></h2><span style="font-size: 14px;">Upon investigation, it was determined that the root cause of the issue was a malfunction within the system settings. Specifically, the &quot;Connection Retry Attempts&quot; parameter was configured incorrectly, leading to over 80,000 retries. Despite being set to three attempts, the system continued to try logging out approximately 89,000 times, contributing to an escalating API call count once the API limit had been surpassed.</span><h2><span style="font-size: 14px;">Resolution:</span></h2><span style="font-size: 14px;">To rectify this situation, it was recommended to adjust the &quot;Connection Retry Attempts&quot; parameter. However, upon verification of the application code and configuration, it was discovered that the issue originated from a misconfiguration on the UI. A bug report (CCON-100034) was subsequently filed to address this issue. Customers were advised to monitor the progress of the bug through the network portal.</span><h2>
 </h2>
 
 ---
 
-## 4690352 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Invalid encoding of non-xml characters during target transformation to XML flat file - 2024-07-12
+# Invalid encoding of non-xml characters during target transformation to XML flat file
+
+**Case Number:** 4690352
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-07-12
 
 **Description:**
 This is the invoice notes from Salesforce: Notes from Salesforce: ORDER NOTES: UKG Launch is based on the Launch Quantity of 220 Time Employees. In the event that the number of Customer’s employees exceeds 110% of the Launch Quantity herein as of the applicable Subscription Service live date, then Customer agrees to pay UKG $100.00 per each additional employee. For clarification purposes, this additional Launch fee if applicable shall only be charged to Customer as of the applicable Application live date and Customer shall not be charged for any additional Launch fees subsequent to that date.    Time Employees are defined as persons active or setup as a user of UKG Pro Time and Scheduling application at any time during a given month.    The Subscription Fees for the applicable monthly Minimum Quantities are due quarterly and invoiced (30) days in advance of the quarter. To reconcile the actual employee counts, promptly following the end of each quarter term starting from the Billing Start Date, UKG will invoice Customer for the actual number of employees in each month of the previous quarter term that exceed the Monthly Minimum Quantity.   The monthly subscription amount (number of employees multiplied by the applicable Subscription Fee) may increase or decrease if the number of employees increases or decreases, but in no event shall the monthly Subscription Fee be calculated on less than the Monthly Minimum Quantity above.   After the Initial Term, the Subscription Fee shall increase per annum by the Uplift amount set forth above. GENERAL TERMS: This Order is subject to and governed by the terms and conditions of UKG’s Master Services Agreement (“Agreement”) located at: www.ukg.com/msa   All versions of the Master Services Agreement, including the version effective as of the Effective Date of this Order and prior versions, can be found at: www.ukg.com/global-msas   Equipment sold (or rented) to Customer under this Order, and any related Equipment Support Services, shall be further subject to and governed by the terms and conditions set forth in the Equipment Addendum located at: www.ukg.com/equipment-addendum   All versions of the Equipment Addendums, including the version effective as of the Effective Date of this Order and prior versions, can be found at: https://www.ukg.com/global-equipment-addendums   UKG will provide the Services in accordance with the Services Descriptions and Statements of Work located at: www.ukg.com/services-descriptions   UKG will provide the Support Services in accordance with the UKG Support Policy located at: www.ukg.com/saas-support-policies-and-services   Customer’s use of the Subscription Services is further subject to the Acceptable Use Policy located at: www.ukg.com/acceptable-use-policy   All Customer Data (as defined in the Agreement) will be secured and protected as set forth in the Technical and Organizational Measures of UKG’s Data Processing Addendum. Any personal data provided to UKG through the Subscription Services will be processed in accordance with UKG’s Data Processing Addendum located at: www.ukg.com/ukg-unified-dpa
 
 and attached is the XML file generated.
-
-**Status:** Closed
 
 **Closing Notes:**
 
@@ -794,7 +1010,15 @@ and attached is the XML file generated.
 
 ---
 
-## 4687465 - P1 - 1PvDLigbbUMlt6GfKWsb4C - Atlassian Jira Cloud CDI Connector License - 2024-07-08
+# Atlassian Jira Cloud CDI Connector License
+
+**Case Number:** 4687465
+
+**Priority:** P1
+
+**Environment:** PROD
+
+**Created Date:** 2024-07-08
 
 **Description:**
 Hi Team,
@@ -809,15 +1033,21 @@ kDoSzQdObwUf3aZWGFLyIC
 Thanks,
 Naveed Shaik
 
-**Status:** Closed
-
 **Closing Notes:**
 Kindly check and confirm now whether <span style="font-size: 14px;">Jira Cloud is visible in every other orgs.</span>
 
 
 ---
 
-## 4686900 - P3 - kDoSzQdObwUf3aZWGFLyIC - OpenAir Native connector API limits Usage - 2024-07-05
+# OpenAir Native connector API limits Usage
+
+**Case Number:** 4686900
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-07-05
 
 **Description:**
 Hi Team,
@@ -830,22 +1060,26 @@ We are connecting to OpenAir via Informatica OpenAir native connector, recently 
 
 Thanks
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Root Cause:</h2>Upon investigation, it was determined that the root cause of the issue was the exhaustion of the daily API limit. This led to the failure of certain tasks.<h2>Resolution:</h2>To address this issue, the customer was guided to augment the API limit from their endpoint. Following these adjustments, all operations resumed without any complications. However, the customer continues to seek more detailed insights into how the OpenAir connector functions, particularly in relation to its API calls.Since we didn&#39;t get the requested log. Please reopen the case once you have the logs available.<h2>
 </h2>
 
 ---
 
-## 4684517 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Unable to find standard/system ISSUE field in CDI Jira Cloud Connector source field mapping - 2024-07-01
+# Unable to find standard/system ISSUE field in CDI Jira Cloud Connector source field mapping
+
+**Case Number:** 4684517
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-07-01
 
 **Description:**
 Hi,
 
 We are using CDI Jira Cloud Connector to read data from Jira ISSUES. We are using the CDI Jira Cloud Connector in source connection in the mapping and using operation GET_ISSUES. In the field mapping we can see all the fields listed related to ISSUES and select them. But we are unable to find one of the standard/system field i.e. statusCategoryChangedDate or statusCategoryChangeDate in the list even though we are able to use the field in the jql Request Message. When we create a custom CAI service connector for Jira GET ISSUES then we can see that the field is there. So, it looks like there is some problem in the CDI Jira Cloud Connector configuration. Could you please check this. Thanks.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>Our customer encountered difficulties while utilizing CDI (Cloud Data Integration) Jira Cloud Connector to extract data from Jira ISSUES. They were attempting to locate the standard/system field &#39;statusCategoryChangedDate&#39; within the CDI (Cloud Data Integration), however, they couldn&#39;t find it despite its presence in the JQL Request Message.
@@ -854,7 +1088,15 @@ We are using CDI Jira Cloud Connector to read data from Jira ISSUES. We are usin
 
 ---
 
-## 4684493 - P1 - 1PvDLigbbUMlt6GfKWsb4C - Google Cloud Storage V2 license - 2024-07-01
+# Google Cloud Storage V2 license
+
+**Case Number:** 4684493
+
+**Priority:** P1
+
+**Environment:** PROD
+
+**Created Date:** 2024-07-01
 
 **Description:**
 Hi Team,
@@ -874,15 +1116,21 @@ Inderjeet Singh
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 We have changed the license to subscription.
 
 
 ---
 
-## 4682607 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Azure blob storage connector - 2024-06-26
+# Azure blob storage connector
+
+**Case Number:** 4682607
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-06-26
 
 **Description:**
 Hi Team,
@@ -891,8 +1139,6 @@ How to get the files/blobs from a container in azure to local IICS repository?
 How to get files from a specified time duration ? like since a particular date/time?
 Thanks
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2><strong>Solution:</strong></h2>The solution would involve providing detailed instructions on how to use the Azure Blob Storage Connector in CDI to transfer files from a container in Azure to the local IICS repository and also retrieving files from a specific time duration. Relevant Knowledge Base articles could be shared for reference.
 <h2><strong>References:</strong></h2><ul><li><a href="https://knowledge.informatica.com/s/article/575209?language=en_US](https://knowledge.informatica.com/s/article/575209?language=en_US)" target="_blank">https://knowledge.informatica.com/s/article/575209?language=en_US</a></li></ul><h2>
@@ -900,15 +1146,21 @@ Thanks
 
 ---
 
-## 4682000 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Enable mass ingestion task - 2024-06-25
+# Enable mass ingestion task
+
+**Case Number:** 4682000
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-06-25
 
 **Description:**
 Hi Team, 
 Kindly help in enabling the mass ingestion task in DEV environment as it is required for a POC.
 Secondly, we are using the Azure blob storage V3 connector. Please let us know on how to select the blobs/files based on the creation date of the files in Azure container.
 Thanks
-
-**Status:** Closed
 
 **Closing Notes:**
 The Cloud Unified Mass Ingestion Trial edition has been enabled on the org kDoSzQdObwUf3aZWGFLyIC.
@@ -917,7 +1169,15 @@ For the secondary question, please open up a GCS Cloud &quot;Technical&quot; cas
 
 ---
 
-## 4681011 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Re-open the case Case #04641502 - 2024-06-24
+# Re-open the case Case #04641502
+
+**Case Number:** 4681011
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-06-24
 
 **Description:**
 Hi Team,
@@ -927,36 +1187,46 @@ We checked with Microsoft for this issue and they did not find any issue on SQL 
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>A customer has brought to our attention an issue where their SQL load mapping takes significantly longer than expected when the SQL server database undergoes failover. The expectation is that the operation should either succeed or fail immediately upon failover, however, it remains idle until the database recovers. Interestingly, the customer had previously been advised by Microsoft that there was nothing amiss with the SQL cluster side.<h2>Root Cause:</h2>Upon investigation, it was determined that the root cause of the issue lies in the lack of a specific property configured at the connection level. This property, which enables MultiSubnet Failover, is crucial for handling scenarios where the database experiences a failover.<h2>Resolution:</h2>The recommended solution involves adding the necessary property at the connection level. A Knowledge Base article detailing how to enable Multi Subnet Failover for SQL Server Connections with Always ON Cluster setup in CDI (Cloud Data Integration) was shared with the customer for guidance. After implementing this change in the lower environment, the customer was instructed to monitor the situation and report back if the issue persists after the upcoming patching process.<h2>References:</h2><a href="https://knowledge.informatica.com/s/article/000213723?language=en_US" target="_blank">HOW TO: Enable Multi Subnet Failover for SQL Server Connections having Always ON Cluster setup in CDI (informatica.com)</a>
 
 
 ---
 
-## 4674633 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Need assistance with JIRA Cloud Native Connector - 2024-06-10
+# Need assistance with JIRA Cloud Native Connector
+
+**Case Number:** 4674633
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-06-10
 
 **Description:**
 We have a new integration which we were hoping to use this native connector for JIRA Cloud.  
 
 We need support/examples for building the Request message using the Request Message template. We already have a previous integration to another JIRA Instance for which we are using a CAI Custom Service Connector - but we would like to leverage the native connector.  We have looked into Informatica support for any documentation but we couldn't find any.  Can we please have a call with support to show us examples?
 
-**Status:** Closed
-
 **Closing Notes:**
 We went on call and helped in configuring the mapping with the Jira cloud connector. We gave the JQL query in the request as in the service connector and tried to map the fields in the s<span style="">ource. Then we tried running the mapping it ran successfully with the ID from the response of CAI. </span>
 
 ---
 
-## 4671237 - P3 - 5mSeGwC5wLNftiAWL1ddup - Session long status not updating in monitor - 2024-06-03
+# Session long status not updating in monitor
+
+**Case Number:** 4671237
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-06-03
 
 **Description:**
 Hi team,
 
 We checked the issue and found that some mapping configurations were completed in session logs, but their status appears to be running monitor and the end time was not updated in monitor .
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>Our customers have brought to our attention an ongoing concern regarding the discrepancy between the completion status displayed in the session logs and the status reflected in the monitor. Despite the tasks being marked as complete in the session logs, their status remains unchanged in the monitor, displaying as &#39;Running&#39;. This anomaly is causing disruptions in the progression of other active tasks.<h2>Root Cause:</h2>Upon investigation, it was determined that the underlying cause of this issue lies in the delayed transmission of task status updates from the Secure Agent machine to the Informatica Intelligent Cloud Services (IICS) server. This delay results in the Dynamic Response System (DRS) incorrectly identifying the task status as &#39;Running&#39;, despite its actual completion.<h2>Resolution:</h2>To address this issue, our engineering team is actively developing a solution to handle these types of situations directly within the application. This solution is expected to be implemented during the upcoming August release. <h2>
@@ -964,7 +1234,15 @@ We checked the issue and found that some mapping configurations were completed i
 
 ---
 
-## 4670462 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Please enable Google Cloud Storage V2 Type C connector - 2024-05-31
+# Please enable Google Cloud Storage V2 Type C connector
+
+**Case Number:** 4670462
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-05-31
 
 **Description:**
 Please enable Google Cloud Storage V2 Type C connector for UKG in all Orgs:
@@ -973,8 +1251,6 @@ QA-5mSeGwC5wLNftiAWL1ddup
 UAT-1P2DhYcNZRfbIr1qDvuSkg
 PROD-1PvDLigbbUMlt6GfKWsb4C
 And Pre Release environment- 2pXEyFTUC26jkSNDsVoPwO
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -988,12 +1264,18 @@ To address this, we guided the customer through the process of enabling the conn
 
 ---
 
-## 4669077 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Not able to append Datetime in file for Google Cloud storage connection - 2024-05-29
+# Not able to append Datetime in file for Google Cloud storage connection
+
+**Case Number:** 4669077
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-05-29
 
 **Description:**
 Not able to append Datetime in file for Google Cloud storage connection.
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -1007,7 +1289,15 @@ N/A
 
 ---
 
-## 4667311 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Please enable Google Cloud Storage connector - 2024-05-24
+# Please enable Google Cloud Storage connector
+
+**Case Number:** 4667311
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-05-24
 
 **Description:**
 Please enable Google Cloud Storage Type C connector for UKG in all Orgs:
@@ -1017,22 +1307,26 @@ UAT-1P2DhYcNZRfbIr1qDvuSkg
 PROD-1PvDLigbbUMlt6GfKWsb4C
 And Pre Release environment- 2pXEyFTUC26jkSNDsVoPwO
 
-**Status:** Closed
-
 **Closing Notes:**
 Connector is enabled in all the mentioned orgs.
 
 
 ---
 
-## 4666157 - P3 - kDoSzQdObwUf3aZWGFLyIC - Long running taskflow on monitor UI - 2024-05-22
+# Long running taskflow on monitor UI
+
+**Case Number:** 4666157
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-05-22
 
 **Description:**
 In Our org , Due to bug on Informatica side around 600 task flow are in running status on IICS monitor window . Could you please help us to clean up these .
 
 Attaching screen shot
-
-**Status:** Closed
 
 **Closing Notes:**
 <h2>Problem Statement:</h2>
@@ -1046,7 +1340,15 @@ We have initiated contact with our internal support team to address this matter 
 
 ---
 
-## 4665124 - P2 - kDoSzQdObwUf3aZWGFLyIC - update salesforce data session timeout in IICS job - 2024-05-20
+# update salesforce data session timeout in IICS job
+
+**Case Number:** 4665124
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-05-20
 
 **Description:**
 TRANSF_1_3_1> TE_7212 [2024-05-20 13:59:21.596] Increasing [Data Cache] size for transformation [JNR_ORDER_INVOICE] from [89478484] to [89488640].
@@ -1075,15 +1377,21 @@ READER_1_2_1> JAVA PLUGIN_1762 [2024-05-20 14:10:18.777] [ERROR]       at com.in
 READER_1_2_1> CMN_1761 [2024-05-20 14:10:18.824] Timestamp Event: [Mon May 20 14:10:18 2024]
 READER_1_2_1> SDKS_38200 [2024-05-20 14:10:18.824] Partition-level [SF_INVOICELINE]: Plug-in #500100 failed in run().
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2>Problem Statement:</h2>Our customer encountered a difficulty where the Salesforce data session timeout in Informatica Intelligent Cloud Services (IICS) was failing. The system was unable to execute tasks efficiently due to a timeout error during the execution of the task.<h2>Resolution:</h2>To address this issue, we recommended several steps to improve the performance of the system. These included increasing the Data Cache size for the transformation [JNR_ORDER_INVOICE], creating new data files and index files for the Joiner [JNR_ORDER_INVOICE], and monitoring the system for potential updates on DTM Stats. Additionally, we suggested keeping track of the system&#39;s long running jobs and adjusting the settings accordingly.<h2>
 </h2>
 
 ---
 
-## 4653732 - P2 - 5mSeGwC5wLNftiAWL1ddup - updateDTMStats failed error=Update failed with error - 2024-04-25
+# updateDTMStats failed error=Update failed with error
+
+**Case Number:** 4653732
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2024-04-25
 
 **Description:**
 Hi team,
@@ -1095,8 +1403,6 @@ TRANSF_1_2_1> DBG_21216 [2024-04-25 06:27:55.235] Finished transformations for S
 MONITOR> CMN_1053 [2024-04-25 06:28:08.666] updateDTMStats failed error=Update failed with error [Operation timed out after 5002 milliseconds with 0 bytes received] for dtmstats[{"pid": 2377038,"pdoType": "NONE","sqlEltCategory": "NONE","workflowName": "wf_mtt_001CAF0Z00000000002D","sessionName": "s_mtt_001CAF0Z00000000002D","firstError": "No errors encountered.","sourceSuccessRows": 848062,"sourceFailedRows": 0,"targetSuccessRows": 0,"targetFailedRows": 0,"transformationErrors": 0,"runStatus": 6,"longRunningJob": "false","firstErrorCode": 0,"transformationStats": [{"instanceUIName": "Src_SFDC_QUOTE_TERM","name": "Src_SFDC_QUOTE_TERM","widgetType": 45,"cdcMode": "false","appliedRows": 1680,"affectedRows": 1680,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Src_SFDC_SERVICECONTRACTS","name": "Src_SFDC_SERVICECONTRACTS","widgetType": 45,"cdcMode": "false","appliedRows": 585978,"affectedRows": 585978,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Src_SFDC_BILLINGS","name": "Src_SFDC_BILLINGS","widgetType": 45,"cdcMode": "false","appliedRows": 88,"affectedRows": 88,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "LKP_InvoiceLines","name": "LKP_InvoiceLines","widgetType": 45,"cdcMode": "false","appliedRows": 260316,"affectedRows": 260316,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Tgt_XXKRON_INF_AR_INVOICE_Invoice","name": "INF_AR_INVOICE","widgetType": 2,"cdcMode": "false","appliedRows": 0,"affectedRows": 0,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Tgt_XXKRON_INF_AR_INVOICE_NegativeAmmendments","name": "INF_AR_INVOICE_1","widgetType": 2,"cdcMode": "false","appliedRows": 0,"affectedRows": 0,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."}],"performanceStats": [],"sessionVariables": [],"generatorValues": [],"dtmReportedHostMachineStats": {"cpuCores": 2,"cpuSockets": 2,"modelName": " Intel(R) Xeon(R) Gold 5118 CPU @ 2.30GHz","hyperThreading": 0,"virtualMachine": 1}}]
 Wait and retry update DTM stats
 
-**Status:** Closed
-
 **Closing Notes:**
 <h2><span style="font-size: 14px;">After setting the below property at the agent level, the issue was resolved.</span></h2>
 Service: Data Integration ServerType: DTMName: AgentMaxRetryAttemptsValue: 15
@@ -1104,7 +1410,15 @@ Service: Data Integration ServerType: DTMName: AgentMaxRetryAttemptsValue: 15
 
 ---
 
-## 4648957 - P3 - kDoSzQdObwUf3aZWGFLyIC - Hierarchy Builder not working as Expected - 2024-04-16
+# Hierarchy Builder not working as Expected
+
+**Case Number:** 4648957
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-04-16
 
 **Description:**
 Hierarchy not working as expected..
@@ -1114,8 +1428,6 @@ https://knowledge.informatica.com/s/article/572146?language=en_US
 
 Team can show and explain the issue in detail on call.
 
-**Status:** Closed
-
 **Closing Notes:**
 Problem Statement: The user reported an issue with the Hierarchy Builder not functioning as expected. An incorrect message is being displayed for rejected rows, which the user wants to understand in detail.
 Root Cause: The root cause of the issue is not explicitly mentioned in the conversation. However, it seems to be related to the mismatch of the primary key in the parent group and the foreign key in the child group.
@@ -1124,7 +1436,15 @@ KB Referred: The support team referred to the following KB article: <a href="htt
 
 ---
 
-## 4641992 - P3 - kDoSzQdObwUf3aZWGFLyIC - MultiSubnetFailover support - 2024-04-02
+# MultiSubnetFailover support
+
+**Case Number:** 4641992
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-04-02
 
 **Description:**
 Hi Team,
@@ -1134,15 +1454,21 @@ Please let us know if MultiSubnetFailover is supported in Informatica cloud
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 No Response from the customer.Please find the attached KB Article for MultiSubnetFailover parameter for SQL Server.KB Article: <a href="https://knowledge.informatica.com/s/article/525995?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/525995?language=en_US</a>
 
 
 ---
 
-## 4641502 - P2 - 1PvDLigbbUMlt6GfKWsb4C - IICS job stuck in prod - 2024-04-01
+# IICS job stuck in prod
+
+**Case Number:** 4641502
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-04-01
 
 **Description:**
 We have IICS job reading and writing from SQL server .  We noticed that job is long running on further investigation we found that SQL server failover happened on same  .
@@ -1155,15 +1481,21 @@ But IICS job connection should break then job should faulted but that's not happ
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <ul><li>Since the failover happened at cluster, the error/warning message needs to be sent from the cluster end, as IICS will have no information of the configuration at Database.</li><li>If there are not error message thrown from Cluster, IICS is not supposed to autoclose the connection, or result in failure by itself. Hence the wait at IICS is expected.</li><li>IICS only works with the hostname and port number to connect to database. Your cluster decides which node will be utilized for the connection request from IICS, and all these mechanism are hidden to IICS.</li><li>All the other configuration at IICS Connection Properties and Agent Properties looks correct, and no changes or modification is required on the same.</li></ul>In failover scenario, it is expected from your cluster to throw any error, or connection reset packet, so that IICS understand that the DB is no more available, thus resulting in failure or retry attempts. If no error gets thrown from cluster, IICS is designed to wait, in order to complete the job.
 
 
 ---
 
-## 4635927 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Upgrade Analyzer report failing - 2024-03-20
+# Upgrade Analyzer report failing
+
+**Case Number:** 4635927
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-03-20
 
 **Description:**
 Hi team,
@@ -1173,14 +1505,20 @@ In , Assurance service when we're running upgrade impact report it's failing .Pl
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Problem Statement: The user was facing an issue with the Upgrade Analyzer report failing in the Assurance service while running the upgrade impact report. The error was a Forbidden error, indicating a lack of privilege to export &quot;Integrations&quot;.Root Cause: The root cause of the issue was identified as permission set on some mapping and mapping tasks within the project. This was causing a timeout error after 5 minutes due to the limit of 5 minutes for the report generation.Resolution: The engineer suggested the user to run a report on all the folders within the project instead of the whole project. This was to avoid the Forbidden error and the timeout issue.
 
 ---
 
-## 4634713 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CDI Mapping failed to load complete dataset from source into target. Only partial dataset loaded. - 2024-03-18
+# CDI Mapping failed to load complete dataset from source into target. Only partial dataset loaded.
+
+**Case Number:** 4634713
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-03-18
 
 **Description:**
 CDI Mapping failed to load complete dataset from source into target. Only partial dataset loaded.
@@ -1188,15 +1526,21 @@ It should have failed instead of loading partial data  the as downstream mapping
 
 I am attaching the log file for the reference.
 
-**Status:** Closed
-
 **Closing Notes:**
 Problem Statement: The user reported an issue where a CDI Mapping failed to load the complete dataset from the source into the target. Only a partial dataset was loaded. The issue caused incomplete data to be sent to the vendor, as downstream mappings continued with the partial data.Root Cause: The root cause of the issue was diagnosed to be at the database table side. The number of records fetched by Informatica using the same query during this period was not consistent, indicating a problem at the database level.Resolution: The support team suggested the user to monitor the situation and run a specific query to check the count difference. The user was also advised to check with their DB team for any discrepancies.
 Thank you for contacting Informatica Global Customer Support.
 
 ---
 
-## 4633890 - P3 - 5mSeGwC5wLNftiAWL1ddup - IICS secure agent migration on GCP - 2024-03-15
+# IICS secure agent migration on GCP
+
+**Case Number:** 4633890
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-03-15
 
 **Description:**
 We're working on POC to migrate on-premise IICS secure agent to GCP VM While testing performance , we found that job are taking longer which fetching data and loading from on-premise database. We involved our Network team and they have few questions and want meeting on understand more application behaves . 
@@ -1208,8 +1552,6 @@ Does Informatica cloud supports traffic support WLAN.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Suggested below:
 <span style="font-size: 9pt; font-family: Roboto;">Below is the traceroute output shared and we could see delays in the network, Highlighted the same for your reference. The delay is high when compared to the traceroute command shared from onprem secure agent machine to the same endpoint</span><span style="font-size: 9pt; font-family: Roboto;"> </span><span style="font-size: 9pt; font-family: Roboto;">From GCP servers:</span><span style="font-size: 9pt; font-family: Roboto;">[infoadm@dap-iics1 bin]$ traceroute 10.40.65.60</span><span style="font-size: 9pt; font-family: Roboto;">traceroute to 10.40.65.60 (10.40.65.60), 30 hops max, 60 byte packets</span><span style="font-size: 9pt; font-family: Roboto;"> 1 172.24.0.18 (172.24.0.18) 1.892 ms 1.827 ms 1.779 ms</span><span style="font-size: 9pt; font-family: Roboto;"> 2 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxV3vGQBrkoChwEGRXgBmZnFrsR3bZJTMPTdTs-2B-2BI1fFHGnUYEYHBnjvMxxQ2mcCrqQ-3D-3Dmgpg_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgv3Isa0o1A3OkuNU-2Bmkz8AtPQwSJM3w7HAd1TiOEYu6xF-2BQ-2FUtCqqRASc15mof-2BoSeguMYy3lwwEcsb4mUIyIaInSTL3Qay3EdUgsUR64HXjV2Ou9QBawo6B5meoqluxcSSDeN7cPF6YIeZMaYvRQEw-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzztrYZHKB4$" target="_blank" style="font-size: 9pt; font-family: Roboto;">pa-gus-e4b-intsec0-merge.us.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (172.27.16.29) 3.194 ms 3.183 ms 3.153 ms</span><span style="font-size: 9pt; font-family: Roboto;"> 3 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxcvvf-2B0uFZbrAal3g8X-2BFGUeI4mapV17EtMWooY5uwKoUeEHwHnGzoOhWamnoIamPg-3D-3DkxoV_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgKfroaeRdn1zt539HcOFA2KDnpResKB55L2k8dEwLbveUOe-2Fsi0eGbmVNdWRYFSzDzFQ-2BGPJQwHo65L3Cew5rQTLoeM8kL-2BChBsf68c4P4J378Q3T52-2FbYUL9lIXORvuv-2B-2BtA7p93b9wOlN9hyXE6Cw-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzzt1ofYTI0$" target="_blank" style="font-size: 9pt; font-family: Roboto;">msp-gus-e4b-uec0-old.core.ukg.com</a><span style="font-size: 9pt; font-family: Roboto;"> (172.27.16.5) 3.661 ms 3.643 ms 3.686 ms</span><span style="font-size: 9pt; font-family: Roboto;"> 4 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxW0ChpChkVd2BqgrfDCK5zx-2F-2BR28DFMK5pALbTpnorb12oYvP-2FS0jVS2wt-2B2QX6XzQ-3D-3Dwjby_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgJtCBPz4AdTFBLbVqHQk2Vu-2FvToiZ6RaPOr6TEOACxlgu0BQEQWDCVgP25Nd5n7U-2BYjP-2Bxi6UK1kSJleG8-2Bj3tx-2By3iIzSGdEe9YKVkXg1fKiCfJAR1IbJKWM-2BRPi65UQRnXW3w32fCFwC64eHdYxFA-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzztJWZirz0$" target="_blank" style="font-size: 9pt; font-family: Roboto;">r590sp-us-uec1.core.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (172.27.8.253)</span><strong style="font-size: 9pt; font-family: Roboto;"> 18.294 ms 18.267 ms 18.244 ms</strong><span style="font-size: 9pt; font-family: Roboto;"> 5 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxdkOIaI2VpM5KNuyJXsEsNL6PfRDiTFk87u-2For6p5EoysiLR-2B1HPJ3y8SqsUkGzKQg-3D-3D3VB__B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgoi8tFjmxE4cEl7qHNgzHDtFyd3LsF19iit-2BQnK3su3cGQPWx3-2B-2Bnfw57MeuAAu8-2BOHwfT0NgRwetyAvRCOTVv2pvFrKrmVn3-2BKfJaWVKdd8n1N9fQ6Gq7jvwDICmCCRvrlzdw2IML-2BKzQeuuNtHrrw-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzztJoTDZiU$" target="_blank" style="font-size: 9pt; font-family: Roboto;">r590ju-us-core0.core.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (172.27.8.249) </span><strong style="font-size: 9pt; font-family: Roboto;">57.342 ms 57.323 ms 57.279 ms</strong><span style="font-size: 9pt; font-family: Roboto;"> 6 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxRztL9NrbWW3fhCKfdIDUet8QldFYrDl6ikC04wZsOCIGVIzaa5RDd91u30V4h-2F-2FsQ-3D-3DK-_h_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgkdGZG70nQ0xmhYppkdy0rl9V3XVbjHOoXNQ5aDc99Nz9X-2Bl8O57pHRHFo1mWIqIHAerH5v4h-2FhYC-2BV7VJDLMwaJMd0MYurloQVDxVLdyHQbkkKKXgDu8YjtO7gFLW2eEmV-2BIJIVbT6R1TLX-2Fou0sGw-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzztWvsIYNk$" target="_blank" style="font-size: 9pt; font-family: Roboto;">r797pa-us-devsec0.core.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (172.27.8.66) </span><strong style="font-size: 9pt; font-family: Roboto;">17.830 ms 16.546 ms 16.522 ms</strong><span style="font-size: 9pt; font-family: Roboto;"> 7 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxQEQ5cQmZdus9ik3V6zQVg9ojLe-2BkHh04RWiJyqMbuWzqf-j_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgDMLMRlV6G1QJ-2FEqqXh7kbWt15JlIsDlwabbohsKjtiDJWBhtFBuvt3IdC8JgsZB-2BhS9WtZya7kjF-2BO604HFEzeL9lQTGR6bR1UXByt8G0edLuPZo1Z-2FtWWTGlevUIJve7UHlT2NjmfmHFUC6y8Ao8Q-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzzti5_RVZk$" target="_blank" style="font-size: 9pt; font-family: Roboto;">ddb-edwdev-vip.us.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (10.40.65.60) </span><strong style="font-size: 9pt; font-family: Roboto;">17.851 ms * 16.964 ms</strong><span style="font-size: 9pt; font-family: Roboto;"> </span><span style="font-size: 9pt; font-family: Roboto;">From On-prem servers:</span><span style="font-size: 9pt; font-family: Roboto;">[infoadm@dap-infocloud2 bin]$ traceroute 10.40.65.60</span><span style="font-size: 9pt; font-family: Roboto;">traceroute to 10.40.65.60 (10.40.65.60), 30 hops max, 60 byte packets</span><span style="font-size: 9pt; font-family: Roboto;">1 </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxcyPWmECz8mvXHusHcHPz2VxWxABmGCjyB4Mq0O-2BgSX6k-2FlS0IrnRdqRgEmXORIVeQ-3D-3DX5OA_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBgf2BB3Z3og3AJMuA3zDsMdDTDvgjg3MyHiLNkGwbj6T6cfWgZ8l6HTQAS5kaXvAuVsYblhVQEK6iD3adExLRAAyrwssw8nEPymGiGUKKY54zI1oRY6EBu9TTpsEzTTRlkBRyp9bwhesTDfJp40sdi5g-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzzt8wMYQW0$" target="_blank" style="font-size: 9pt; font-family: Roboto;">n400pa-us-podsec.us.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (10.40.0.1) 5.345 ms 5.312 ms 5.275 ms</span><span style="font-size: 9pt; font-family: Roboto;">2 * </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=u001.LiZm04PgdIb4SzbUbj3yxQEQ5cQmZdus9ik3V6zQVg9ojLe-2BkHh04RWiJyqMbuWzzCxp_B7HxG1C39uNAhKuSftncgMObhQZLWC8YHB-2BcLwX19Z9ONwc4ccFbJ0PTHEsf9Ioch3ux11YPbKFeEGc-2BBKzUjOZ8hXmPJI68aImoXTBoJKePNAgH0Lj52AvLI2OMI8MkS7lXGIti4fjR8SjTR6yk2s-2FPRF62RNxNvVkTCeQ7YGIQAf5NwPwV-2F-2ByU8k9HFBsTmFBMthiEoJ23LRS23x2Cd40ILK8BrPQ1ESdOivi8kcewCsSUfbseIBwLIXXVcwBg10UBtxjHgMx9WguxmyMKGMtTwrXmGfSd2f-2BMGSu9uk-2BEE2QEcATLQdx05iZKkxmAXwtMiiDT89Tru8w5yf4I5B6iEVGiSqr5XtDxhLxmRSEcpERDIi3Mp7dIojWK-2BgjCk1yUEHbOUk5XhFDjxsaeqw-3D-3D__;!!KpaPruflFCEp!kKRboq9xuMsKdACDVyeCqDU326XTz2eM8OaAZWAFRf8qVGCi_gjQe3FSpMcRSwlaoqtomjMdwXYzAriqYzztJV4l28k$" target="_blank" style="font-size: 9pt; font-family: Roboto;">ddb-edwdev-vip.us.kronos.com</a><span style="font-size: 9pt; font-family: Roboto;"> (10.40.65.60) 5.242 ms *</span><span style="font-size: 9pt; font-family: Roboto;"> </span>Please be informed that as mentioned above, below is stack from traces and we could see that there is a delay at the server when communicating to the DB.
@@ -1220,7 +1562,15 @@ We suggest you work on this with your network team to have this delay fixed. Kin
 
 ---
 
-## 4629472 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please add missing connnectors - 2024-03-07
+# Please add missing connnectors
+
+**Case Number:** 4629472
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2024-03-07
 
 **Description:**
 Hi Team,
@@ -1231,15 +1581,21 @@ Azure Data lake Store Gen2
 Microsoft Azure Data lake store v3
 Microsoft Dynamics 365 for Operations
 
-**Status:** Closed
-
 **Closing Notes:**
 Mentioned connectors are enabled in the org.
 
 
 ---
 
-## 4627479 - P3 - kDoSzQdObwUf3aZWGFLyIC - XML file not generating in desired format - 2024-03-04
+# XML file not generating in desired format
+
+**Case Number:** 4627479
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-03-04
 
 **Description:**
 Hi Team,
@@ -1249,21 +1605,25 @@ Attaching the sample XML in this ticket(dummy.xml), where in for 1 header entity
 In that case, XML should have header columns only once, and Lines for as many records it has in it(Header-- Parent; Lines--Child). But currently it is creating separate header records for each line which is not the expectation.
 Kindly help us on the same.
 
-**Status:** Closed
-
 **Closing Notes:**
 Problem Statement: The user was facing an issue with the XML file format not generating as per the user&#39;s requirement. The user was unable to support the Parent-Child relationship present in the data. The XML file was creating separate header records for each line, which was not the user&#39;s expectation.Root Cause: The root cause of the issue was the XML file not being able to support the Parent-Child relationship present in the data. The XML file was creating separate header records for each line, which was not the user&#39;s expectation.
 Resolution: During a zoom session, provided step by step approach to handle nested parent-child relationship. The customer later confirmed that the case could be closed as they were satisfied with the solution.
 
 ---
 
-## 4614198 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able to update values in LDAP Target - 2024-02-06
+# Not able to update values in LDAP Target
+
+**Case Number:** 4614198
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-02-06
 
 **Description:**
 We are able to fetch data from same object and LDAP connection, but while updating target, it is throwing error:
 [ERROR] The write operation for entry [employeeNumber=12159] failed due to the following error: [javax.naming.NameNotFoundException: [LDAP: error code 32 - 0000208D: NameErr: DSID-0310028D, problem 2001 (NO_OBJECT), data 0, best match of: 'OU=XXXX-YYYY,DC=ZZZZZZ,DC=com'
-
-**Status:** Closed
 
 **Closing Notes:**
 Problem Statement: The user was unable to update values in the LDAP Target. The error message indicated a problem with the XML value for the attribute [cn=fstUKGUser598 lstUKGUser598] and the write operation for the entry failed due to a NoSuchElementException.
@@ -1273,7 +1633,15 @@ KB Referred: The user was referred to the following KB articles: <a href="https:
 
 ---
 
-## 4612030 - P3 - kDoSzQdObwUf3aZWGFLyIC - Mapping Config log files are not stored in the specified directory - 2024-01-31
+# Mapping Config log files are not stored in the specified directory
+
+**Case Number:** 4612030
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-01-31
 
 **Description:**
 Org ID:kDoSzQdObwUf3aZWGFLyIC
@@ -1296,8 +1664,6 @@ MCT name: MC_SRCSTG_D365_CustomersV3_update
 
 Attached the latest log file
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue: Mapping Config log files are not stored in the specified directory
 Solution: I tried the below from my end:
@@ -1312,7 +1678,15 @@ Proceeding with case closure as per customer confirmation.
 
 ---
 
-## 4610160 - P3 - 5mSeGwC5wLNftiAWL1ddup - Internal error. An error occurred while loading the Secure Agent group. Contact Informatica Global Customer Support. - 2024-01-29
+# Internal error. An error occurred while loading the Secure Agent group. Contact Informatica Global Customer Support.
+
+**Case Number:** 4610160
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-01-29
 
 **Description:**
 Job failing in US 4 pod with error  Please check 
@@ -1323,14 +1697,20 @@ Error message :
 
 503 Service Unavailable: "upstream connect error or disconnect/reset before headers. reset reason: connection failure, transport failure reason: delayed connect error: 111"
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue is resolved by our internal team. You could track the RCA using the below status page link.https://status.informatica.com/incidents/6v3fp8gjsh0j
 
 ---
 
-## 4605792 - P3 - 2pXEyFTUC26jkSNDsVoPwO - Please share IP address or domain name for pre-release org - 2024-01-18
+# Please share IP address or domain name for pre-release org
+
+**Case Number:** 4605792
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2024-01-18
 
 **Description:**
 Hi Team,
@@ -1341,15 +1721,21 @@ Could you please IP address or domain name for pre-release org .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Please refer to the below KB and let us know if you have any queries.<a href="https://knowledge.informatica.com/s/article/629498?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/629498?language=en_US</a>
 
 
 ---
 
-## 4605329 - P3 - kDoSzQdObwUf3aZWGFLyIC - Cloud-Data-Integration-Assurance - 2024-01-17
+# Cloud-Data-Integration-Assurance
+
+**Case Number:** 4605329
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-01-17
 
 **Description:**
 Hi All,
@@ -1364,8 +1750,6 @@ Mafiq Ali | Lead IT Software Engineer | UKG
 Ultimate Kronos Group
 M: +1 614 329 9142
 
-**Status:** Closed
-
 **Closing Notes:**
 Kindly refer the below video and if you are looking for demo, kindly open AAE request and our experts will be able to provide the demo on the same.
 <a href="https://youtu.be/fGZPaOy4hPo?si=hzHoBd2h2V9we1Rk" target="_blank">https://youtu.be/fGZPaOy4hPo?si=hzHoBd2h2V9we1Rk</a>
@@ -1373,7 +1757,15 @@ Kindly refer the below video and if you are looking for demo, kindly open AAE re
 
 ---
 
-## 4603392 - P2 - kDoSzQdObwUf3aZWGFLyIC - CDI RestV2 unable to auto generate the Access Token for D365 when it is not behind the firewall - 2024-01-12
+# CDI RestV2 unable to auto generate the Access Token for D365 when it is not behind the firewall
+
+**Case Number:** 4603392
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2024-01-12
 
 **Description:**
 We have a requirement to delete the data from D365 CustomerV3 and the CDI connector for D365 Finance & Operations is not deleting and we opened  a support ticket Case 04591170.
@@ -1386,14 +1778,20 @@ However, when we hit "Generate  Access Token", new token is being generated and 
 
 Please advise how can we configure the restv2 connector to connect with D365 outside UKG firewall.
 
-**Status:** Closed
-
 **Closing Notes:**
 We have given a patch to customer which helps to mitigate the issue, we have recommended not to use restv2 ( to use only for testing ) once customer gets fixed native connector from informatica .
 
 ---
 
-## 4602551 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able to update Oracle table in Target with SQL Server table as Source - 2024-01-11
+# Not able to update Oracle table in Target with SQL Server table as Source
+
+**Case Number:** 4602551
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2024-01-11
 
 **Description:**
 We are trying to update 2 columns in Oracle Target table having datatype varchar(1) and varchar(2000)  using a double column(Appears as double in IICS but in Oracle it is NUMBER) as key, but the mapping is failing with the error mentioned in the error message.
@@ -1407,15 +1805,21 @@ Path: Integrations\Oracle_D365_Invoices
 Attached the session log too for your reference.
 Please try to contact me(Yash Chheda) preferably during IST time(11.30AM-8.30 PM)
 
-**Status:** Closed
-
 **Closing Notes:**
 Initially, we faced an issue with the mapping  :M_UPDATE_OEBS_UKG_INV_INT_D365_STAGING_18Which is resolved after removing the expression transformation and syncing the metadata.
 Then we also configured the one-to-one mapping where the extra field is added but it is the same metadata fails with the same error. After changing the datatype of RECORD_STATUS to NCHAR(1) instead of VARCHAR2(1 BYTE) in the Oracle table, the issue is resolved as each character needs 2 bytes for storage that&#39;s why varchar2(1 byte) was not working.
 
 ---
 
-## 4600121 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Need Information on shared storage solution - 2024-01-05
+# Need Information on shared storage solution
+
+**Case Number:** 4600121
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2024-01-05
 
 **Description:**
 Hi Team,
@@ -1426,8 +1830,6 @@ We want to get rid of NFS and replace it with another shared storage location. C
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 
@@ -1440,14 +1842,20 @@ It is essential to maintain continuous accessibility to the NFS path for the sec
 
 ---
 
-## 4599409 - P3 - 5mSeGwC5wLNftiAWL1ddup - IICS secure agent migration - 2024-01-04
+# IICS secure agent migration
+
+**Case Number:** 4599409
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2024-01-04
 
 **Description:**
 Hi Team,
 
 We have 2 secure agent in each org which are hosted on-perm now infra team has decided to move every thing in CGP host VM so we want to understand what should be  migration approach and what all aspects we should check.
-
-**Status:** Closed
 
 **Closing Notes:**
 Please find the below answers
@@ -1467,7 +1875,15 @@ Also, Check and verify all the following steps while migrating the agent: <ol><
 
 ---
 
-## 4598541 - P2 - 1PvDLigbbUMlt6GfKWsb4C - XML file not generating in desired format - 2024-01-02
+# XML file not generating in desired format
+
+**Case Number:** 4598541
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2024-01-02
 
 **Description:**
 We are trying to create a XML file for the Header and Lines data of an object, sample metadata XML for which is attached in the request.
@@ -1476,14 +1892,20 @@ Please help us on resolving this!!
 NA INVOICES is the metadata xml file
 Mapping64 is the output file(which is incorrect ideallY!)
 
-**Status:** Closed
-
 **Closing Notes:**
 Provided the sample mapping to the customer requirement.Case closure confirmed.
 
 ---
 
-## 4594085 - P3 - kDoSzQdObwUf3aZWGFLyIC - Writing data to very slow on D365 (Microsoft Dynamics 365 for Operations) - 2023-12-15
+# Writing data to very slow on D365 (Microsoft Dynamics 365 for Operations)
+
+**Case Number:** 4594085
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-15
 
 **Description:**
 We are integrating the Contact data from Salesforce to D365 (Microsoft Dynamics 365 for Operations). and to process 130K records it's taking almost 10 hours.
@@ -1496,8 +1918,6 @@ mapping name: mc_RAJ_POC_IDS_D365_PartyContactV3_insert
 
 Please advise how to improve the performance.
 
-**Status:** Closed
-
 **Closing Notes:**
 Can you kindly enable partitioning on both source and target and share the logs? Please refer to the document for enabling the partitioning options.
 <a href="https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-dynamics-365-for-sales-connector/mappings-and-mapping-tasks-with-microsoft-dynamics-365-for-sales/key-range-partitioning/configuring-key-range-partitioning.html" target="_blank">https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-dynamics-365-for-sales-connector/mappings-and-mapping-tasks-with-microsoft-dynamics-365-for-sales/key-range-partitioning/configuring-key-range-partitioning.html</a>
@@ -1505,13 +1925,19 @@ Can you kindly enable partitioning on both source and target and share the logs?
 
 ---
 
-## 4592184 - P3 - kDoSzQdObwUf3aZWGFLyIC - Error file for D365 rejected records - 2023-12-12
+# Error file for D365 rejected records
+
+**Case Number:** 4592184
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-12
 
 **Description:**
 When we use Salesforce target, the iics generates the error file and that contains the rejected record and error message. but it's not generating any such file for D365 targets.
 We have a critical Invoice Integration and we want to capture the error records in the error file.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 14px;">Hi Raj,</span>
@@ -1523,7 +1949,15 @@ We have a critical Invoice Integration and we want to capture the error records 
 
 ---
 
-## 4592180 - P3 - kDoSzQdObwUf3aZWGFLyIC - Error records while writing to D365 - 2023-12-12
+# Error records while writing to D365
+
+**Case Number:** 4592180
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-12
 
 **Description:**
 When a record is rejected by D365 connector the log file doesn't show the failed record, but it shows the reason for failure. ex: if 10 records are rejected/error for 10 different reasons, it shows the 10 different errors, but what error belongs to what record it doesn't show.
@@ -1532,14 +1966,20 @@ we have a very Critical Invoice integration, where we want to see the source rec
 
 Attached a session log while writing the records to CustomerV3 entity it rejected few records, but didn't give the source record id or the full record.  For salesforce, or any relational database, the log shows the entire record that was attempted to write to the target.
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 16px;">The error records are not completely written to the session log as per the design since the error message we capture from the D365 has a partial row of data. We have a feature request raised. This feature request is for writing the error rows to the error file which is not supported currently. please find the feature request number CCON-90902. We will involve your CSM in the discussion and prioritize the feature request.</span><span style="font-size: 16px;">We are marking this case for closure as the issue will be addressed and tracked via the feature request.</span>
 
 ---
 
-## 4591170 - P3 - kDoSzQdObwUf3aZWGFLyIC - Deleteing data from Dynamics 365 - 2023-12-11
+# Deleteing data from Dynamics 365
+
+**Case Number:** 4591170
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-11
 
 **Description:**
 we have a DI connection "D365_SvcIICS_T1" Connecting to "Microsoft Dynamics 365". The connection user in D365 belongs to LE/Legal Entity 0110, we have a requirement to delete the Customer that belongs Legal Entity 0120. When I tried to delete using DI mapping, I am getting the below error 
@@ -1551,8 +1991,6 @@ Mapping name: MC_d365_POC_CustomerV3_delete
 It's in our Dev Org, Org id: kDoSzQdObwUf3aZWGFLyIC 
 
 Please advise how to delete the Customer under a different Legal Entity.
-
-**Status:** Closed
 
 **Closing Notes:**
 Hi Team, we have encountered with the DI connection named &quot;D365_SvcIICS_T1,&quot; which is connecting to &quot;Microsoft Dynamics 365.&quot; <strong><u>Issue:</u></strong> Our current requirement involves deleting a Customer that belongs to Legal Entity 0120, while the connection user in Dynamics 365 belongs to LE/Legal Entity 0110. However, attempts to delete the Customer using DI mapping have resulted in the following error:&quot; [ERROR] The request failed with the following error: [An error has occurred. &#39;No resources were found when selecting for update.&#39;] &quot; <strong><u>Root Cause:</u></strong> Upon investigation, it has been observed that the API call works correctly when sent to Dynamics 365 from tools such as Postman or SOAP UI. It was noted that appending &quot;?cross-company=true&quot; to the API call was required to make it work in those scenarios. This crucial detail has been identified as missing in the DI connection configuration. Therefore, the root cause of the issue is that &quot;?cross-company=true&quot; needs to be added to the connection string for the Microsoft Dynamics 365 for Operations Connector within the DI mapping. This addition is necessary to align with Dynamics 365&#39;s requirement when updating data, as indicated by our successful tests outside of IICS. It is important to note that there is an existing Feature Request (CCON-48313) to address this issue, and we recommend soft-closing this particular incident given its association with the ongoing feature request. <strong><u>Resolution Steps:</u></strong> To resolve this issue, we propose adding &quot;?cross-company=true&quot; to the connection string for the Microsoft Dynamics 365 for Operations Connector within the DI mapping. For further details and updates on the ongoing feature request, you can refer to the following link: CCON-48313. This parameter should be added to the PostMan request while making a call with Dynamics 365.
@@ -1566,26 +2004,38 @@ Thanks,Sujai S  
 
 ---
 
-## 4589452 - P3 - kDoSzQdObwUf3aZWGFLyIC - Loop Through List in DI - 2023-12-06
+# Loop Through List in DI
+
+**Case Number:** 4589452
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-12-06
 
 **Description:**
 We are working on an integration where we would like to retrieve a list of values from a database table, then loop through that list of values calling a parameterized mapping and passing the value from the list in as an input parameter. The target will be an output XML file with Dynamic naming. Example, query a table and retrieve values 100, 200, 300 for OrgId. Then call parameterized mapping 3 times, each time passing in OrgId value as a parameter to filter the source data on in the mapping and outputting that data to a target file.
 
 The issue we are having is how do we iterate through a list in DI mapping or DI taskflow to pass in the individual OrgId values with each mapping execution?
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 16px;">In data integration, there is no direct way to create a separate file for each record we read from the source using the mapping. We have to make our own logic to implement our use case.</span>
 
 ---
 
-## 4588422 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Unable to login on US POD4 - 2023-12-05
+# Unable to login on US POD4
+
+**Case Number:** 4588422
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-12-05
 
 **Description:**
 Unable to login on US POD4
-
-**Status:** Closed
 
 **Closing Notes:**
 Please find the below RCA for the USE4 outage
@@ -1594,7 +2044,15 @@ Please find the below RCA for the USE4 outage
 
 ---
 
-## 4581532 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Unable to see an ID value from Salesforce after Join - 2023-11-20
+# Unable to see an ID value from Salesforce after Join
+
+**Case Number:** 4581532
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-11-20
 
 **Description:**
 We have a simple mapping that is pulling data from 2 sources & joining the required data. One source is DB & other is Salesforce. We're trying to add another Salesforce source for a different object (RecordType) & join the data. 
@@ -1605,8 +2063,6 @@ If we run the mapping with verbose logs, the logs show that the ID is not being 
 
 We have tried the same thing by having a Salesforce lookup & the results were same.
 
-**Status:** Closed
-
 **Closing Notes:**
 
 <span style="">We tried the data preview and also checked verbose logs.</span><span style="">Initially, we faced an issue in the data preview then we checked the verbose log we got null values for the id.</span><span style="">Then I tried to understand so I asked what are the source is used and what is the use case.</span><span style="">Here there are two salesforce and the data preview is working before both expressions.</span><span style="">But in the joiner when the data is previewed the id is null and it is also null from the source.</span>Then we tried to change the object type but the customer suggested changing the Soql query in Salesforce and issue was resolvedThe issue is happen both sources have id fields.
@@ -1615,7 +2071,15 @@ For the feature request please login to the network portal and upvote. The lates
 
 ---
 
-## 4570386 - P2 - 1PvDLigbbUMlt6GfKWsb4C - All subtasks not visible in monitor UI - 2023-10-26
+# All subtasks not visible in monitor UI
+
+**Case Number:** 4570386
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2023-10-26
 
 **Description:**
 We have couple of task flow which have more than 25 subtasks .In monitor UI when we click on sub task in taskflow only 25 visible in UI screen .
@@ -1624,15 +2088,21 @@ Attaching screenshot in case .
 
 Please check and let us know what is issue .
 
-**Status:** Closed
-
 **Closing Notes:**
 <ol><li style="text-align: justify;">Checked for the taskflow that has many subtasks.</li><li style="text-align: justify;">When we change the Items per page they are able to see all the subtasks</li><li style="text-align: justify;">We already raised a Bug regarding the same you can track it with POP-43035 through the network portal of Informatica.</li></ol>
 
 
 ---
 
-## 4570261 - P2 - kDoSzQdObwUf3aZWGFLyIC - Inserting data to Dynamics 365 for Operations - 2023-10-25
+# Inserting data to Dynamics 365 for Operations
+
+**Case Number:** 4570261
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-25
 
 **Description:**
 Mapping name: MC_d365_POC_PartyContactV3_import
@@ -1644,8 +2114,6 @@ While reading the session log shows the Odata call.
 what's the Odata call batch size while inserting the records? 
 How to improve the performance while writing data to D365 using the connector "Microsoft Dynamics 365 for Operations"?
 what is the recommended record count to write data to D365 per exection?
-
-**Status:** Closed
 
 **Closing Notes:**
 Hi Raj,
@@ -1667,7 +2135,15 @@ We will proceed with the closure of the case with your permission. Please feel f
 
 ---
 
-## 4570260 - P3 - kDoSzQdObwUf3aZWGFLyIC - Deleteing data from Dynamics 365 - 2023-10-25
+# Deleteing data from Dynamics 365
+
+**Case Number:** 4570260
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-25
 
 **Description:**
 we have a DI connection "D365_SvcIICS_T1" Connecting to "Microsoft Dynamics 365". The connection user in D365 belongs to LE/Legal Entity 0110, we have a requirement to delete the Customer that belongs Legal Entity 0120. When I tried to delete using DI mapping, I am getting the below error 
@@ -1679,8 +2155,6 @@ Mapping name: MC_d365_POC_CustomerV3_delete
 It's in our Dev Org, Org id: kDoSzQdObwUf3aZWGFLyIC 
 
 Please advise how to delete the Customer under a different Legal Entity.
-
-**Status:** Closed
 
 **Closing Notes:**
 Hi Team, I have tried to call you with the contact number : 19784837968, a couple of times to convey the status/update of the case, but we are not able to reach you. As we haven&#39;t received back from you. 
@@ -1771,19 +2245,33 @@ Hi Team, I have tried to call you with the contact number : 19784837968, a 
 
 ---
 
-## 4569205 - P3 - kDoSzQdObwUf3aZWGFLyIC - Access IICS API via PostMan with SSO - 2023-10-24
+# Access IICS API via PostMan with SSO
+
+**Case Number:** 4569205
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-10-24
 
 **Description:**
 Trying to work with IICS API via Postman in order to access scheduling and run times for Data Integration mappings. The issue is our IICS Org is setup with SSO so the standard API calls do not allow me access from Postman. I would like to learn how I can login into IICS API with Postman when our Org is using SSO login. Our URL for accessing IICS org is https://dev-iics.sso.ukg.com
-
-**Status:** Closed
 
 **Closing Notes:**
 The customer had followed a different approach to follow their use case.They will reach out to us if will face any issues.
 
 ---
 
-## 4563996 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Hosted or Azure based Secure Agent for integrating On-premise applications - 2023-10-12
+# Hosted or Azure based Secure Agent for integrating On-premise applications
+
+**Case Number:** 4563996
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-10-12
 
 **Description:**
 Some questions about Hosted or Azure based Secure Agent for integrating On-premise applications
@@ -1791,8 +2279,6 @@ Some questions about Hosted or Azure based Secure Agent for integrating On-premi
 1. Can we use Hosted (Informatica hosted) or Azure based Secure Agent for extracting or loading data from / to On-premise applications & databases? Currently, we use locally hosted secure agent, installed within UKG's network.
 2. Any limitations?
 3. Provide information on setup needed to enable connectivity
-
-**Status:** Closed
 
 **Closing Notes:**
 Thank you for confirming the case closure. Once we close the case you will get a feedback link please provide the highest rating as feedback. It will be highly appreciated.Also, please take a couple of minutes to provide your valuable comments in the feedback survey.
@@ -1803,7 +2289,15 @@ Faraz
 
 ---
 
-## 4561842 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Apply license for D365 Operations Connector - 2023-10-09
+# Apply license for D365 Operations Connector
+
+**Case Number:** 4561842
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2023-10-09
 
 **Description:**
 Recently PO was processed to purchase Microsoft Dynamics 365 Operations connector.
@@ -1817,14 +2311,20 @@ PO# PO 1001002313.
 
 Please email or call me if any doubts.
 
-**Status:** Closed
-
 **Closing Notes:**
 I have enabled the connection for your orgs.
 
 ---
 
-## 4561348 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Advanced taskflow concurrent execution - 2023-10-06
+# Advanced taskflow concurrent execution
+
+**Case Number:** 4561348
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-10-06
 
 **Description:**
 Hi,
@@ -1839,8 +2339,6 @@ Is there a way to be notified or get an error message when a second instance fai
 
 Thanks,
 Anita
-
-**Status:** Closed
 
 **Closing Notes:**
 Hi Anita,
@@ -1861,12 +2359,18 @@ Regards,Bhargav
 
 ---
 
-## 4559749 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Microsoft D365 Connector - 2023-10-04
+# Microsoft D365 Connector
+
+**Case Number:** 4559749
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-10-04
 
 **Description:**
 We are implementing the Microsoft D365 connector to integrate data from Oracle db to Microsoft D365. There is a requirement to capture the error messages from the D365 connector whenever records are unsuccessful in loading to D365. Given the the D365 connector does not have error file output functionality we would like to learn the best practices for capturing these error messages on failed executions. Can you please share IICS best practices for handling failures and capturing error messages when using the D365 connector, or share how other clients are handling these scenarios when using the D365 connector?
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">Hi Team,</span><span style="font-size: 16px;">I tried to reach you over the provided number to discuss this issue, but I was not able to connection with you as the line was busy.</span>
@@ -1877,7 +2381,15 @@ We are implementing the Microsoft D365 connector to integrate data from Oracle d
 
 ---
 
-## 4557144 - P3 - 5mSeGwC5wLNftiAWL1ddup - DH Key Size of 1024 disable - 2023-09-28
+# DH Key Size of 1024 disable
+
+**Case Number:** 4557144
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-09-28
 
 **Description:**
 Hi Team,
@@ -1887,8 +2399,6 @@ Will DH Key Size of 1024 disable automatically after upgrade or customer has to 
 In pre-release environment ,it was not disabled and had manually updated java security file
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 Oct release is by default Enabled for 2048 Key size and old versions are disabled here.
 There is no action needed from the user here.
@@ -1897,7 +2407,15 @@ Please do not edit the file as it may cause service disruptions.
 
 ---
 
-## 4546180 - P3 - 123 - FAQs on D365 Connector - 2023-09-06
+# FAQs on D365 Connector
+
+**Case Number:** 4546180
+
+**Priority:** P3
+
+**Environment:** NA
+
+**Created Date:** 2023-09-06
 
 **Description:**
 1) Difference between Number of rows to read and Page Size in Source Advanced Properties.
@@ -1905,8 +2423,6 @@ Please do not edit the file as it may cause service disruptions.
 2) What is the default batch size with D365 operations connector in targets?
 
 https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/microsoft-dynamics-365-for-operations-connector/mappings-and-mapping-tasks-with-microsoft-dynamics-365-for-opera/microsoft-dynamics-365-for-operations-targets-in-mappings.html
-
-**Status:** Closed
 
 **Closing Notes:**
 1) Difference between the Number of rows to read and Page Size in Source Advanced Properties.
@@ -1918,44 +2434,70 @@ When utilizing the D365 Operations connector as the target, the default batch si
 
 ---
 
-## 4543432 - P3 - nan - CI/CD Prod deployment - 2023-08-31
+# CI/CD Prod deployment
+
+**Case Number:** 4543432
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-08-31
 
 **Description:**
 We are implementing CI/CD for automatic IICS code deployment. We have DEV,QA, and PROD branches where IICS code has placed We are migrating from DEV to QA by cherry packing, deploying in the QA branch, and then pushing code into IICS QA. We want to understand how to migrate code from QA to Prod. Due to ongoing testing/bug, a couple of deployments that went code QA should not be deployed in Prod. Please let us know how we can tackle this
-
-**Status:** Delivered
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4542122 - P2 - 5mSeGwC5wLNftiAWL1ddup - CI/CD Prod deployment - 2023-08-29
+# CI/CD Prod deployment
+
+**Case Number:** 4542122
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2023-08-29
 
 **Description:**
 We are implementing CI/CD for automatic IICS code deployment. We have DEV,QA, and PROD branches where IICS code has placed We are migrating from DEV to QA by cherry packing, deploying in the QA branch, and then pushing code into IICS QA. We want to understand how to migrate code from QA to Prod. Due to ongoing testing/bug, a couple of deployments that went code QA should not be deployed in Prod. Please let us know how we can tackle this
-
-**Status:** Closed
 
 **Closing Notes:**
 Delivered through AAE
 
 ---
 
-## 4538939 - P3 - kDoSzQdObwUf3aZWGFLyIC - Extend trial license for D365 Connector - 2023-08-22
+# Extend trial license for D365 Connector
+
+**Case Number:** 4538939
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-08-22
 
 **Description:**
 D365 Connector was enabled in IICS Dev Org via Case# 04527981. Request you to extend the connector for 2 months (Until 31/Oct/2023). We are in the process of starting  a new program to implement D365 functionality. Program is running late, hence need some more time to POC the D365 Connector. 
 Let me know if any issue.
-
-**Status:** Closed
 
 **Closing Notes:**
 I have extended the connection for 30 days.
 
 ---
 
-## 4537365 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Taskflow is still in running state but the subtasks are completed and end time is updated in the monitor - 2023-08-18
+# Taskflow is still in running state but the subtasks are completed and end time is updated in the monitor
+
+**Case Number:** 4537365
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2023-08-18
 
 **Description:**
 Hi Team,
@@ -1964,26 +2506,38 @@ Taskflow is still in a running state but the subtasks are completed and the end 
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">We are currently working on a possible fix for this issue. However, since this is in a critical flow, it will need to be reviewed by a wider audience and will require some effort. We are planning to deliver this fix in the April Major release.</span>
 
 ---
 
-## 4536401 - P3 - nan - Functionality around CDI Connector for Dynamics 365 Finance & Operations - 2023-08-16
+# Functionality around CDI Connector for Dynamics 365 Finance & Operations
+
+**Case Number:** 4536401
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-08-16
 
 **Description:**
 Enabled trial for CDI Connector for Dynamics 365 Finance & Operations. Before deciding on the continued use, need an overview on below -   - Functionality  - Known limitations
-
-**Status:** Delivered
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4534261 - P3 - kDoSzQdObwUf3aZWGFLyIC - Change IICS login page on session out - 2023-08-11
+# Change IICS login page on session out
+
+**Case Number:** 4534261
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-08-11
 
 **Description:**
 Hi team,
@@ -2000,14 +2554,20 @@ Could you please check let us know if we can do this
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Unfortunately its not possible and you will be redirected to the login page itself. 
 
 ---
 
-## 4533622 - P2 - kDoSzQdObwUf3aZWGFLyIC - IICS-DevOps, Is there is way to export only specific code from informatica - 2023-08-10
+# IICS-DevOps, Is there is way to export only specific code from informatica
+
+**Case Number:** 4533622
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2023-08-10
 
 **Description:**
 Hi Team,
@@ -2015,15 +2575,21 @@ IICS-DevOps, Is there is way to export only specific code from informatica based
 
 For example, if a developer checks-in for one asset and other developer checks-in something for the same asset, but we want only changes to be deployed for 1st check-in. Is there is any way to export based on git branches. As of now we are using REST API for exporting asset from informatica.
 
-**Status:** Closed
-
 **Closing Notes:**
 When we do a check-in operation on github, it is pushed to github as a version.We could retrieve the desired asset version using the pull operation in IICS.
 Please refer to the below documentation for more information in pull operation.https://docs.informatica.com/integration-cloud/data-integration/current-version/asset-management/source-control/source-control-pulls/pulling-an-object.html
 
 ---
 
-## 4531413 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS UI slow after Database Maintenance on US EAST 4 - 2023-08-07
+# IICS UI slow after Database Maintenance on US EAST 4
+
+**Case Number:** 4531413
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-08-07
 
 **Description:**
 Hi Team,
@@ -2032,8 +2598,6 @@ We're observing slowness in IICS UI after Database Maintenance on US EAST 4
 
 Please check issue priority
 
-**Status:** Closed
-
 **Closing Notes:**
 I could see the RCA is published for the outage. Hence, marking the case for closure now.<a href="https://knowledge.informatica.com/s/article/RCA-incident-for-US-East-4-Services-on-Aug-07" target="_blank">Support (informatica.com)</a>
 
@@ -2041,7 +2605,15 @@ Please reach out in case of any further queries/concerns.
 
 ---
 
-## 4530420 - P2 - kDoSzQdObwUf3aZWGFLyIC - User deletion warning - 2023-08-04
+# User deletion warning
+
+**Case Number:** 4530420
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2023-08-04
 
 **Description:**
 Hi team,
@@ -2053,14 +2625,20 @@ This user owns assets, tasks, or jobs. which will become unassigned if you delet
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Went on a call and explained that Warning which occurred when deleting the user does not have any impact.
 
 ---
 
-## 4527981 - P3 - kDoSzQdObwUf3aZWGFLyIC - Trial license for D365 Connector - 2023-07-31
+# Trial license for D365 Connector
+
+**Case Number:** 4527981
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-07-31
 
 **Description:**
 Please enable trial license for D365 Connectors in Dev ORG (kDoSzQdObwUf3aZWGFLyIC).
@@ -2068,27 +2646,39 @@ Connectors -
 Microsoft Dynamics 365 Finance 
 Microsoft Dynamics 365 Operations
 
-**Status:** Closed
-
 **Closing Notes:**
 The Microsoft Dyanmics 365 trial connectors have been enabled.
 
 ---
 
-## 4508776 - P3 - ukg.com - Notes to  ContentNotes with gibberish data - 2023-06-21
+# Notes to  ContentNotes with gibberish data
+
+**Case Number:** 4508776
+
+**Priority:** P3
+
+**Environment:** NA
+
+**Created Date:** 2023-06-21
 
 **Description:**
 Body filed data is getting corrupted  while loading data from Salesforce Note to Salesforce ContentNote object. Please see the attached screenshot for more details.
 This issue is happening for few records only many of the records got loaded without any issue.
-
-**Status:** Closed
 
 **Closing Notes:**
 We faced the same issue when we tried inserting the data manually using workbench. The customer will check with salesforce team to fix this issue.
 
 ---
 
-## 4505507 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Data synchronization completed in session log but monitor stil running - 2023-06-14
+# Data synchronization completed in session log but monitor stil running
+
+**Case Number:** 4505507
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-06-14
 
 **Description:**
 Hi Team,
@@ -2100,26 +2690,38 @@ Could you please check and let us know what is issue .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue has been fixed.
 
 ---
 
-## 4504860 - P3 - nan - Devops Strategy for Informatica cloud - 2023-06-13
+# Devops Strategy for Informatica cloud
+
+**Case Number:** 4504860
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-06-13
 
 **Description:**
 Hi Team,    We want implement Devops for Informatica cloud so we want understand from Informatica team how can we achieve this.    Thanks,  Inderjeet Singh
-
-**Status:** Delivered
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4490514 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS loaded not visible in table - 2023-05-15
+# IICS loaded not visible in table
+
+**Case Number:** 4490514
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-05-15
 
 **Description:**
 Hi Team,
@@ -2131,23 +2733,27 @@ As per session log ,IICS job mct_LK_SF_ESR_DC_CASE_STAGE loaded data in SQL serv
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Suggested steps:We see that the data is being processed as expected from the session logs but the DB count is less compared to the record count in the session logs.Therefore, asked the customer to have a flat file connection at the target connection and check whether the data is getting processed as expected. If there is no difference seen in the record count of the target object and the record count from the session logs, then, please contact your DBA to understand why the database is not loading the complete data.
 The customer confirmed a case closure.If the issue is seen, please feel free to re-open the case within 30 days of the current case closure and we shall reach out to you right away.
 
 ---
 
-## 4490325 - P3 - 1PvDLigbbUMlt6GfKWsb4C - DSS using OBM job keeps on getting triggered in iics production - 2023-05-12
+# DSS using OBM job keeps on getting triggered in iics production
+
+**Case Number:** 4490325
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-05-12
 
 **Description:**
 we have a DSS job 'DSS_OBM_KR_ULTI_SFDC_KRONOS_OPPORTUNITY__C' and that is triggered by Salesforce using Out Bound Message. We deactivated the SF production workflow that is calling this OBM, and this OBM still runs. we have a huge data migration project currently in progress and we don't want this data sync to be run.  we have many SF non-prod orgs and checks all of them and none of them are calling this OBM. we need help to understand from what SF org this OBM is getting triggered and how to stop it from iics. we updated the OBM property from 'Schedule' tab 'Do not run', but still this DSS is keep on getting executed.
 IICS ORG ID: 1PvDLigbbUMlt6GfKWsb4C
 
 Your immediate response is highly appreciated.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-family: verdana; font-size: 14px;">There should few messages that are stuck in the Agent&#39;s OBM queue and thus causing the task to be retriggered frequently. And due to the user lockedout error, the messages are not getting processed in each retry of the task and this it is getting triggered forever.</span>
@@ -2159,7 +2765,15 @@ Your immediate response is highly appreciated.
 
 ---
 
-## 4487655 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Question on IICS - 2023-05-08
+# Question on IICS
+
+**Case Number:** 4487655
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-05-08
 
 **Description:**
 We are doing POC on IICS integration will SSO. We have multiple IICS Orgs in US 4 pod . We need your confirmation below point sand also need recommendations 
@@ -2174,14 +2788,20 @@ We have maximum 100 users..
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 1) IICS licenses are not dependent on the number of users. However, please reach out to your CSM to know if there are any limits defined in your SLA.2) Only the SAML SSO license is needed.3) From Informatica&#39;s end, we do not provide any specific recommendations on the use of means of provisioning. Please identify the best option for your environment and go ahead with the same.
 
 ---
 
-## 4484724 - P3 - 2pXEyFTUC26jkSNDsVoPwO - I am using git to check in IICS component on Azure DevOps - 2023-05-02
+# I am using git to check in IICS component on Azure DevOps
+
+**Case Number:** 4484724
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2023-05-02
 
 **Description:**
 Hi Team,
@@ -2189,8 +2809,6 @@ Hi Team,
 I am using GIT to check in IICS component on Azure DevOps but after check in, I can see the file name are starting with .m_userdeatilswithmanagerid.DTEMPLATE.json and ending with .json. I want to export artifact but while using the exact same name above, I am getting bad request using IICS CLI. Is there is any way to exclude the starting . (dot) and .json from the artifact name or the file name.
 
 Please let me know anytime, if any clarification or detail is required.
-
-**Status:** Closed
 
 **Closing Notes:**
 Thank You for your time over the call.
@@ -2204,7 +2822,15 @@ As discussed, PFB.
 
 ---
 
-## 4483626 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Handler dispatch failed; nested exception is java.lang.OutOfMemoryError - 2023-04-28
+# Handler dispatch failed; nested exception is java.lang.OutOfMemoryError
+
+**Case Number:** 4483626
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-04-28
 
 **Description:**
 Hi Team,
@@ -2219,8 +2845,6 @@ error message - Handler dispatch failed; nested exception is java.lang.OutOfMemo
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 Thank You for your time over the call.
@@ -2237,7 +2861,15 @@ https://knowledge.informatica.com/s/article/516046?language=en_US
 
 ---
 
-## 4475750 - P3 - 5mSeGwC5wLNftiAWL1ddup - Question on multiple orgs - 2023-04-13
+# Question on multiple orgs
+
+**Case Number:** 4475750
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-04-13
 
 **Description:**
 Hi Team,
@@ -2251,8 +2883,6 @@ Current we have user name inderjeet.singh@kornos.com.dev , inderjeet.singh@korno
 Thanks
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 A single IDP user can be used in multiple orgs. However, a unique username for every org is auto-generated.
 For example, if the IDP username is <a href="mailto:abc@xyz.com" target="_blank">abc@xyz.com</a>, the username for the multiple orgs under same pod will be as follows:<ol><li style="text-align: justify;">for dev - <a href="mailto:abc@xyz.com" target="_blank">abc@xyz.com</a></li><li style="text-align: justify;">for QA - <a href="mailto:abc@xyz.com.SAML" target="_blank">abc@xyz.com.SAML</a></li><li style="text-align: justify;">for PROD - <a href="mailto:abc@xyz.com.SAML2" target="_blank">abc@xyz.com.SAML2</a></li></ol>To customize the username, please contact you IDP vendor
@@ -2260,7 +2890,15 @@ For example, if the IDP username is <a href="mailto:abc@xyz.com" target="_blank
 
 ---
 
-## 4472638 - P3 - 2pXEyFTUC26jkSNDsVoPwO - How to override IICS prod url with pre-release url  in IICS Asset Management CLI V2 Utility - 2023-04-06
+# How to override IICS prod url with pre-release url  in IICS Asset Management CLI V2 Utility
+
+**Case Number:** 4472638
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2023-04-06
 
 **Description:**
 Hi team,
@@ -2274,14 +2912,20 @@ Could you please check help us on this .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Used the below command to export the files:<span style="font-size: 14px;">iics export --username &lt;username&gt; --password &lt;password&gt; --region us --podHostName </span><a href="https://dmr-us.informaticacloud.com/" target="_blank" style="font-size: 14px;">dmr-us.informaticacloud.com</a><span style="font-size: 14px;"> --zipFilePath &lt;zip_file&gt; --artifacts &lt;Explore/..&gt;</span>
 
 ---
 
-## 4467821 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please able API center and Assurance service in pre-release environment - 2023-03-28
+# Please able API center and Assurance service in pre-release environment
+
+**Case Number:** 4467821
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2023-03-28
 
 **Description:**
 Hi team,
@@ -2292,27 +2936,39 @@ Could you please enable below services in pre-release org (2pXEyFTUC26jkSNDsVoPw
 •	API Center
 •	Assurance Package
 
-**Status:** Closed
-
 **Closing Notes:**
 The Assurance edition is not available in the Pre-Release POD. API Center has been enabled on the org.
 
 ---
 
-## 4465390 - P3 - UKG - GITHUB for IICS - 2023-03-22
+# GITHUB for IICS
+
+**Case Number:** 4465390
+
+**Priority:** P3
+
+**Environment:** NA
+
+**Created Date:** 2023-03-22
 
 **Description:**
 Hi 
 We would like to use GITHUB as source control for IICS code. Can you help us activate that
-
-**Status:** Closed
 
 **Closing Notes:**
 After enabling the License for GIT the issue is resolved
 
 ---
 
-## 4459164 - P3 - kDoSzQdObwUf3aZWGFLyIC - DI mapping not reading all records from SQL tables - 2023-03-09
+# DI mapping not reading all records from SQL tables
+
+**Case Number:** 4459164
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-03-09
 
 **Description:**
 I have this mapping in Dev org MC_COMM_ESR_DC_LU_Feeditem_upd, this joins multiples SQL tables and updates one of them (ULTI_SF_COMMUNITY_FEEDITEM), and sometimes this mapping is not reading all the dataset from data base. it's SQL server on premise database.  
@@ -2329,8 +2985,6 @@ can you take a look why this uncertain behavior.
 Org ID: kDoSzQdObwUf3aZWGFLyIC
 Mapping name: m_COMM_ESR_DC_LU_Feeditem_upd
 
-**Status:** Closed
-
 **Closing Notes:**
 I am trying to follow up with you on this open issue and since we have not been able to get a response from you since our last communication, I am doing a soft closure for the case.
 However, if the issue still persists, please place a re-open request with the below details and we shall reach out to you right away.
@@ -2339,7 +2993,15 @@ Looking at the query used as part of the mapping the same table is referred in b
 
 ---
 
-## 4454125 - P3 - kDoSzQdObwUf3aZWGFLyIC - CDI MCT getting hang while loading 200K records in SF & DB targets simultaneously - 2023-02-28
+# CDI MCT getting hang while loading 200K records in SF & DB targets simultaneously
+
+**Case Number:** 4454125
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-02-28
 
 **Description:**
 CDI MCT getting hang while loading 200K records in SF & DB targets simultaneously. source is same DB table
@@ -2347,14 +3009,20 @@ If we are processing 50K batch its successful.
 
 Also we did few hit and try, if we load SF & DB sequentially load working fine even for 500K or 2M records. Not sure about reason for this behavior.
 
-**Status:** Closed
-
 **Closing Notes:**
 The task is getting hung or running very slowly because it is running into a deadlock because of the multiple targets. When &#39;Session Retry on Deadlock&#39; is enabled, the task will retry the write on the target when a deadlock occurs. This retry is breaking the deadlock and resolving the issue.
 
 ---
 
-## 4451763 - P3 - 5mSeGwC5wLNftiAWL1ddup - IICS DI Long running job - 2023-02-22
+# IICS DI Long running job
+
+**Case Number:** 4451763
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-02-22
 
 **Description:**
 We have few integrations that started running for long, they never got completed. There is no recent code change and all of them were running fine until Yesterday/Today.
@@ -2376,8 +3044,6 @@ This is our QA environment, org id: 5mSeGwC5wLNftiAWL1ddup
 
 Can you please help us to figure out what was the issue.
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue:Job hung on while executing an job.Error:TT_11185 [2023-02-22 17:25:13.304] No more lookup cache to build by additional concurrent pipeline in the current concurrent source set
 This issue will happen when there is no enough space on cache file directory. Currently there is no information why the job went on hung state for an while. To find it out we need to collect the jstack. Based on the JSTACK trace we can confirm what caused.Since the restart resolved the issue we need to wait for reoccurrence. If the issue hitting again please collect the jstack and share it with us to debug it.
@@ -2389,12 +3055,18 @@ This issue will happen when there is no enough space on cache file directory. Cu
 
 ---
 
-## 4451024 - P2 - KRONOS Incorporated Test - Long Running Mapping - 2023-02-21
+# Long Running Mapping
+
+**Case Number:** 4451024
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2023-02-21
 
 **Description:**
 We are trying to troubleshoot this issue with a mapping that we have deployed to our QA Environment. The same mapping is running with no issues in our DEV Environment. Trying to understand where the issue is - we have been having Query locator issues with Salesforce and would like to understand if this is the same issue.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 14px;"> have checked both tasks from the test and dev environments -&gt;</span>
@@ -2410,7 +3082,15 @@ We are trying to troubleshoot this issue with a mapping that we have deployed to
 
 ---
 
-## 4448702 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Data replication behavior with salesforce source - 2023-02-16
+# Data replication behavior with salesforce source
+
+**Case Number:** 4448702
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-02-16
 
 **Description:**
 Hi Team,
@@ -2422,8 +3102,6 @@ We want to understand few scenario related Data replication when source  is sale
 3) When an existing column's datatype/length is changed
 Idea is to understand, will DR kick off full load in any of these scenarios? Does it need any manual intervention to load data for any scenario?
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-family: Roboto; font-size: 14px;">We have tested the below scenarios in-house and below is the observation.</span><ol><li><span style="font-family: Roboto; font-size: 14px;"> When new column is added in source - The new column automatically gets reflected in the target during full load or incremental load</span></li><li><span style="font-family: Roboto; font-size: 14px;">When an existing column is dropped in source - The column gets automatically dropped in the target during full load or incremental load</span></li><li><span style="font-family: Roboto; font-size: 14px;">When an existing column is renamed - The column gets automatically renamed in the target during full load or incremental load</span></li><li><span style="font-family: Roboto; font-size: 14px;">When an existing column&#39;s datatype/length is changed - The datatype/length doesn&#39;t change automatically. You either have to reset the target table with the new datatype/length or set </span><strong style="font-size: 14px;">AutoAlterColumnType=True </strong><span style="font-size: 14px;">to have the changes reflected automatically.</span></li></ol>
 <span style="font-size: 14px;">In the case of column dropped at source, customer is getting &quot;No such Column&quot; error in their main org.  But since we are unable to replicate this behavior in-house or in any of customer&#39;s lower env we&#39;re proceeding for case closure. Please feel free to open a new case in case of any further concerns,</span><span style="font-size: 14px;">Kindly spare two minutes of your precious time to fill the survey link and provide your comments on case handling.</span>
@@ -2431,7 +3109,15 @@ Idea is to understand, will DR kick off full load in any of these scenarios? Doe
 
 ---
 
-## 4446439 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Best practice for SQL server TLS1.2 connection - 2023-02-13
+# Best practice for SQL server TLS1.2 connection
+
+**Case Number:** 4446439
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-02-13
 
 **Description:**
 Hi Team,
@@ -2445,8 +3131,6 @@ I see there two option in IICS for secure connection for SQL server .
 
 Could you please suggest best practice which option we should use for On premise database .
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">Customer has reached out for for secure connection method to connect to SQL server method from IICS .</span>
 <span style="font-size: 14px;">1) Encryption method .</span><span style="font-size: 14px;">2) Validate Server Certificate</span>
@@ -2457,7 +3141,15 @@ Could you please suggest best practice which option we should use for On premise
 
 ---
 
-## 4442077 - P3 - kDoSzQdObwUf3aZWGFLyIC - updateDTMStats failed - 2023-02-03
+# updateDTMStats failed
+
+**Case Number:** 4442077
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-02-03
 
 **Description:**
 Mapping failed with below error . Could you please check this issue .
@@ -2475,19 +3167,23 @@ MANAGER> PETL_24016 [2023-01-06 05:52:22.913] Abort Comment: [DTM aborting due t
 Wait and retry update DTM stats
 ].]
 
-**Status:** Closed
-
 **Closing Notes:**
 Suggested setting up the flag in the following article to enable SFDC bulk retry to avoid this issue:https://knowledge.informatica.com/s/article/534164?language=en_US
 
 ---
 
-## 4438461 - P2 - KRONOS Incorporated DEV - Getting UNABLE_TO_LOCK_ROW error when updating Salesforce Opportunity Object - 2023-01-27
+# Getting UNABLE_TO_LOCK_ROW error when updating Salesforce Opportunity Object
+
+**Case Number:** 4438461
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2023-01-27
 
 **Description:**
 Just recently, we have been getting this "unable to obtain exclusive access" to records in Salesforce, mostly with the Salesforce Opportunity object.  What can we do to implement a retry when this happens since this is a CDI mapping config task.  We have a similar problem in our CAI processes when updating single records and a retry works 99% of the time and updates successfully on first retry.  However, this mapping task updates around 200~ records and scheduled every 5 minutes.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">Thank you for your kind time over the call Bey,</span>
@@ -2500,7 +3196,15 @@ Just recently, we have been getting this "unable to obtain exclusive access" to 
 
 ---
 
-## 4431620 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Replication task truncating column name length more than 30 characters - 2023-01-12
+# Replication task truncating column name length more than 30 characters
+
+**Case Number:** 4431620
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2023-01-12
 
 **Description:**
 Hi Team,
@@ -2512,14 +3216,20 @@ Note - We are manually able to create column name more than 30 characters in ora
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">Thank you for confirming this case for closure. Please feel free to raise a new case if you need any assistance. There would be a short survey on this case and it would be great if you could fill it up and provide your feedback or comments.</span>
 
 ---
 
-## 4430326 - P2 - 1PvDLigbbUMlt6GfKWsb4C - IICS services failed with connection timeout - 2023-01-10
+# IICS services failed with connection timeout
+
+**Case Number:** 4430326
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2023-01-10
 
 **Description:**
 Hi Team,
@@ -2529,8 +3239,6 @@ IICS secure agent suddenly failed in 2:15 AM EST .Could you please check what wa
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 The customer&#39;s secure agent was down at <span style="font-size: 14px;">2:15 AM EST. </span><span style="font-size: 14px;">We checked the agent core log and found that there are multiple instances of network-related errors.</span><span style="font-size: 14px;">Below are some errors which we have identified:</span>-<span style="font-size: 7pt;">       </span>HTTP Status 404 – Not Found-<span style="font-size: 7pt;">       </span>connect timed out-<span style="font-size: 7pt;">       </span>doPostWithRetry(): Http Post Failed
 So, we asked the customer to contact their network team.
@@ -2538,7 +3246,15 @@ So, we asked the customer to contact their network team.
 
 ---
 
-## 4429839 - P3 - nan - question on secure agent - 2023-01-09
+# question on secure agent
+
+**Case Number:** 4429839
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2023-01-09
 
 **Description:**
 Hi Team,
@@ -2548,8 +3264,6 @@ We want to increase number of CPU in secure agent machine . Please confirm that 
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Regarding the license could you please check with your CSM Aanchal Patnaik(<a href="mailto:aapatnaik@informatica.com" target="_blank">aapatnaik@informatica.com</a>) as your CSM would be having more information regarding the license.
 GCS would be able to assist you incase of any technical issues. Hence we request you to reach out to your CSM on this query.
@@ -2557,7 +3271,15 @@ GCS would be able to assist you incase of any technical issues. Hence we request
 
 ---
 
-## 4429219 - P3 - 5mSeGwC5wLNftiAWL1ddup - updateDTMStats failed - 2023-01-06
+# updateDTMStats failed
+
+**Case Number:** 4429219
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2023-01-06
 
 **Description:**
 Mapping failed with below error . Could you please check this issue .
@@ -2575,34 +3297,44 @@ MANAGER> PETL_24016 [2023-01-06 05:52:22.913] Abort Comment: [DTM aborting due t
 Wait and retry update DTM stats
 ].]
 
-**Status:** Closed
-
 **Closing Notes:**
 The &#39;updateDTMStats failed&#39; error means that the agent could not send the task status update to the IICS cloud server. The most likely cause of this issue is a network/connectivity issue. The error message &quot;Operation timed out after 5000 milliseconds with 0 bytes received&quot; also seems to support this.To validate if it is a network issue, we checked the agentcore logs, tomcat logs, and server-side logs. However, unfortunately, we do not see any entries in any of the logs for the time of the error. As such we are not able to isolate this issue at this point.
 If this issue reoccurs in any pattern or at any particular time regularly, then we can capture a network trace to pinpoint the cause of the behavior. So please monitor the task runs and reopen if the issue reoccurs.
 
 ---
 
-## 4426054 - P2 - nan - Please reopen the case 04425371 - 2022-12-27
+# Please reopen the case 04425371
+
+**Case Number:** 4426054
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-12-27
 
 **Description:**
 2)	I am unable to link this Sub-Org 4u7KR8y6Z2IhkdypSRWIUl to this Parent Org 5mSeGwC5wLNftiAWL1ddup  as per analysis done by Informatica Technical support team via case 04425570; Informatica technical team requested Shipping team to disable Hierarchy License from the Org 4u7KR8y6Z2IhkdypSRWIUl because any Org with Hierarchy License enabled in it cannot be a Sub Org to another Org.
-
-**Status:** Closed
 
 **Closing Notes:**
 The Organization Hierarchy feature has been disabled on the org.
 
 ---
 
-## 4425570 - P3 - 4u7KR8y6Z2IhkdypSRWIUl - Org sublink failed - 2022-12-23
+# Org sublink failed
+
+**Case Number:** 4425570
+
+**Priority:** P3
+
+**Environment:** PEPM
+
+**Created Date:** 2022-12-23
 
 **Description:**
 Hi Team,
 
 Org sub link failed with error message attached in case .Please check and help on this
-
-**Status:** Closed
 
 **Closing Notes:**
 Please refer the below article:<a href="https://knowledge.informatica.com/s/article/604769?language=en_US&amp;type=external" target="_blank">https://knowledge.informatica.com/s/article/604769?language=en_US&amp;type=external</a>
@@ -2610,7 +3342,15 @@ Please let us know if you need any help in raising a shipping request.
 
 ---
 
-## 4424152 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS Capacity Planning - 2022-12-20
+# IICS Capacity Planning
+
+**Case Number:** 4424152
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-12-20
 
 **Description:**
 Hi Team,
@@ -2631,8 +3371,6 @@ We need you suggestion on below point .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 
 -Please refer the below kb to set the maxDTMProcesses for the secure agent<a href="https://docs.informatica.com/integration-cloud/cloud-data-integration/h2l/1515-secure-agent-best-practices-and-tuning-guidelines/secure-agent-best-practices-and-tuning-guidelines/tuning-the-data-integration-server/maxdtmprocesses-custom-property.html" target="_blank">https://docs.informatica.com/integration-cloud/cloud-data-integration/h2l/1515-secure-agent-best-practices-and-tuning-guidelines/secure-agent-best-practices-and-tuning-guidelines/tuning-the-data-integration-server/maxdtmprocesses-custom-property.html</a>
@@ -2644,7 +3382,15 @@ Inderjeet Singh
 
 ---
 
-## 4421445 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Not receiving org activation link - 2022-12-14
+# Not receiving org activation link
+
+**Case Number:** 4421445
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-12-14
 
 **Description:**
 Hi Team,
@@ -2657,15 +3403,21 @@ URL:	https://dm-us.informaticacloud.com
 
 Could you please send link for activation or check where  is it getting blocked .
 
-**Status:** Closed
-
 **Closing Notes:**
 
 <span style="font-size: 14px;">The customer recently order a new Org provision but we&#39;re not getting the org activation link from we have informed kindly check with CSM they will help to provide org id details </span>
 
 ---
 
-## 4403810 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Mapping failing with invalid symbol reference ... - 2022-11-04
+# Mapping failing with invalid symbol reference ...
+
+**Case Number:** 4403810
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-11-04
 
 **Description:**
 Hi Team,
@@ -2679,15 +3431,21 @@ Attaching log in case .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">The current design is like whenever the source metadata changes we need to synchronize the fields in source.</span><span style="font-size: 14px;">So when different files are being processed with same mapping, all the files should have the same structure which is Fields and no of fields should be exactly same else the processing might be incorrect. So the recommended design is to have exactly the same structure of files to be processed from now on to avoid this issue happening after every monthly releases.</span>
 
 
 ---
 
-## 4401921 - P3 - 5mSeGwC5wLNftiAWL1ddup - Mapping intermittent failing with error - 2022-11-01
+# Mapping intermittent failing with error
+
+**Case Number:** 4401921
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-11-01
 
 **Description:**
 Hi Team,
@@ -2702,31 +3460,41 @@ Attaching log session log in case .
 MONITOR> CMN_1053 [2022-11-01 07:23:06.249] updateDTMStats failed error=Update failed with error [Operation timed out after 5000 milliseconds with 0 bytes received] for dtmstats[{"pid": 13333,"pdoType": "NONE","workflowName": "wf_mtt_001CAF0Z0000000001BF","sessionName": "s_mtt_001CAF0Z0000000001BF","firstError": "No errors encountered.","sourceSuccessRows": 821641,"sourceFailedRows": 0,"targetSuccessRows": 766992,"targetFailedRows": 0,"transformationErrors": 0,"runStatus": 6,"longRunningJob": "false","firstErrorCode": 0,"transformationStats": [{"instanceUIName": "Src_iHUB_Case","name": "Src_iHUB_Case","widgetType": 3,"cdcMode": "false","appliedRows": 821641,"affectedRows": 821641,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Src_UKG_SF_Case","name": "Src_UKG_SF_Case","widgetType": 45,"cdcMode": "false","appliedRows": 0,"affectedRows": 0,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Tgt_IDS","name": "ULTI_SF_CASE","widgetType": 2,"cdcMode": "false","appliedRows": 766992,"affectedRows": 766992,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Tgt_Create_LU_Case","name": "Case","widgetType": 2,"cdcMode": "false","appliedRows": 0,"affectedRows": 0,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."},{"instanceUIName": "Tgt_Update_LU_Case","name": "Case_1","widgetType": 2,"cdcMode": "false","appliedRows": 0,"affectedRows": 0,"rejectedRows": 0,"lastErrorMsg": "No errors encountered."}],"performanceStats": [],"sessionVariables": [],"generatorValues": [],"dtmReportedHostMachineStats": {"cpuCores": 2,"cpuSockets": 2,"modelName": " Intel(R) Xeon(R) CPU E5-2643 v4 @ 3.40GHz","hyperThreading": 0,"virtualMachine": 1}}]
 Wait and retry update DTM stats
 
-**Status:** Closed
-
 **Closing Notes:**
 No response from customer on sharing the details requested.
 
 ---
 
-## 4398377 - P1 - 1PvDLigbbUMlt6GfKWsb4C - Mapping is not processing Source Records - 2022-10-24
+# Mapping is not processing Source Records
+
+**Case Number:** 4398377
+
+**Priority:** P1
+
+**Environment:** PROD
+
+**Created Date:** 2022-10-24
 
 **Description:**
 For mapping M_TRGSTG_OPENAIR_Envelope_Ticket_Insert, no records are getting processed. When view data is selected, records are displayed.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="color: rgb(24, 24, 24); text-align: justify; white-space: normal;">The issue was that the Process calling the various mapping tasks was not waiting for them to finish before moving on to the next task. When max wait was added to the task calls, the process ran successfully.</span>
 
 ---
 
-## 4397656 - P3 - kDoSzQdObwUf3aZWGFLyIC - Fields name in Salesforce error file - 2022-10-21
+# Fields name in Salesforce error file
+
+**Case Number:** 4397656
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-10-21
 
 **Description:**
 I have a Salesfroce target and I selected "Yes" for "Use SFDC Error File". The error file containg the data rejected by salesforce, doesn't have the SF field  names, it's difficult find what value goes to what field without field names.  Please advise if any settings/configuration to write the field names in the error file.  Attached a error file that was generated by iics mapping.
-
-**Status:** Closed
 
 **Closing Notes:**
 This is a known issue at our end. We are trying to prioritize this in future releases.
@@ -2735,7 +3503,15 @@ Can be tracked: <a href="https://network.informatica.com/s/ideadetail?id=0876S0
 
 ---
 
-## 4391316 - P3 - 5mSeGwC5wLNftiAWL1ddup - SQL connection failing after enabling TLS1.2 with validate certificate - 2022-10-10
+# SQL connection failing after enabling TLS1.2 with validate certificate
+
+**Case Number:** 4391316
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-10-10
 
 **Description:**
 Hi Team,
@@ -2749,14 +3525,20 @@ Attached screenshot in case .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Changed the certificate to pkf format and test the connection and mapping and working successful.
 
 ---
 
-## 4386522 - P3 - 5mSeGwC5wLNftiAWL1ddup - Active directory authentication failed with Azure server less pool - 2022-09-28
+# Active directory authentication failed with Azure server less pool
+
+**Case Number:** 4386522
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-09-28
 
 **Description:**
 Hi Team,
@@ -2770,8 +3552,6 @@ Database driver error...
 Function Name : Connect
 Database Error: Failed to connect to database using user [svcAZIICSIntegrationUserDev@ukg.com] and connection string [Driver=DataDirect CLOSED 8.0 SQL Server Wire Protocol for Informatica - R40;DB=AppIntDB;HOST=m-ue10-d-syn-edw02-ondemand.sql.azuresynapse.net;PORT=1433;UID=svcAZIICSIntegrationUserDev@ukg.com;WorkArounds2=2050;EQI=1;AM=13;EncryptionMethod=1;CryptoProtocolVersion=TLSv1.2;ValidateServerCertificate=0;APP=Informatica;LoginTimeout=300;ConnectionRetryCount=5;ConnectionRetryDelay=5;FailoverMode=0;PacketSize=0;SeedBeforeConnect=1;TimestampTruncationBehavior=1].].
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer was trying to connect to azure sql via sql connector using Active directory authentication.
 Hence asked them to use JDBCV2 connection and try once. KB: <a href="https://knowledge.informatica.com/s/article/FAQ-What-are-JDBC-driver-class-name-and-connection-strings-for-various-Informatica-provided-JDBC-drivers?language=en_US&amp;type=external" target="_blank">https://knowledge.informatica.com/s/article/FAQ-What-are-JDBC-driver-class-name-and-connection-strings-for-various-Informatica-provided-JDBC-drivers?language=en_US&amp;type=external</a> <span style="font-family: Calibri; font-size: 11pt;">Example: </span><span style="font-family: futura-pt; font-size: 9.75pt;">jdbc:informatica:sqlserver://&lt;host_name&gt;:&lt;port&gt;;databaseName=&lt;&gt;;AuthenticationMethod=ActiveDirectoryPassword</span>
@@ -2780,7 +3560,15 @@ Post that we didnt receive any update from customer and hence soft closing the c
 
 ---
 
-## 4385298 - P2 - nan - LDAP Connector - 2022-09-26
+# LDAP Connector
+
+**Case Number:** 4385298
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-09-26
 
 **Description:**
 Hi support team,
@@ -2791,14 +3579,20 @@ Test 5mSeGwC5wLNftiAWL1ddup
 UAT 1P2DhYcNZRfbIr1qDvuSkg
 Prod 1PvDLigbbUMlt6GfKWsb4C
 
-**Status:** Closed
-
 **Closing Notes:**
 I have enabled the connection for the orgs.
 
 ---
 
-## 4381678 - P3 - kDoSzQdObwUf3aZWGFLyIC - SF Attachment to files migration - 2022-09-19
+# SF Attachment to files migration
+
+**Case Number:** 4381678
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-09-19
 
 **Description:**
 Hi,
@@ -2809,8 +3603,6 @@ Mapping name: MC_LU_UKG_Attachment_Contentversion_Contact
 Org ID:  kDoSzQdObwUf3aZWGFLyIC
 
 Please advise any setting we should follow to improve the performance. Also is there any other recommended approach from Informatica for Attachment to File migration between the different SF Orgs.
-
-**Status:** Closed
 
 **Closing Notes:**
 I have gone through the Session Log Shared. Here is the session load summary:
@@ -2824,28 +3616,40 @@ For Standard API, we do not have salesforce properties to enhance the performanc
 
 ---
 
-## 4376525 - P3 - nan - LDAP Connector - 2022-09-07
+# LDAP Connector
+
+**Case Number:** 4376525
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-09-07
 
 **Description:**
 Hi,
 
 we are doing a POC to extract data from LAP and when I checked from IICS Dev Admin console for "LDAP Connector", it shows "Expired - Contact Us". Can you please enable the connector.
-
-**Status:** Closed
 
 **Closing Notes:**
 Enabling the connector resolved the issue.
 
 ---
 
-## 4372400 - P2 - nan - LDAP Connector - 2022-08-29
+# LDAP Connector
+
+**Case Number:** 4372400
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-08-29
 
 **Description:**
 Hi,
 
 we are doing a POC to extract data from LAP and when I checked from IICS Dev Admin console for "LDAP Connector", it shows "Expired - Contact Us". Can you please enable the connector.
-
-**Status:** Closed
 
 **Closing Notes:**
 Thanks for your request. To further assist, please provide us with your org id.
@@ -2854,7 +3658,15 @@ https://kb.informatica.com/howto/6/Pages/20/524870.aspx?myk=find%20my%20org%20id
 
 ---
 
-## 4367471 - P3 - nan - Microsoft Azure Synapse SQL Connector - 2022-08-18
+# Microsoft Azure Synapse SQL Connector
+
+**Case Number:** 4367471
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-08-18
 
 **Description:**
 Hi,
@@ -2863,26 +3675,38 @@ Do we have (Microsoft Azure Synapse SQL) connector in our contract?
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4364252 - P2 - kDoSzQdObwUf3aZWGFLyIC - Unable to create OpenAir User using OpenAir Connector - 2022-08-10
+# Unable to create OpenAir User using OpenAir Connector
+
+**Case Number:** 4364252
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-08-10
 
 **Description:**
 We are working a POC via mapping m_OpenAir_User_POC in All Projetcs >> Integrations >> MikeE to create a user in OpenAir using the OpenAir Connector when the error occurred.
-
-**Status:** Closed
 
 **Closing Notes:**
 We needed to Pass a password even though using SAML.
 
 ---
 
-## 4358714 - P3 - kDoSzQdObwUf3aZWGFLyIC - Expression validate button disabled - 2022-07-29
+# Expression validate button disabled
+
+**Case Number:** 4358714
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-07-29
 
 **Description:**
 Hi Team,
@@ -2893,27 +3717,39 @@ Could you please check the issue .
 Thanks
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue has been resolved with the link shared as per below:-<a href="https://knowledge.informatica.com/s/article/5004w00002D3y2fAAB?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/5004w00002D3y2fAAB?language=en_US</a>
 
 
 ---
 
-## 4358400 - P3 - KRONOS Incorporated Test - Experiencing Intermittent DTM Errors after Deployment - 2022-07-28
+# Experiencing Intermittent DTM Errors after Deployment
+
+**Case Number:** 4358400
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-07-28
 
 **Description:**
 We just deployed our code from Informatica DEV to QA instance (Exported code from Informatica DEV and checked into SVN source control and then pulled from SVN and Imported to QA).  Now we are getting intermittent errors in the task flows and mappings when we run in QA.
-
-**Status:** Closed
 
 **Closing Notes:**
 Logs and Error path were not setup hence causing the problem.
 
 ---
 
-## 4354676 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Question on "Session retry on deadlock" - 2022-07-21
+# Question on "Session retry on deadlock"
+
+**Case Number:** 4354676
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-07-21
 
 **Description:**
 Hi Team,
@@ -2925,14 +3761,20 @@ FnName: Execute Direct -- [Informatica][ODBC SQL Server Wire Protocol driver][Mi
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-family: Roboto; font-size: 9pt;">The error message you are facing can happen when too many simultaneous processes are accessing the same set of resources.</span><span style="font-family: Roboto; font-size: 9pt;"> </span><span style="font-family: Roboto; font-size: 9pt;">This includes also accesses by users with database tools, database internal tools like backups or scans, and any other process that requests these resources.</span><span style="font-family: Roboto; font-size: 9pt;"> </span><span style="font-family: Roboto; font-size: 9pt;">To resolve the issue, minimize the volume of requests, optimally to one request at a time, to reduce the risk of such a deadlock.</span><span style="font-family: Roboto; font-size: 9pt;"> </span><span style="font-family: Roboto; font-size: 9pt;">Yes you can also use session retry on deadlock and you can refer below document for more information.</span><span style="font-family: Roboto; font-size: 9pt;"> </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=6VMhutOohbfkp2aknuZPuKhYe4xtDIrNwJ34-2BnFA6LKfhFZEDFLRjS7QpI-2BLI1-2BWgzO-2FD9SnbvcySyev-2B-2B7mZyjvwkYQ08m3C12FQKgUENRPMJEqFAsNBdigKHISKxVpU0J1BGubcPp7nE4m0rFUOoQcyTMqGxKhWz1HRnVK70sVUtDiEL7flIJOZQ3i6V1C1XNgv6hzD-2Fa195Cn5wxfHg-3D-3DIPEw_QgaODI6Gl1AvLoMpZSr95eKfs9q2zMsWT7AFwMx1ccSqzDvltia-2FiF4P0FSfYgZOEtF4mj0Eu8f-2BYSSWyGfPrk32bd4G20p1cbJDF-2FNO2qGfJ2dqz1kJ8SUcapmwqFkuYzLS4CQZisLzcZuM0zewnpHczlnN5qIsMBWu39bcpqpqAUR6ol3vCKzclc5WVAJSL8jQwlJF14Ugvl-2FjLSjjNA47MFL1o-2Bf-2BD6k3pve-2Bq0cBqZkeQqj95N70ZFxMgg9IAYbUKhXTtoZAEksu7HrqxGLwoCqD1EMTpl67ydXVW1O2SJmZmi0-2F7WU5oseSk1Pw3aD7SebZypGTOtYfEMgTHpyyWhuwsY1P5Nqjv-2Frs4nr0Y4zs8m18mejbCJbGNkWb__;!!KpaPruflFCEp!kRNalIMAh0OKf6WO_dlc_UtNfVhsUFk76FM1L9dNl5-8N7p7ZEZULIkGklObx5I2tCSs-QOHCekon3ogClQE66qmtWk$" target="_blank" style="font-family: Roboto; font-size: 9pt;">https://docs.informatica.com/data-integration/powercenter/10-4-0/workflow-basics-guide/targets/working-with-relational-targets/deadlock-retry.html</a>
 
 ---
 
-## 4353452 - P2 - nan - Please extend ADLS connector in all orgs - 2022-07-19
+# Please extend ADLS connector in all orgs
+
+**Case Number:** 4353452
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-07-19
 
 **Description:**
 Hi Team,
@@ -2942,15 +3784,21 @@ Please extend ADLS connector in all org .Attaching connector screenshot in case 
 Thanks
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Thanks for your request. To further assist, please provide us with your org id.
 https://kb.informatica.com/howto/6/Pages/20/524870.aspx?myk=find%20my%20org%20id
 
 ---
 
-## 4353281 - P2 - 5mSeGwC5wLNftiAWL1ddup - Please enable ADLS  connector - 2022-07-19
+# Please enable ADLS  connector
+
+**Case Number:** 4353281
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2022-07-19
 
 **Description:**
 Hi Team,
@@ -2960,14 +3808,20 @@ We are licensed for ADLS connector in our IICS org .Could you please activate  A
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 As there is no license for customer asked them to contact shipping team and they asked to close the case.
 
 ---
 
-## 4348866 - P3 - 1PvDLigbbUMlt6GfKWsb4C - runAJobCli not able to trigger the job - 2022-07-08
+# runAJobCli not able to trigger the job
+
+**Case Number:** 4348866
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-07-08
 
 **Description:**
 Hi Team,
@@ -2998,8 +3852,6 @@ javax.net.ssl.SSLHandshakeException: Received fatal alert: handshake_failure
 11:08:09.663 [main] ERROR com.informatica.saas.utilities.plugins.RunAJobPlugin - Error during request execution: Received fatal alert: handshake_failure, url=https://use4.dm-us.informaticacloud.com/active-bpel/tf/TF_IOSD_Critical_Applications_Load
 https://dm-us.informaticacloud.com/ma/api/v3/Logout
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-family: sans-serif;">As discussed, the runAJobCli uses the Java configured on the system or a script that has the runAJobCli configured.</span><span style="font-family: sans-serif;">I understand you have used Java from the secure agent which works fine. In general, this is the recommended method.</span>
 <span style="font-family: sans-serif;">On the issue, there were some changes to the ciphers with the IP changes (ALB changes) which only allowed strict ciphers to be used.</span><span style="font-family: sans-serif;">In a case where the client (Java in this case) does not use or support strict ciphers, the connectivity will fail.</span><span style="font-family: sans-serif;">However, this, for the time being, has been rolled back and we now support a few other ciphers as well which are supported by clients on lower versions.</span><span style="font-family: sans-serif;">The customer may move to the older configuration which also should work fine now.</span><span style="font-family: sans-serif;">But, going forward Informatica will eventually support only the strict ciphers and hence it is recommended to use the latest version of Java that comes with the application which eventually will meet the requirement.</span>
@@ -3008,7 +3860,15 @@ https://dm-us.informaticacloud.com/ma/api/v3/Logout
 
 ---
 
-## 4343586 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Please re-open  Case 04323905 - 2022-06-28
+# Please re-open  Case 04323905
+
+**Case Number:** 4343586
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-06-28
 
 **Description:**
 Hi Team,
@@ -3017,8 +3877,6 @@ We have same issue again .Please reopen the case 04323905
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 e have checked the email status from our email delivery service and we found that the email_id was in an Unsubscribe state, so we have removed it. Now it&#39;s showing a valid mail id going ahead with this we have also sent a test mail from noreply@informatica.com.
@@ -3039,7 +3897,15 @@ From UKG perspective, earlier users wished to unsubscribe from receiving emails 
 
 ---
 
-## 4340962 - P3 - kDoSzQdObwUf3aZWGFLyIC - OpenAir job failing - 2022-06-22
+# OpenAir job failing
+
+**Case Number:** 4340962
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-06-22
 
 **Description:**
 Hi Team,
@@ -3053,14 +3919,20 @@ Could you please check .
 Thanks
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 As per the connector bug <strong>CCON-45972, </strong>fix ETA is mentioned as Oct&#39;22.
 
 ---
 
-## 4335319 - P3 - KRONOS Incorporated DEV - Informatica OpenAir Native connector - 2022-06-09
+# Informatica OpenAir Native connector
+
+**Case Number:** 4335319
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-06-09
 
 **Description:**
 We are not seeing majority of fields in OpenAir Budget object from Informatica DEV via the native connector.  Please see the following fields. Are these not available through the native connector? We also checked OpenAir XML API documentation and these fields are not there either.  Please advise.
@@ -3080,14 +3952,20 @@ We are not seeing majority of fields in OpenAir Budget object from Informatica D
 <budget_original_order_number__c/>
 <budget_salesforce_order_number__c/>
 
-**Status:** Closed
-
 **Closing Notes:**
 PS
 
 ---
 
-## 4332415 - P2 - kDoSzQdObwUf3aZWGFLyIC - Mapping not returning data - 2022-06-03
+# Mapping not returning data
+
+**Case Number:** 4332415
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-06-03
 
 **Description:**
 Hi Team,
@@ -3099,14 +3977,20 @@ But source preview is not returning any data .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 When we run same query directly on database, it&#39;s not fetching any records. So customer told they will do changes in query level to fetch the records.
 
 ---
 
-## 4330012 - P3 - kDoSzQdObwUf3aZWGFLyIC - task failed with java.lang.OutOfMemoryError - 2022-05-30
+# task failed with java.lang.OutOfMemoryError
+
+**Case Number:** 4330012
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-05-30
 
 **Description:**
 Hi Team,
@@ -3116,8 +4000,6 @@ We have one task failing with error "java.lang.OutOfMemoryError" in dev environm
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 - Verified the max size of record from the version data column ( which was causing the issue).-- Upon trying to query that single column we could see OOM error in the preview as well.
 -- The size was also almost 1GB and this is limitation from java that we cannot have a object holding more than a GB.-- Tried removing that particular record and previewed, it was success.
@@ -3126,7 +4008,15 @@ From heapdump, we could see the memory being held for one object was 1GB, which 
 
 ---
 
-## 4323905 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Not receiving  email from prod Org for DL itssenterpriseintegration@ukg.com - 2022-05-17
+# Not receiving  email from prod Org for DL itssenterpriseintegration@ukg.com
+
+**Case Number:** 4323905
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-05-17
 
 **Description:**
 Hi Team,
@@ -3138,27 +4028,39 @@ Please check.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 
  We have checked the email status from our email delivery service and we found that the email_id was in the Unsubscribe state, so we have removed it. Now it&#39;s showing a valid mail id going ahead with this we have also sent a test mail from noreply@informatica.com.
 
 ---
 
-## 4319561 - P3 - KRONOS Incorporated DEC - Issue with CDI Upsert - 2022-05-09
+# Issue with CDI Upsert
+
+**Case Number:** 4319561
+
+**Priority:** P3
+
+**Environment:** DEV
+
+**Created Date:** 2022-05-09
 
 **Description:**
 Getting duplicate records when running CDI mapping which is supposed to UPSERT records into SQL DB Table.  Pls see attachment.  Please set up Zoom call between 8am-10am EST for demo. Pls send invite to ravinder.r.singh@ukg.com and bey.calderon@ukg.com.
-
-**Status:** Closed
 
 **Closing Notes:**
 Either m_PSA_TRGSTG_PROCAUDIT_OAProjectTaskAssignment_Upsert or m_PSA_TRGSTG_PROCAUDIT_OAProjectTask_Upsert mappings updating those three fields with value because these mapping also loading into the same target. Kindly disable this mapping from the taskflow and test and confirm.
 
 ---
 
-## 4317947 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS task  intermittently failing with error message Resource temporarily unavailable - 2022-05-05
+# IICS task  intermittently failing with error message Resource temporarily unavailable
+
+**Case Number:** 4317947
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-05-05
 
 **Description:**
 Hi Team,
@@ -3167,14 +4069,20 @@ TF_ExceptionHandling_Notification is failing intermittently  in prod org with er
 
 [Error opening session output file [/infa1/files/Exception_handling/all_error_exceptions.csv] [error=Resource temporarily unavailable]]. Writer terminating.
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer is monitoring the issue. will report if its seen again.No response received since May12th.
 
 ---
 
-## 4304102 - P3 - 2pXEyFTUC26jkSNDsVoPwO - SQL connection failing in pre release environment - 2022-04-06
+# SQL connection failing in pre release environment
+
+**Case Number:** 4304102
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2022-04-06
 
 **Description:**
 Hi Team,
@@ -3183,8 +4091,6 @@ In pre-release environment , jobs are failing with below  error message .  As my
 
 R_4036 Error connecting to database [ [DataDirect][ODBC lib] Driver Manager Message file not found. Please check for the value of InstallDir in your odbc.ini. Database driver error... Function Name : Connect Database driver error... Function Name : Connect Database Error: Failed to connect to database using user [infa_cloud] and connection string [Driver=DataDirect CLOSED 8.0 SQL Server Wire Protocol for Informatica - R38;DB=ihub;HOST=ddb-
 
-**Status:** Closed
-
 **Closing Notes:**
 This is a known issue and it&#39;s been raised as a bug CCON-43242.This issue happens in Pre-release POD/preview POD because the driver_deployed.properties file was created during the upgrade and so it did not update the odbcinst.ini file with the latest entries and caused a regression. This is expected because driver_deployed.properties only get updated when the driver gets upgraded.This will never happen on production upgrade because driver_deployed.properties files will not be present prior to upgrade. For the current issue, the workaround is you can revert back the changes (changing to the latest path) that have been done in odbcinst.ini file and delete the driver_deployed.properties file located at &lt;Agent_location&gt;/drivers/driver_deployed.properties path and restart the agent.Now you can notice the odbcinst.ini file is updated with the latest version details.
 No response from customer hence closing the case.
@@ -3192,7 +4098,15 @@ No response from customer hence closing the case.
 
 ---
 
-## 4303504 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Question on secure agent - 2022-04-05
+# Question on secure agent
+
+**Case Number:** 4303504
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-04-05
 
 **Description:**
 Hi Team,
@@ -3202,8 +4116,6 @@ We have 4 orgs and each org has 2 secure agent .Each secure agent has 2 CPU  .We
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">There is no impact seen on license with this change. You can safely increase the CPU count with the help of your System admins. </span>
 <span style="font-size: 14px;">There should not be any License impact for increasing the CPU to 4. However if you need more clarity on license and CPU , please check with your Sales representative once.</span>
@@ -3211,7 +4123,15 @@ Inderjeet Singh
 
 ---
 
-## 4299838 - P3 - 2pXEyFTUC26jkSNDsVoPwO - Not able to login in pre-release org - 2022-03-29
+# Not able to login in pre-release org
+
+**Case Number:** 4299838
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2022-03-29
 
 **Description:**
 Hi Team,
@@ -3224,14 +4144,20 @@ Your organization has been disabled. Contact your organization administrator.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 10.5pt;">Thank you for confirming this case for closure. Please feel free to raise a new case if you need any assistance. There would be a short survey on this case and it would be great if you could fill it up and provide your feedback or comments.</span>
 
 ---
 
-## 4299820 - P3 - 2pXEyFTUC26jkSNDsVoPwO - Question on TLSv1.1 and TLS1.0 - 2022-03-29
+# Question on TLSv1.1 and TLS1.0
+
+**Case Number:** 4299820
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2022-03-29
 
 **Description:**
 Hi Team,
@@ -3244,8 +4170,6 @@ Crypto Protocol Version:  TLSv1
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 14px;">If &quot;Encryption Method&quot; is set to None, our connector WILL NOT connect via SSL/TLS and it will be a normal plaintext connection.</span><span style="font-size: 14px;">Therefore with the &quot;Encryption Method&quot; as &quot;None&quot;, the test connection in PreRelease will work even if you choose TLS1.0 and TLS1.1.</span><span style="font-size: 14px;">If you want to ENFORCE SSL/TLS, you need to select the Encryption Method to SSL, only then can you check behavior with TLS1.1 vs TLS1.2.</span>
 
@@ -3253,7 +4177,15 @@ Inderjeet Singh
 
 ---
 
-## 4298855 - P3 - kDoSzQdObwUf3aZWGFLyIC - DI mapping failed to extract data from Workplace_Salesforce_Help_Internal__DataCategorySelection - 2022-03-25
+# DI mapping failed to extract data from Workplace_Salesforce_Help_Internal__DataCategorySelection
+
+**Case Number:** 4298855
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-25
 
 **Description:**
 I have a DI mapping to extract data from Salesforce object "Workplace_Salesforce_Help_Internal__DataCategorySelection" and the mapping is  with the error message "Unknown PowerCenter Type: datacategorygroupreference ". and MCT is failed with the error message "Couldn't fetch session logs_mtt_001CAG0Z0000000003Y0". 
@@ -3267,8 +4199,6 @@ Solution__DataCategorySelection
 Workplace_Process__DataCategorySelection
 Workplace_Salesforce_Help_Internal__DataCategorySelection
 
-**Status:** Closed
-
 **Closing Notes:**
 by updating the native data type of the field from datacategroygroupreference to string, we were able to read the data as expected.
 From:<img src="/servlet/rtaImage?eid=5006S00001tZShj&amp;feoid=00N3f000000Jhqg&amp;refid=0EM6S000004mV2O"></img>
@@ -3279,7 +4209,15 @@ I have raised a bug - CCON-43347 for this issue. The requested bug will be revi
 
 ---
 
-## 4297213 - P3 - nan - Timely communication not received for IICS April'22 Upgrade - 2022-03-23
+# Timely communication not received for IICS April'22 Upgrade
+
+**Case Number:** 4297213
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-23
 
 **Description:**
 Timely communication not received for IICS April'22 Upgrade
@@ -3292,8 +4230,6 @@ Please investigate and confirm why email communications were not sent timely.
 
 Thanks.
 
-**Status:** Closed
-
 **Closing Notes:**
 The license on the Org has expired hence it was excluded from the pre release communication. All Orgs used to be included earlier however with the current model in place, all expired Org will be excluded.
 Request you to please connect with CSM to provision pre release Org license.
@@ -3301,7 +4237,15 @@ Request you to please connect with CSM to provision pre release Org license.
 
 ---
 
-## 4294853 - P3 - kDoSzQdObwUf3aZWGFLyIC - Salesforce error Error loading into target [Knowledge__kav] : Error received from salesforce.com. Fields [Title]. Status code [REQUIRED_FIELD_MISSING]. Message [Required fields are missing: [Title]]. - 2022-03-17
+# Salesforce error Error loading into target [Knowledge__kav] : Error received from salesforce.com. Fields [Title]. Status code [REQUIRED_FIELD_MISSING]. Message [Required fields are missing: [Title]].
+
+**Case Number:** 4294853
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-17
 
 **Description:**
 We are migrating data from SQL server database to Salesforce , and when inserting the data to Knowledge__kav objects the data  is rejected with the below error message 
@@ -3323,14 +4267,20 @@ IICS SF rejected data-> "s_mtt_001CAG0Z0000000004BQ_3_17_2022_14_22_standard_err
 
 Work bench upload results -> "create_results20220317184822.CSV"
 
-**Status:** Closed
-
 **Closing Notes:**
 After refreshing the Target fields, the issue got resolved. 
 
 ---
 
-## 4292107 - P3 - kDoSzQdObwUf3aZWGFLyIC - IICS and Azure SQL DB connection issue - 2022-03-11
+# IICS and Azure SQL DB connection issue
+
+**Case Number:** 4292107
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-03-11
 
 **Description:**
 the connection worked before when both IICS & Azure SQL server have TLS version 1.0.
@@ -3339,19 +4289,23 @@ Then it stopped to work after we set up the TLs to version 1.2  on both side.
 
 Now even we changed back to v1.0 on both side, the code still does not work.
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer was able to isolate the issue and requested for closure
 
 ---
 
-## 4285566 - P3 - kDoSzQdObwUf3aZWGFLyIC - Amazon S3 (informatica CLoud) new connection setup - 2022-02-28
+# Amazon S3 (informatica CLoud) new connection setup
+
+**Case Number:** 4285566
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-02-28
 
 **Description:**
 Gainsight_AmazonS3_Qualtrics new setup does not work
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-family: Roboto; font-size: 9pt;">As per our </span><a href="https://urldefense.com/v3/__https://u23488495.ct.sendgrid.net/ls/click?upn=6VMhutOohbfkp2aknuZPuKhYe4xtDIrNwJ34-2BnFA6LIk5t1J78-2B62Z9YcxgLMx-2FoC2LNVM4d6ovM2XrPN-2Bh32EyBYQOUivZVs620WPopM51ydUAZuTQFJokfudHtVtP4fDZmcNjK3IiRVDtDPz7gZ6bnUZtuUEaHGQIB0r2WSjBCIUIdzC5IUj2eOdeIeypUYGodj5hp79iNazGKSTvSQ6Ggy-2FK9dQit5q7fjORu8rMTBGE7ui0qHeNUWfp-2FDzyCzj5k5-2BdAODA1-2BbozVFNkHnvwkm62Q5kjUw2culeRz109oPDUFLd7vpkZwSPgFEVNDwwbfKCNaEYJVzaato42rA-3D-3D7CZ5_Y6Jix7DRg-2BMEzYvDDz0AbxZqooVYe8NDJeX6d1mH7RUb6cl34qKUV0WhzQ3j67fUY5qYPB6jjC16dVy8ZqD-2FLNSw-2Fuw-2FGyPXn0MlBcsHmfAOEhxvC93D-2FGOweZ5HAFuU-2FZilenpsCqsciqYIOboADQFHGzccVGmCURSOBZ0-2FcfwFCYvghVeuk-2Fpe-2BiTqp0yjVvqphFl1AylNoFHwSx0poneou-2BKRBRMUHeeWM4wJOcyb-2BaxRvT14QHL3pMDpYcwCoocXjNkblF16sEEjm89rqwHXiwamrpgV6APpwLtd-2BOcRCWnaaUzntTXUiodToZcNum2RgxYlN4CSYPPbMGJ-2Bz3Oop3qmIEq9uTWV20UfQj0n7NVtt2rsP1ubdduPTVwW__;!!KpaPruflFCEp!y1hxadmW_CP4Whv6JRqjGwhilI5-Uq4mH72lhCkoijEl0uZ1W7PA_p5jXzfyv1ih-A$" target="_blank" style="font-family: Roboto; font-size: 9pt;">connector document</a><span style="font-family: Roboto; font-size: 9pt;"> we need the following minimum policy for the resource: Resource&quot;: [ &quot;arn:aws:s3:::&lt;bucket_name&gt;/*&quot;, &quot;arn:aws:s3:::&lt;bucket_name&gt;&quot;</span><span style="font-family: Roboto; font-size: 9pt;"> </span><span style="font-family: Roboto; font-size: 9pt;"> </span><ul><li><span style="font-family: Roboto; font-size: 9pt;">PutObject</span></li><li><span style="font-family: Roboto; font-size: 9pt;">GetObject</span></li><li><span style="font-family: Roboto; font-size: 9pt;">DeleteObject</span></li><li><span style="font-family: Roboto; font-size: 9pt;">ListBucket</span></li></ul>
@@ -3359,7 +4313,15 @@ Gainsight_AmazonS3_Qualtrics new setup does not work
 
 ---
 
-## 4284626 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Question on IICS HA capability - 2022-02-25
+# Question on IICS HA capability
+
+**Case Number:** 4284626
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2022-02-25
 
 **Description:**
 Hi Team,
@@ -3371,14 +4333,20 @@ Another question on CAI process scheduled on agent level how can we have load ba
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 10.5pt;">Kindly be advised, Due to delayed response even after follow ups, the case has become inactive. Hence soft closing this case. if you have any further questions please create a new case and we will be happy to assist you.</span><span style="font-size: 10.5pt;"> </span>
 
 ---
 
-## 4283890 - P3 - 5mSeGwC5wLNftiAWL1ddup - Mapping failing after deployment in QA - 2022-02-24
+# Mapping failing after deployment in QA
+
+**Case Number:** 4283890
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2022-02-24
 
 **Description:**
 Hi Team,
@@ -3392,22 +4360,26 @@ TE_7002 Transformation stopped due to a fatal error in the mapping. The expressi
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Bugs were raised CLDDI-11588, CLDDI-11943Our R&amp;D team has updated that they have ro<span style="font-size: 14px;">lled back the component which was causing issue.</span><span style="font-size: 14px;">Try migrating the object (task with setmaxvariables that was having issue) again and the issue should not be faced.</span>
 
 
 ---
 
-## 4279895 - P2 - 1PvDLigbbUMlt6GfKWsb4C - API Microgateway service not able to start - 2022-02-16
+# API Microgateway service not able to start
+
+**Case Number:** 4279895
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-02-16
 
 **Description:**
 Hi Team,
 
 We noticed that  API Microgateway service was recently added in Informatica cloud but this service is unable to start in all orgs .Please check .
-
-**Status:** Closed
 
 **Closing Notes:**
 The application run was failing in the package 1.2 might be due to package corruption.Error starting ApplicationContext. To display the conditions report re-run your application with &#39;debug&#39; enabled.2022-02-15 19:22:33,657 ERROR [org.springframework.boot.SpringApplication] {main} Application run failedorg.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat server
@@ -3416,7 +4388,15 @@ The exact root cause is not know.Agent or service restart would deploy a new pac
 
 ---
 
-## 4279109 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Secure agent system requirement - 2022-02-15
+# Secure agent system requirement
+
+**Case Number:** 4279109
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-02-15
 
 **Description:**
 Hi Team,
@@ -3432,33 +4412,43 @@ Could you please let us know what is minimum system requirement for secure agent
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 It is recommended that you have multi-core CPU machine where at at least 4 CPUs or processors are present. This helps in effective parallel processing of jobs or tasks.Suggested below kb for more information.<a href="https://knowledge.informatica.com/s/article/526096?" target="_blank">https://knowledge.informatica.com/s/article/526096?</a>
 
 ---
 
-## 4277664 - P2 - 1PvDLigbbUMlt6GfKWsb4C - TF_UPSTREAM Job is taking longer time to run - 2022-02-11
+# TF_UPSTREAM Job is taking longer time to run
+
+**Case Number:** 4277664
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2022-02-11
 
 **Description:**
 Team,
 We are observing a subjob for upstream revpro is taking longer time during Cache creation, attached complete log for the same. Is there a way we can reduce runtime for this Job further by some settings on IICS end to reduce cache creation time.
 Please suggest
 
-**Status:** Closed
-
 **Closing Notes:**
 Closing the case as there is no response. Please reopen the case if you still face any issues.
 
 ---
 
-## 4277564 - P3 - kDoSzQdObwUf3aZWGFLyIC - Losing Expression Calcs - 2022-02-11
+# Losing Expression Calcs
+
+**Case Number:** 4277564
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-02-11
 
 **Description:**
 I enter several expressions save the mapping. Expression calcs get lost. See Attached screenshots. This has happened with Firefox and Chrome.
-
-**Status:** Closed
 
 **Closing Notes:**
 <span style="font-size: 16px;">I was able to import the same Mapping export into my Org and saw similar UI hanging issues</span>
@@ -3491,7 +4481,15 @@ I enter several expressions save the mapping. Expression calcs get lost. See Att
 
 ---
 
-## 4270107 - P3 - nan - Questions around SOC2 Reports - 2022-01-27
+# Questions around SOC2 Reports
+
+**Case Number:** 4270107
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-01-27
 
 **Description:**
 Please clarify below - 
@@ -3509,21 +4507,25 @@ Regards,
 Nilesh Kulkarni
 630-251-8921
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-family: -apple-system, serif; font-size: 10pt;">We got the below information from the security team. </span><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><span style="font-family: -apple-system, serif; font-size: 10pt;">Please clarify below -</span><span style="font-family: -apple-system, serif; font-size: 10pt;">1. We had received the SOC2 Report and Bridge Letter in April 2021.</span><span style="font-family: -apple-system, serif; font-size: 10pt;">Is this the latest report? If not, please share the latest report with us.</span><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><b style="font-family: -apple-system, serif; font-size: 10pt;">The SOC2 report that was shared is for the audit period of Feb 2020 till April 2021. The bridge letter is available for the month of Jan 2022, which I have attached in the email.</b><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><span style="font-family: -apple-system, serif; font-size: 10pt;">2. What is the frequency of SOC2 reports? Is this once or twice annually? What are the dates by when report is available?</span><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><b style="font-family: -apple-system, serif; font-size: 10pt;">SOC2 reports are audited annually</b><span style="font-family: -apple-system, serif; font-size: 10pt;">. </span><b style="font-family: -apple-system, serif; font-size: 10pt;">The review of May 2021- April 2022 is still in progress and new report will be made available by mid May 2022</b><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><span style="font-family: -apple-system, serif; font-size: 10pt;">3. Is SOC1 Report also available? If yes, same questions above.:</span><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><span style="font-family: -apple-system, serif; font-size: 10pt;"> </span><b style="font-family: -apple-system, serif; font-size: 10pt;">Informatica does not maintain a SOC 1 – as these are specific towards financial institutions, creditors or organizations that process financial inform</b> 
 
 ---
 
-## 4269245 - P2 - kDoSzQdObwUf3aZWGFLyIC - OpenAir (Informatica Cloud Labs) Connector Slow to process records - 2022-01-26
+# OpenAir (Informatica Cloud Labs) Connector Slow to process records
+
+**Case Number:** 4269245
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2022-01-26
 
 **Description:**
 We are attempting to use the OpenAir (Informatica Cloud Labs) connector to do a lookup up on a table in OpenAir with approximately 61K records. It is taking almost an hour for the data to load.  Similar results happen when using other tables.
 
 Can you provide a recommendation for increasing the throughput?
-
-**Status:** Closed
 
 **Closing Notes:**
 Issue: Mapping with multiple lookup transformation on Open Air source takes much time to load.
@@ -3531,7 +4533,15 @@ Solution: Reading data from Open Air consuming much time is a known issue. We ha
 
 ---
 
-## 4258513 - P2 - 5mSeGwC5wLNftiAWL1ddup - open air connection bug - 2022-01-05
+# open air connection bug
+
+**Case Number:** 4258513
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2022-01-05
 
 **Description:**
 “While trying to pull the Project object data from OpenAir using the OpenAir connector in Informatica Cloud, we are getting the below error:
@@ -3541,8 +4551,6 @@ We have checked the OpenAir webservice Response logs and there is no error being
 This integration was running fine till 27th Dec and started failing from 28th with the above error.
 Kindly suggest a possible resolution for this. PFA the session log from a failed run, and also the sample Web service Request & Response log.”
 
-**Status:** Closed
-
 **Closing Notes:**
 When IICS job creates a request, it calls a function in metadata jar which further modifies it and send it to server. If any object is been added with new fields in Openair side, it&#39;s server will expect that new field in the request. So when we are using old metadata jar then it will not add the new field in the request and openair server will give the error org.apache.axis.client.Call invoke SEVERE: Exception: org.xml.sax.SAXException: Invalid element in com.openair.api.OaUser - &lt;&gt; at org.apache.axis.encoding.ser.BeanDeserializer.onStartChild. WSDL is only used to fetch the fields of objects but metadata jar is used to make api requests. So we need to have a new metadata jar file using the latest WSDL.&quot;
 If we do not want to use those fields, we can unmap them in the task or remove them from wsdl after generating metadata jar but its necessary to generate metadata jar using new wsdl to resolve the above mentioned error. 
@@ -3551,7 +4559,15 @@ Its been mentioned in our connector user guide too.https://network.informatica.c
 
 ---
 
-## 4257101 - P3 - kDoSzQdObwUf3aZWGFLyIC - log4j remediation - 2022-01-03
+# log4j remediation
+
+**Case Number:** 4257101
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2022-01-03
 
 **Description:**
 Hi Team,
@@ -3561,14 +4577,20 @@ In Jan 2022 release, Does Informatica upgrading log4j version to 2.17 for IICS i
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Addressed the Customer queries 
 
 ---
 
-## 4253365 - P3 - 1PvDLigbbUMlt6GfKWsb4C - CVE-2021-45046 IICS remediation - 2021-12-21
+# CVE-2021-45046 IICS remediation
+
+**Case Number:** 4253365
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-12-21
 
 **Description:**
 Hi Team,
@@ -3582,14 +4604,20 @@ Could you please assist me .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-45046" target="_blank" style="font-family: Roboto; font-size: 10.5pt;"><u>CVE-2021-45046</u></a><u style="font-family: Roboto; font-size: 10.5pt;"> – reported publicly on December 14, 2021</u><span style="font-family: Roboto; font-size: 10pt;">Informatica has taken industry best practice steps to protect Informatica Intelligent Cloud Services from the vulnerabilities associated with the Log4j threats. Specifically, our Security Incident Response team has gone beyond the recommendations from Apache and conducted our own assessment and have remediated accordingly. We evaluated our code and confirmed that it cannot invoke the affected Apache class and trigger the vulnerability. </span><b style="font-family: Roboto; font-size: 10.5pt;">New libraries and a permanent fix will be included in January 2022 release.</b><span style="font-size: 10.5pt;"> </span><b style="font-family: Roboto; font-size: 10.5pt;">We are providing optional steps for customers to remediate CVE-2021-45046. </b><b style="font-family: Roboto; font-size: 10.5pt;">If you would like to address this vulnerability before January ’22 release (</b><a href="https://network.informatica.com/community/informatica-network/products/cloud-integration/cloud_data_integration/place-calendar.jspa?container=2014&amp;containerType=14" target="_blank" style="font-family: Roboto; font-size: 10.5pt;"><b>calendar</b></a><b style="font-family: Roboto; font-size: 10.5pt;">), you’ll need to remove the JndiLookup class from the log4j2 jar files on the Secure agent installation. Please refer below KB for steps.</b><span style="font-family: Roboto; font-size: 10.5pt;"> </span><span style="font-family: Roboto; font-size: 10.5pt;">Please follow and continue to check the below article for details on how to remove the jndiclass:</span><ul><li><span style="font-family: Roboto; font-size: 10.5pt;">IICS Services: </span><a href="https://knowledge.informatica.com/s/article/Log4j-remediation-for-Informatica-Intelligent-Cloud-Services?language=en_US" target="_blank" style="font-family: Roboto; font-size: 10.5pt;">https://knowledge.informatica.com/s/article/Log4j-remediation-for-Informatica-Intelligent-Cloud-Services?language=en_US</a></li><li><span style="font-family: Roboto; font-size: 10.5pt;">IICS Connectors: </span><a href="https://knowledge.informatica.com/s/article/Log4j-remediation-for-Cloud-Data-Integration-Connectors?language=en_US&amp;type=external" target="_blank" style="font-family: Roboto; font-size: 10.5pt;">https://knowledge.informatica.com/s/article/Log4j-remediation-for-Cloud-Data-Integration-Connectors?language=en_US&amp;type=external</a></li></ul><span style="font-family: Roboto; font-size: 10.5pt;"> </span><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-45105" target="_blank" style="font-family: Roboto; font-size: 10.5pt;"><u>CVE-2021-45105</u></a><u style="font-family: Roboto; font-size: 10.5pt;"> - reported publicly December 18, 2021.</u><b style="font-family: Roboto; font-size: 10.5pt;">Apache’s Description: </b><span style="font-family: Roboto; font-size: 10.5pt;">“Apache Log4j2 versions 2.0-alpha1 through 2.16.0 did not protect from uncontrolled recursion from self-referential lookups. When the logging configuration uses a non-default Pattern Layout with a Context Lookup (for example, $${ctx:loginId}), attackers with control over Thread Context Map (MDC) input data can craft malicious input data that contains a recursive lookup, resulting in a StackOverflowError that will terminate the process. This is also known as a DOS (Denial of Service) attack.”</span><span style="font-family: Roboto; font-size: 10.5pt;"> </span><b style="font-family: Roboto; font-size: 10.5pt;">Informatica’s Response:</b><ol><li><span style="font-family: Roboto; font-size: 10.5pt;">We analyzed how each of our products perform logging and specifically if they invoke Context Lookups. </span><b style="font-family: Roboto; font-size: 10.5pt;">We confirmed that our products do not use JNDI lookups and do not use a “Pattern Layout with a Context Lookup” for any user-controlled input from external sources.</b><span style="font-family: Roboto; font-size: 10.5pt;"> </span></li><li><span style="font-family: Roboto; font-size: 10.5pt;">We tested several known published exploits against a system configured as above to confirm it was functional and not vulnerable to this CVE.</span></li></ol><span style="font-family: Roboto; font-size: 10.5pt;"> </span><span style="font-family: Roboto; font-size: 10.5pt;"> </span><span style="font-family: Roboto; font-size: 10.5pt;">Details about the above vulnerabilities and our responses are also available in our blog post here, please follow the blog to get latest updates:</span><a href="https://network.informatica.com/community/informatica-network/blog/2021/12/10/log4j-vulnerability-update" target="_blank" style="font-family: Roboto; font-size: 10.5pt;">https://network.informatica.com/community/informatica-network/blog/2021/12/10/log4j-vulnerability-update</a><span style="font-family: Roboto; font-size: 10.5pt;"> </span><span style="font-family: Roboto; font-size: 10.5pt;">IICS log4j updates are available here, please follow the KB to get latest updates:</span><a href="https://knowledge.informatica.com/s/article/Apache-Zero-Day-log4j-RCE-Vulnerability-updates-for-Informatica-Cloud-and-Cloud-Hosted-Software?language=en_US" target="_blank" style="font-family: Roboto; font-size: 10.5pt;">https://knowledge.informatica.com/s/article/Apache-Zero-Day-log4j-RCE-Vulnerability-updates-for-Informatica-Cloud-and-Cloud-Hosted-Software?language=en_US</a><span style="font-family: Roboto; font-size: 10.5pt;"> </span><span style="font-family: Roboto; font-size: 10.5pt;">Also, if not already subscribed to our status page, please do so, </span><a href="https://status.informatica.com/" target="_blank" style="font-family: Roboto; font-size: 10.5pt;">https://status.informatica.com/</a><a href="https://www.youtube.com/watch?v=pZCnEzJaZDw" target="_blank" style="font-family: Roboto; font-size: 10.5pt;">https://www.youtube.com/watch?v=pZCnEzJaZDw</a>
 
 ---
 
-## 4252612 - P3 - kDoSzQdObwUf3aZWGFLyIC - IICS SSO support - 2021-12-20
+# IICS SSO support
+
+**Case Number:** 4252612
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-12-20
 
 **Description:**
 Hi Team,
@@ -3598,8 +4626,6 @@ We're want enable SSO in IICS .In our organization ,Ping federation is used iden
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 
@@ -3615,7 +4641,15 @@ Below is some documentation for SAML SSO Setup, it&#39;s generic for every IDP. 
 
 ---
 
-## 4251072 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Error during request execution: connect timed out, - 2021-12-16
+# Error during request execution: connect timed out,
+
+**Case Number:** 4251072
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-12-16
 
 **Description:**
 Hi Team,
@@ -3640,14 +4674,20 @@ https://protect-us.mimecast.com/s/TWgTC68v6OfoPAnMJc5qIjt?domain=dm-us.informati
 Thanks.
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
  This case is being soft closed since there has been no response to our inquiries and it has been inactive. If you feel the issue was not satisfactorily addressed and the issue is not resolved, please contact us for re-opening this case.
 
 ---
 
-## 4242111 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Viewing Object Dependencies in CDI & CAI - 2021-12-01
+# Viewing Object Dependencies in CDI & CAI
+
+**Case Number:** 4242111
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-12-01
 
 **Description:**
 Hello Team,
@@ -3656,8 +4696,6 @@ We have a requirement to check dependency of a Saleforce object in all IICS CDI 
  
 What is the optimum way of Viewing any Salesforce/DB object dependencies in IICS?
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed, currently it is not possible to list all the dependent assets using the particular object name (Account, contact, etc.).
 Suggested to see if lookup Api or object API can help in achieving the use-case-<a href="https://knowledge.informatica.com/s/article/5004w00002Bv6YOAAZ?language=en_US" target="_blank" style="font-size: 9pt; font-family: Roboto;">https://knowledge.informatica.com/s/article/5004w00002Bv6YOAAZ?language=en_US</a><span style="font-size: 9pt; font-family: Roboto;"> </span><a href="https://docs.informatica.com/integration-cloud/cloud-platform/current-version/rest-api-reference/platform-rest-api-version-3-resources/objects/finding-assets.html" target="_blank" style="font-size: 9pt; font-family: Roboto;">https://docs.informatica.com/integration-cloud/cloud-platform/current-version/rest-api-reference/platform-rest-api-version-3-resources/objects/finding-assets.html</a><span style="font-size: 9pt; font-family: Roboto;"> </span><a href="https://docs.informatica.com/integration-cloud/cloud-platform/current-version/rest-api-reference/platform-rest-api-version-3-resources/objects/finding-asset-dependencies.html" target="_blank" style="font-size: 9pt; font-family: Roboto;">https://docs.informatica.com/integration-cloud/cloud-platform/current-version/rest-api-reference/platform-rest-api-version-3-resources/objects/finding-asset-dependencies.html</a><span style="font-size: 9pt; font-family: Roboto;"> </span><a href="https://knowledge.informatica.com/s/article/5004A000020wBbXQAU?language=en_US" target="_blank" style="font-size: 9pt; font-family: Roboto;">https://knowledge.informatica.com/s/article/5004A000020wBbXQAU?language=en_US</a>
@@ -3665,14 +4703,20 @@ Suggested to see if lookup Api or object API can help in achieving the use-case-
 
 ---
 
-## 4236612 - P3 - kDoSzQdObwUf3aZWGFLyIC - Data Integration Server cannot start - 2021-11-17
+# Data Integration Server cannot start
+
+**Case Number:** 4236612
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-17
 
 **Description:**
 ORG ID: kDoSzQdObwUf3aZWGFLyIC
 agent: dap-infocloud1.us.kronos.com
 Data Integration Server is down, cannot start
-
-**Status:** Closed
 
 **Closing Notes:**
 In the log we could see issue on package-BigMachines.344.Disabling it in the agent and restarting the Data integration Server worked fine.It would have been due to <span style="">Network glitch or some reason, the package got corrupted ,so we deleted and start up and which downloaded a new package.</span>
@@ -3680,7 +4724,15 @@ Please try enabling that package again and check if the new version of Data Inte
 
 ---
 
-## 4235723 - P2 - kDoSzQdObwUf3aZWGFLyIC - Reading Salesforce KAV (knowledge Article Version) data - 2021-11-16
+# Reading Salesforce KAV (knowledge Article Version) data
+
+**Case Number:** 4235723
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-16
 
 **Description:**
 Hi,
@@ -3693,8 +4745,6 @@ Please advise how to process Archived Knowledge Article records from Salesforce.
 
 my Dev ORG: kDoSzQdObwUf3aZWGFLyIC
 my datasync jobname: DSS_Ulti_KnowledgeArticle_POC. this is reading from salesforce and writing into SQL server table.
-
-**Status:** Closed
 
 **Closing Notes:**
 Informatica Salesforce connector uses QueryALL() API when we use Include archived and Deleted rows. Using this API, we have verified that even outside Informatica, we won&#39;t get Archived records. We saw some articles where salesforce suggests using filter &quot;isArchived=True&quot; which can capture this. Can you try this outside Informatica maybe Workbench or force.com and let us know if you are able to Pull Archived rows.
@@ -3709,7 +4759,15 @@ Please refer to this article regarding queryAll():<a href="https://developer.sal
 
 ---
 
-## 4235256 - P3 - kDoSzQdObwUf3aZWGFLyIC - Bigmachines connection - 2021-11-15
+# Bigmachines connection
+
+**Case Number:** 4235256
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-15
 
 **Description:**
 I am trying to setup Bigmachines connection by following the steps from the connector guide.
@@ -3733,8 +4791,6 @@ I checked and I don't see any folder runtime in the path "C:\Applications\BigMac
 
 Please advise, how to run this command successfully.
 
-**Status:** Closed
-
 **Closing Notes:**
 this connector is in maintenance mode and will be decommissioned anytime soon.The recommended approach is using our <a href="https://docs.informatica.com/integration-cloud/cloud-data-integration-connectors/current-version/rest-v2-connector/rest-v2-connections/rest-v2-connection-properties.html" target="_blank">Rest V2 Connector</a> to consume the data from the BigMachines Rest endpoints - <a href="https://docs.oracle.com/en/cloud/saas/configure-price-quote/cxcpq/index.html" target="_blank">https://docs.oracle.com/en/cloud/saas/configure-price-quote/cxcpq/index.html</a>
 <b><i><u>EOL Documentation:</u></i></b><a href="https://network.informatica.com/community/informatica-network/products/cloud-integration/cloud_data_integration/blog/2019/04/25/informatica-cloud-connector-end-of-life-and-maintenance-mode-iics" target="_blank">https://network.informatica.com/community/informatica-network/products/cloud-integration/cloud_data_integration/blog/2019/04/25/informatica-cloud-connector-end-of-life-and-maintenance-mode-iics</a>
@@ -3742,7 +4798,15 @@ this connector is in maintenance mode and will be decommissioned anytime soon.Th
 
 ---
 
-## 4235203 - P2 - nan - Microsoft Dynamics 365 for Operations and Microsoft Dynamics 365 for Sales - 2021-11-15
+# Microsoft Dynamics 365 for Operations and Microsoft Dynamics 365 for Sales
+
+**Case Number:** 4235203
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-15
 
 **Description:**
 Hi,
@@ -3752,14 +4816,20 @@ Can you please extend the trail period for Microsoft Dynamics 365 for Operations
 
 Thanks
 
-**Status:** Closed
-
 **Closing Notes:**
 The connections have been extended for 30 days
 
 ---
 
-## 4231735 - P2 - kDoSzQdObwUf3aZWGFLyIC - BigMachines connector documentation - 2021-11-08
+# BigMachines connector documentation
+
+**Case Number:** 4231735
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-08
 
 **Description:**
 Recently we have enabled Bigmachines connector, but I don't see the connector guide is available on network portal. from this link I tired to access but no luck.
@@ -3768,26 +4838,38 @@ https://network.informatica.com/docs/DOC-17997
 
 can you please provide me the latest connector (Bigmachines) documentation.
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4230720 - P3 - nan - Knowledge Article with Images migration from Salesforce Org to Org - 2021-11-04
+# Knowledge Article with Images migration from Salesforce Org to Org
+
+**Case Number:** 4230720
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-04
 
 **Description:**
 we are migrating Knowledge article data from one salesforce Org to another Org. The source Salesforce Org has images in one of the fields in the the Knowledge Article table, and when I migrated using data sync/mapping task,, it didn't move the Image. We want to know how to  migrate the data along with the Images.
 
-**Status:** Cancelled
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4229856 - P3 - 1PvDLigbbUMlt6GfKWsb4C - proactive :  Proactive case for updating DTM 10.2 for org >  1PvDLigbbUMlt6GfKWsb4C - 2021-11-03
+# proactive :  Proactive case for updating DTM 10.2 for org >  1PvDLigbbUMlt6GfKWsb4C
+
+**Case Number:** 4229856
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-11-03
 
 **Description:**
 Customer IICS Kronos  Incorporated was facing an issue with some of the mappings post the monthly release.
@@ -3802,26 +4884,38 @@ org : 1PvDLigbbUMlt6GfKWsb4C
 
 pod :use4
 
-**Status:** Closed
-
 **Closing Notes:**
 Updated DTM to 10.2 on orgs. Monitored the task runs which are successful.
 
 ---
 
-## 4229693 - P2 - nan - Big Machines connector - 2021-11-02
+# Big Machines connector
+
+**Case Number:** 4229693
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-11-02
 
 **Description:**
 Can you please enable Big Machines connector for Data Integration Org ID "kDoSzQdObwUf3aZWGFLyIC"
-
-**Status:** Closed
 
 **Closing Notes:**
 The feature has been enabled for your org
 
 ---
 
-## 4227895 - P3 - kDoSzQdObwUf3aZWGFLyIC - Data migration from Salesforce org to org - 2021-10-28
+# Data migration from Salesforce org to org
+
+**Case Number:** 4227895
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-10-28
 
 **Description:**
 we are migrating Knowledge article data from one salesforce Org to another Org. The source Salesforce Org has images in one of the fields in the the Knowledge Article table, 
@@ -3840,14 +4934,20 @@ test detail 23
 
 Please advise, how can I migrate the data along with the Images.
 
-**Status:** Closed
-
 **Closing Notes:**
 Requested customer to reach out to CSM team as this involved building a custom solution to address problems for customers
 
 ---
 
-## 4221753 - P2 - nan - Please enable database Ingestion service license - 2021-10-18
+# Please enable database Ingestion service license
+
+**Case Number:** 4221753
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-10-18
 
 **Description:**
 Hi Team,
@@ -3859,26 +4959,38 @@ We want to disable this service but not getting option to disable due to expire 
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Auto-Close
 
 ---
 
-## 4220594 - P2 - nan - Microsoft Dynamics 365 for Operations - 2021-10-14
+# Microsoft Dynamics 365 for Operations
+
+**Case Number:** 4220594
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-10-14
 
 **Description:**
 I don't see Microsoft Dynamics 365 for Operations connection, please enable it for Kronos Dev Org: kDoSzQdObwUf3aZWGFLyIC
-
-**Status:** Closed
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4221078 - P2 - nan - Please enable database Ingestion service license - 2021-10-12
+# Please enable database Ingestion service license
+
+**Case Number:** 4221078
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-10-12
 
 **Description:**
 Hi Team,
@@ -3890,28 +5002,40 @@ Could you please temporary license for database Ingestion service
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4218850 - P3 - kDoSzQdObwUf3aZWGFLyIC - DEV IICS service error after Oct10 release: Database Ingestion, CMI Streaming Agent - 2021-10-10
+# DEV IICS service error after Oct10 release: Database Ingestion, CMI Streaming Agent
+
+**Case Number:** 4218850
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-10-10
 
 **Description:**
 The both Database Ingestion  and CMI Streaming Agent services are only in our DEV environment.
 I checked, we do not have these two services in QA, UAT and Prod.
 Please let us know why we only have them at DEV, and both do not work.
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer were able to disable the services once after license was extended.
 
 ---
 
-## 3631037 - P2 - 2pXEyFTUC26jkSNDsVoPwO - In prerelease environment, Advanced taskflow license is expired.  Please change it to unexpired - 2021-09-27
+# In prerelease environment, Advanced taskflow license is expired.  Please change it to unexpired
+
+**Case Number:** 3631037
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-09-27
 
 **Description:**
 In prerelease environment, Advanced taskflow license is expired. 
@@ -3920,14 +5044,20 @@ Please change it to unexpired, we need to test taskflow function before IICS Oct
 File listener also needs license, Can IICS keep the licenses unexpired forever
 Thanks. Jeff
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 3631045 - P2 - 1PvDLigbbUMlt6GfKWsb4C - mapping failed with Unable to convert parameter 1.  Cannot convert from C type 11 to SQL type 11.; - 2021-08-31
+# mapping failed with Unable to convert parameter 1.  Cannot convert from C type 11 to SQL type 11.;
+
+**Case Number:** 3631045
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2021-08-31
 
 **Description:**
 Hi Team ,
@@ -3943,8 +5073,6 @@ Could you please help us to troubleshoot this issue .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 We have tested in the R38 Pre release environment fro our side, we see there is no issue there.
 
@@ -3954,39 +5082,57 @@ with customers permission we are closing this case.
 
 ---
 
-## 3631044 - P2 - kDoSzQdObwUf3aZWGFLyIC - Informatica ignoring hints in a post-sql query of a target instance - 2021-08-19
+# Informatica ignoring hints in a post-sql query of a target instance
+
+**Case Number:** 3631044
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2021-08-19
 
 **Description:**
 Informatica ignoring hints in a post-sql query of a target instance. Hint is shown in informatica log , please see attached , but when it runs on Oracle DB , hint is getting ignored  , please suggest
-
-**Status:** Closed
 
 **Closing Notes:**
 Hints are unsupported in Informatica cloud. Feature request has been raised for this.
 
 ---
 
-## 3631033 - P3 - nan - Need latest SOC1 report for Informatica Cloud. - 2021-07-21
+# Need latest SOC1 report for Informatica Cloud.
+
+**Case Number:** 3631033
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-07-21
 
 **Description:**
 Need latest SOC1 report for Informatica Cloud. This is needed for UKG Internal Audit purposes.
 As an existing IICS customer, Informatica & Kronos (now called UKG) already have the NDA and MSA in place.
 In the past, Customer Success Manager has shared SOC1 Report (password protected) and Bridge letter as applicable.
 
-**Status:** Closed
-
 **Closing Notes:**
 We are closing the case as per your confirmation.
 
 ---
 
-## 3631035 - P3 - 5mSeGwC5wLNftiAWL1ddup - DR_SFDC_EDW_Datalake_KnowledgeObjects cannot start at org-id: 5mSeGwC5wLNftiAWL1ddup - 2021-07-15
+# DR_SFDC_EDW_Datalake_KnowledgeObjects cannot start at org-id: 5mSeGwC5wLNftiAWL1ddup
+
+**Case Number:** 3631035
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2021-07-15
 
 **Description:**
 as we cnnnot see the DR_SFDC_EDW_Datalake_KnowledgeObjects-76 running at jobs monitor, so we cannot kill it.
 when we start this job, it gives the error : The Data Replication task failed to run. Another instance of the task is currently running.
-
-**Status:** Closed
 
 **Closing Notes:**
 Requested to check if they see session log in below folder for missing run:
@@ -3997,7 +5143,15 @@ Customer confirmed closure meanwhile, 
 
 ---
 
-## 3631029 - P2 - 2pXEyFTUC26jkSNDsVoPwO - SQL server jobs failing in pre-release environment - 2021-07-07
+# SQL server jobs failing in pre-release environment
+
+**Case Number:** 3631029
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-07-07
 
 **Description:**
 Hi Team,
@@ -4011,8 +5165,6 @@ These jobs were run fine yesterday . I can see that IICS package-ICSAgentDriver_
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 The issue was caused in the Pre-Release environment due to the broken symbolic links which we re-created manually and fixed the problem.
@@ -4028,7 +5180,15 @@ Customer confirmed this case for closure, so we are closing this case.
 
 ---
 
-## 3631055 - P2 - 1PvDLigbbUMlt6GfKWsb4C - In Prod Mapping, one of the mapped target field not being populated in Salesforce - 2021-07-07
+# In Prod Mapping, one of the mapped target field not being populated in Salesforce
+
+**Case Number:** 3631055
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2021-07-07
 
 **Description:**
 Following are the details for this issue:
@@ -4042,14 +5202,20 @@ We have enabled the verbose logging in mapping, sharing log file here. Also shar
 
 Refer attachments and let me know if you need more details.
 
-**Status:** Closed
-
 **Closing Notes:**
 Recreating the SF target in mapping resolved the issue.
 
 ---
 
-## 3631031 - P2 - 2pXEyFTUC26jkSNDsVoPwO - runAJobCli package issue in pre-release - 2021-06-30
+# runAJobCli package issue in pre-release
+
+**Case Number:** 3631031
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-06-30
 
 **Description:**
 Hi Team,
@@ -4067,8 +5233,6 @@ Also as part of Case 02940695 ,Informatica support provided customized jar file 
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue: runAJobCli package deployment failed in pre-release environment .We fixed this issue after renaming runAJobCli directory from Agent_Dir}/apps/. Please let us know we anticipate this issue after prod upgrade as well .
 
@@ -4084,7 +5248,15 @@ The Jira says they have increased the default timeout to 30 which was 5 before
 
 ---
 
-## 3631030 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please enable license for runAJobCli in pre-release - 2021-06-29
+# Please enable license for runAJobCli in pre-release
+
+**Case Number:** 3631030
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-06-29
 
 **Description:**
 Hi Team,
@@ -4094,28 +5266,40 @@ Please enable license for runAJobCli in pre-release org - 2pXEyFTUC26jkSNDsVoPwO
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 3631036 - P3 - nan - Need latest SOC2 report & Bridge letter (if applicable) for Informatica Cloud. - 2021-06-25
+# Need latest SOC2 report & Bridge letter (if applicable) for Informatica Cloud.
+
+**Case Number:** 3631036
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-06-25
 
 **Description:**
 Need latest SOC2 report for Informatica Cloud. This is needed for UKG Internal Audit purposes.
 As an existing IICS customer, Informatica & Kronos (now called UKG) already have the NDA and MSA in place.
 In the past, Customer Success Manager has shared SOC2 Report (password protected) and Bridge letter as applicable.
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue is resolved.SOc2 report wsa shared
 
 ---
 
-## 3631053 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Discovery IQ dashboard not opening - 2021-06-25
+# Discovery IQ dashboard not opening
+
+**Case Number:** 3631053
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-06-25
 
 **Description:**
 Hi  Team,
@@ -4125,8 +5309,6 @@ Please check.
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 From the customer details, I understand that this is the first time they are trying to access Discovery IQ.
@@ -4143,7 +5325,15 @@ You can explore the Operational insight option.
 
 ---
 
-## 3631054 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please enable license in pre-release environment - 2021-06-22
+# Please enable license in pre-release environment
+
+**Case Number:** 3631054
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-06-22
 
 **Description:**
 Hi Team,
@@ -4157,14 +5347,20 @@ org id -2pXEyFTUC26jkSNDsVoPwO
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 3631026 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Salesforce replication taking long and failing after one week - 2021-05-11
+# Salesforce replication taking long and failing after one week
+
+**Case Number:** 3631026
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-05-11
 
 **Description:**
 We are replicating the CASE table and in QA it took 6 days to copy 15 million rows. We are running it in our production environment and it loaded 4.9 million rows in 7 days and failed with the above error. 
@@ -4174,14 +5370,20 @@ We are using the bulk API and PK chunking.
 Why would it fail on job it when it was running for 7 days?
 Why is it running so much slower?
 
-**Status:** Closed
-
 **Closing Notes:**
 This case is being soft closed since there has been no response from the customer and with the assumption that the solution provided has resolved the issue. If you feel that this issue was not satisfactorily resolved, please contact us for re-opening the case .
 
 ---
 
-## 3631064 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not export /Import objects from IICS - 2021-04-26
+# Not export /Import objects from IICS
+
+**Case Number:** 3631064
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-04-26
 
 **Description:**
 Hi Team,
@@ -4194,38 +5396,56 @@ Organization ID:	kDoSzQdObwUf3aZWGFLyIC
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 RCA is provided for the issue. The bug has been fixed at our end.
 
 ---
 
-## 3631028 - P3 - nan - Need latest SOC2 report for Informatica Cloud. This is needed for UKG Internal Audit purposes. - 2021-04-23
+# Need latest SOC2 report for Informatica Cloud. This is needed for UKG Internal Audit purposes.
+
+**Case Number:** 3631028
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-04-23
 
 **Description:**
 Need latest SOC2 report for Informatica Cloud. This is needed for UKG Internal Audit purposes.
-
-**Status:** Closed
 
 **Closing Notes:**
 This case is soft closed for now. Kindly feel free to open to reopen the case
 
 ---
 
-## 3631025 - P3 - kDoSzQdObwUf3aZWGFLyIC - Extract data from Salesforce Report - 2021-04-13
+# Extract data from Salesforce Report
+
+**Case Number:** 3631025
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-04-13
 
 **Description:**
 We want to extract data from a salesforce report, and would like to know how to extract it using IICS Data integration or Application Integration.
-
-**Status:** Closed
 
 **Closing Notes:**
 Customer Confirmed to close the case. Salesforce reports cannot be read via IICS as it does not have exposed API&#39;s. Asked customer to contact Salesforce Support for further steps.
 
 ---
 
-## 3631024 - P2 - 5mSeGwC5wLNftiAWL1ddup - Data replication task failure - 2021-04-07
+# Data replication task failure
+
+**Case Number:** 3631024
+
+**Priority:** P2
+
+**Environment:** QA
+
+**Created Date:** 2021-04-07
 
 **Description:**
 Data replication task is failing to load the data into oracle stage table when we select BUlK API.
@@ -4235,8 +5455,6 @@ Below are the two jobs in QA environment.
 1. DR_SFDC_ULTI_EDW_Datalake_Case
 2.DR_SFDC_ULTI_EDW_Datalake_Contact
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer confirmed that the job is running fine after rerunning this with Bulk API and PK chunking. Guided the customer to make DIS Level configuration update &quot;OptimizeOracleSQLServerWrite&quot; to &#39;Yes&#39; from &#39;No&#39;. This will spawn a new version of DIS and then guided the customer to rerun the job to observe the performance. 
 
@@ -4244,14 +5462,20 @@ Marked this case for soft closure and suggested the customer to reopen the case 
 
 ---
 
-## 3631063 - P2 - 1PvDLigbbUMlt6GfKWsb4C - New sub folders appearing under Error folder - 2021-02-22
+# New sub folders appearing under Error folder
+
+**Case Number:** 3631063
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-22
 
 **Description:**
 Sub folders created under the Error folder after IICS Feb'21 release. Could you please clarify what they are and how to understand the folder name.
 Ex: folder name:"46KOm9gsi2ZgKkPydmCMEG" under path "/infa1/infaagent/apps/Data_Integration_Server/data/error".
 and this sub folder "46KOm9gsi2ZgKkPydmCMEG" has some .bad files
-
-**Status:** Closed
 
 **Closing Notes:**
 Issue: New sub folder in error folder.
@@ -4261,7 +5485,15 @@ Solution: this is a part of release and the folder name refers to the frs id.
 
 ---
 
-## 3631046 - P3 - kDoSzQdObwUf3aZWGFLyIC - Keyword restrictions in  Summary option in "Check In Asset to Source Code Control" - 2021-02-19
+# Keyword restrictions in  Summary option in "Check In Asset to Source Code Control"
+
+**Case Number:** 3631046
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-02-19
 
 **Description:**
 Hi Team,
@@ -4273,8 +5505,6 @@ Please check screenshot .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed, as such there is no feature in IICS to restrict the Check -in Summary Option in source control. Please refer to the below document link to know more about the same:
 
@@ -4285,7 +5515,15 @@ https://docs.informatica.com/integration-cloud/cloud-data-integration/h2l/single
 
 ---
 
-## 3631047 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Import failed with missing dependency - 2021-02-19
+# Import failed with missing dependency
+
+**Case Number:** 3631047
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-19
 
 **Description:**
 Hi Team,
@@ -4299,8 +5537,6 @@ Attached error
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Currently the auto check out feature is not available due to which it has to be done manually. As CLI v2 was rolled out long before Git Integration, there is no link between the two yet. We have a feature request open for the same, CLDDI-4258.
 
@@ -4310,7 +5546,15 @@ https://network.informatica.com/community/informatica-network/blog/2018/02/16/tr
 
 ---
 
-## 3631058 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Question on IICS - 2021-02-16
+# Question on IICS
+
+**Case Number:** 3631058
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-16
 
 **Description:**
 Hi Team,
@@ -4338,8 +5582,6 @@ We have questions on IICS
 
 Thanks,
 Inderjeet Singh
-
-**Status:** Closed
 
 **Closing Notes:**
 Informed the below mentioned community post (DOC-18287) discusses how the IICS Asset Management CLI v2 utility can be integrated with Jenkins Pipeline to perform version control. Here, the Asset Management CLI V2 Utility is only used to export/import the IICS artifacts that can be exported as zip files. It is the Jenkins platform that integrates to the GitHub or BitBucket. As such, you will need to check with the Jenkins team or documents to see if the integration that you need to perform is possible.
@@ -4376,7 +5618,15 @@ Refer to the below link to know more:
 
 ---
 
-## 3631060 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please enable Github  Source control option in pre-release org. - 2021-02-12
+# Please enable Github  Source control option in pre-release org.
+
+**Case Number:** 3631060
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2021-02-12
 
 **Description:**
 Hi Team,
@@ -4390,14 +5640,20 @@ Also does it maintain different versions of files/objects
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 3631061 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Data Replication records loaded mismatch from salesforce - 2021-02-11
+# Data Replication records loaded mismatch from salesforce
+
+**Case Number:** 3631061
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-11
 
 **Description:**
 Hi Team,
@@ -4419,19 +5675,23 @@ PFA the session log for CaseArticle for reference.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue was isolated to be at SFDC end, suggested the customer to reach out to salesforce support for furhter clarificaiton. Provided a workaround to extract the data by using 31version of sfdc api. Marking the case for closure with their consent.
 
 ---
 
-## 3631051 - P3 - kDoSzQdObwUf3aZWGFLyIC - Salesforce connector - 2021-02-02
+# Salesforce connector
+
+**Case Number:** 3631051
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-02-02
 
 **Description:**
 Is the Salesforce connector using SOAP or REST API  to process the data to Saleforce (Insert, update, deletes)? can I see this anywhere in the log files?
-
-**Status:** Closed
 
 **Closing Notes:**
 Salesforce connector uses Salesforce Standard and Bulk API which are SOAP APIs.
@@ -4443,7 +5703,15 @@ Salesforce connector uses Salesforce Standard and Bulk API which are SOAP APIs.
 
 ---
 
-## 3631052 - P3 - 1PvDLigbbUMlt6GfKWsb4C - How to retain runtime environment and Connections in target environment - 2021-02-01
+# How to retain runtime environment and Connections in target environment
+
+**Case Number:** 3631052
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-02-01
 
 **Description:**
 Hi Team,
@@ -4455,8 +5723,6 @@ Please let us know if there is any option available to retain target connection 
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <strong>Query:</strong>
 How to retain the connection and runtime environment details when importing using Asset Management CLI?
@@ -4466,7 +5732,15 @@ The connections and runtime environment for the source environment will be retai
 
 ---
 
-## 3631039 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Minimum requirement for CPU in Secure agent - 2021-01-29
+# Minimum requirement for CPU in Secure agent
+
+**Case Number:** 3631039
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2021-01-29
 
 **Description:**
 Hi Team,
@@ -4477,8 +5751,6 @@ We have currently 2 CPU machine for IICS secure agent but as per below article, 
 
 So please let us know if  we can increase number of CPU in machine .
 
-**Status:** Closed
-
 **Closing Notes:**
 Like you rightly pointed out, 4 CPUs are the Minimum requirement for the Secure agent to run.
 
@@ -4488,13 +5760,19 @@ There should not be any License impact for increasing the CPU to 4. However if y
 
 ---
 
-## 3631042 - P3 - kDoSzQdObwUf3aZWGFLyIC - Using IICS Rest API update the Email on DSS, DRS and Linear Taskflow - 2021-01-06
+# Using IICS Rest API update the Email on DSS, DRS and Linear Taskflow
+
+**Case Number:** 3631042
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2021-01-06
 
 **Description:**
 I want to update errorTaskEmail , successTaskEmail and warningTaskEmail on Data sync (DSS), Data Replication (DRS) , Linear Taskflow.
 I am able to update these emails for Mapping config Task (MTT) using IICS Rest API. I tried updating it on DRS but it didn't work. Please let me know how to update using the Rest API.
-
-**Status:** Closed
 
 **Closing Notes:**
 The issue is with the @type in body.
@@ -4506,7 +5784,15 @@ However, I recommend you to use/test this drs and dss APIs on one or more jobs a
 
 ---
 
-## 3631043 - P3 - 1PvDLigbbUMlt6GfKWsb4C - timeout issue with run runAJobCli - 2020-12-16
+# timeout issue with run runAJobCli
+
+**Case Number:** 3631043
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-12-16
 
 **Description:**
 Hi Team,
@@ -4552,8 +5838,6 @@ https://dm-us.informaticacloud.com/ma/api/v3/Logout
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <span style="font-size: 11pt;"><span style=""><span style="">Issue: Timeout issue with run runAJobCli.</span></span></span>
 
@@ -4563,7 +5847,15 @@ Inderjeet Singh
 
 ---
 
-## 4018503 - P3 - kDoSzQdObwUf3aZWGFLyIC - IICS mapping not picking index - 2020-12-14
+# IICS mapping not picking index
+
+**Case Number:** 4018503
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-12-14
 
 **Description:**
 Hi Team,
@@ -4583,20 +5875,24 @@ REC_SEQ_KEY = TO_NUMBER(:TU.REC_SEQ_KEY)
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 It is recommended to keep Oracle index datatype with Number(p,s) so that number(28,0) is used instead of double which would lead to full table scan.
 Kb ref - <a href="https://knowledge.informatica.com/s/article/571313?language=en_US" target="_blank">https://knowledge.informatica.com/s/article/571313?language=en_US</a>
 
 ---
 
-## 4018501 - P3 - kDoSzQdObwUf3aZWGFLyIC - Linear Taskflow failed to run. Another instance of the Linear Taskflow is currently running. - 2020-12-11
+# Linear Taskflow failed to run. Another instance of the Linear Taskflow is currently running.
+
+**Case Number:** 4018501
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-12-11
 
 **Description:**
 none of the task in this workflow is running independently, or run in other taskflow
-
-**Status:** Closed
 
 **Closing Notes:**
 This issue has been considered as a BUG <a href="https://infajira.informatica.com/browse/CLDDI-5385" target="_blank">CLDDI-5385</a>.
@@ -4606,7 +5902,15 @@ As of now we have cleared the entry of the MCT from the backend. Now the tasks a
 
 ---
 
-## 3631041 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Secure agent Java process is taking high CPU. - 2020-12-07
+# Secure agent Java process is taking high CPU.
+
+**Case Number:** 3631041
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-12-07
 
 **Description:**
 Hi Team,
@@ -4619,8 +5923,6 @@ infoadm  20161 20154 35 Nov11 ?        9-06:01:57 /infa1/infaagent/apps/jdk/1.8.
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 We have validated this issue from our end and this is reported as a high priority bug. An infinite loop condition is leading to this behavior.
 CLDDI-5567 is raised for this and the progress of the same can be tracked from below network portal -
@@ -4628,25 +5930,37 @@ CLDDI-5567 is raised for this and the progress of the same can be tracked from b
 
 ---
 
-## 4018498 - P3 - nan - Trial license for Mass Ingestion in DEV - 2020-11-27
+# Trial license for Mass Ingestion in DEV
+
+**Case Number:** 4018498
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-11-27
 
 **Description:**
 Please enable Trial license for Mass Ingestion in our DEV ORG (001CAG - kDoSzQdObwUf3aZWGFLyIC).
 Also, provide link to documentation to enable this feature.
-
-**Status:** Closed
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018497 - P3 - kDoSzQdObwUf3aZWGFLyIC - Aggregator with sorted input not working. Sorter & aggregator has port defined in same order. - 2020-11-27
+# Aggregator with sorted input not working. Sorter & aggregator has port defined in same order.
+
+**Case Number:** 4018497
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-11-27
 
 **Description:**
 No.of ports in group by are more than 3 in aggregator. Sorting has been done on all group by ports in same order. Case sensitive option is also checked in sorter. Still mapping failing with error "TE_7073 Aggregate Error: Expecting keys to be ascending "
-
-**Status:** Closed
 
 **Closing Notes:**
 1)Sort the data at source level and dump the data to compare the data been sorted in IICS
@@ -4660,19 +5974,33 @@ SRC_BILLING_FREQUENC
 
 ---
 
-## 4018499 - P3 - kDoSzQdObwUf3aZWGFLyIC - Mapping shows blank screen - 2020-11-23
+# Mapping shows blank screen
+
+**Case Number:** 4018499
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-11-23
 
 **Description:**
 when I open the mapping it is showing me blank screen, mapping config is fine. I am seeing this from past one hour, tried with Chrome, firefox and edge, same issue on all three browsers.
-
-**Status:** Closed
 
 **Closing Notes:**
 Clearing out the browser cache has helped and the issue got resolved. 
 
 ---
 
-## 4018495 - P3 - 5mSeGwC5wLNftiAWL1ddup - Not able to trigger linear taskflow - 2020-11-06
+# Not able to trigger linear taskflow
+
+**Case Number:** 4018495
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-11-06
 
 **Description:**
 Hi team,
@@ -4683,15 +6011,21 @@ I checked in monitor no instance is running state .
 
 Attached screenshot for QA org.
 
-**Status:** Closed
-
 **Closing Notes:**
 Cleaned up the sub-task monitor entries.Helped to isolate the issue
  
 
 ---
 
-## 4018496 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Issue with Error log file generated through adv session propety in mapping task(MCT) with regards to old 02862870 - 2020-11-05
+# Issue with Error log file generated through adv session propety in mapping task(MCT) with regards to old 02862870
+
+**Case Number:** 4018496
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-11-05
 
 **Description:**
 GCS support raised this separate case with regards to the old 02862870.
@@ -4706,8 +6040,6 @@ Why separate case- As every issue would have their own cause of resolution. And 
 
 We would request you use this new case for communication on this new query.
 
-**Status:** Closed
-
 **Closing Notes:**
 Case soft-closed. 
 Spoke with Dinesh.
@@ -4720,7 +6052,15 @@ He will re-open the same case 02883777 upon return and we will continue to work 
 
 ---
 
-## 4018491 - P3 - 1PvDLigbbUMlt6GfKWsb4C - MCT issue after upgrade - 2020-10-29
+# MCT issue after upgrade
+
+**Case Number:** 4018491
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-10-29
 
 **Description:**
 Hi team,
@@ -4742,14 +6082,20 @@ MCT name -MC_FF_IHUB_WFR_Cust_Prd_data
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Please note this is an expected behavior post every upgrade. The metadata file needs to be placed for the first run after upgrade to avoid this issue.
 
 ---
 
-## 4018492 - P3 - 5mSeGwC5wLNftiAWL1ddup - Not able to trigger linear taskflow - 2020-10-27
+# Not able to trigger linear taskflow
+
+**Case Number:** 4018492
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-10-27
 
 **Description:**
 Hi team,
@@ -4760,14 +6106,20 @@ I checked in monitor no instance is running state .
 
 Attached screenshot for QA org.
 
-**Status:** Closed
-
 **Closing Notes:**
 This case is being soft closed since there has been no response to our inquiries and it has been inactive. If you feel the issue was not satisfactorily addressed and the issue is not resolved, please contact us for re-opening this case.
 
 ---
 
-## 4018494 - P3 - kDoSzQdObwUf3aZWGFLyIC - how to connect with MySQL database - 2020-10-27
+# how to connect with MySQL database
+
+**Case Number:** 4018494
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-10-27
 
 **Description:**
 Hi Team,
@@ -4777,26 +6129,38 @@ How we can connect with MySQL database from IICS .
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 We will proceed with the closure of the case with your permission. Please feel free to raise a case if you need any assistance. 
 
 ---
 
-## 4018487 - P3 - kDoSzQdObwUf3aZWGFLyIC - SQL transformation executing procedure but not returning any value. - 2020-10-22
+# SQL transformation executing procedure but not returning any value.
+
+**Case Number:** 4018487
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-10-22
 
 **Description:**
 I am executing a SQL Procedure in informatica via SQL Transformation, I can see input and output fields being created. When the value is supplied to it manually in the Database it works but it does not return any value in Informatica. I would this be checked.
-
-**Status:** Closed
 
 **Closing Notes:**
  This case is being closed as the customer has other pressing issues. Customer would reopen the case at a later date to address this issue
 
 ---
 
-## 4018488 - P3 - 5mSeGwC5wLNftiAWL1ddup - Rest API activityLog is returning different data - 2020-10-19
+# Rest API activityLog is returning different data
+
+**Case Number:** 4018488
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-10-19
 
 **Description:**
 Hi Team,
@@ -4964,8 +6328,6 @@ Recommendation
 [Information] 	An authenticated user logged in to the Informatica Cloud application, accessed the Activity Monitor, and stopped the task or taskflow. 
 Individual Source/Target Results
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed our Enginnering Team has identified the issue as a Bug, we have raised the Bug: CCON-29142 for the same. Can track the progress with the FR number on our Change Request Tracking system in the network portal. 
 
@@ -4973,7 +6335,15 @@ Please feel free to raise a case if you need any assistance. 
 
 ---
 
-## 4018489 - P2 - 2pXEyFTUC26jkSNDsVoPwO - Please enable  Mass Ingestion license in pre release environment - 2020-10-16
+# Please enable  Mass Ingestion license in pre release environment
+
+**Case Number:** 4018489
+
+**Priority:** P2
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2020-10-16
 
 **Description:**
 Hi Team,
@@ -4986,14 +6356,20 @@ Org id - 2pXEyFTUC26jkSNDsVoPwO
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018490 - P3 - nan - Block Out Period - 2020-10-15
+# Block Out Period
+
+**Case Number:** 4018490
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-10-15
 
 **Description:**
 we have some urgent fix planned for production this Friday, want to know what all Tasks will not run when a Block out Period Set.
@@ -5005,8 +6381,6 @@ Your quick response is highly appreciated.
 
 Thank you,
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue:
 Queries on setting black out period.
@@ -5015,7 +6389,15 @@ Answered all the queries.
 
 ---
 
-## 4018483 - P3 - kDoSzQdObwUf3aZWGFLyIC - Advanced Taskflow details using Rest API - 2020-10-12
+# Advanced Taskflow details using Rest API
+
+**Case Number:** 4018483
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-10-12
 
 **Description:**
 Hi,
@@ -5026,14 +6408,20 @@ I want to get list of Advanced Taskflows and it's properties under my Org using 
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed customer that Taskflow API  is not available. Marking this case as complete for now, please feel free to re-open if the issue is not completely resolved or observe the issue again.
 
 ---
 
-## 4018484 - P3 - 5mSeGwC5wLNftiAWL1ddup - Need help to understand IICS mapping - 2020-10-09
+# Need help to understand IICS mapping
+
+**Case Number:** 4018484
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-10-09
 
 **Description:**
 Hi Team,
@@ -5047,14 +6435,20 @@ UPDATE procaudit.IOSD_IICS_AI_PROCESS_STATUS SET ENVIRONMENT = ?, AGENT_URL = ?,
 WRITER_1_*_1> WRT_8124 [2020-09-11 06:59:03.866] Target Table IOSD_IICS_AI_PROCESS_STATUS :SQL DELETE statement:
 DELETE FROM procaudit.IOSD_IICS_AI_PROCESS_STATUS WHERE "UID" = ? AND PROCESS_STARTTIME = ?
 
-**Status:** Closed
-
 **Closing Notes:**
 This case is being soft closed since there has been no response to our inquiries and it has been inactive. If you feel the issue was not satisfactorily addressed and the issue is not resolved, please contact us for re-opening this case.
 
 ---
 
-## 4018486 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Request on Error logfile fix - Informatica CR #IF-18256  -- in R35 release - 2020-10-05
+# Request on Error logfile fix - Informatica CR #IF-18256  -- in R35 release
+
+**Case Number:** 4018486
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-10-05
 
 **Description:**
 Hi ,
@@ -5065,8 +6459,6 @@ Please refer to the case 02569309 which we created long back for any additional 
 
 Regards,
 Dinesh
-
-**Status:** Closed
 
 **Closing Notes:**
 Closure code- error logfile in MCT missing header (FR) -IPR-2027
@@ -5083,7 +6475,15 @@ Please track this URL for fix version.
 
 ---
 
-## 4018477 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Replication job errors - 2020-09-28
+# Replication job errors
+
+**Case Number:** 4018477
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-28
 
 **Description:**
 I am getting the below error in one of the data replication job which we newly developed and the records are loaded partially. Please look into it 
@@ -5092,8 +6492,6 @@ I am getting the below error in one of the data replication job which we newly d
 WRT_8229 Database errors occurred: FnName: Execute -- [Informatica][ODBC Oracle Wire Protocol driver]Error tolerance exceeded. Bulk load operation terminated. Error in parameter 20. FnName: Execute -- [Informatica][ODBC Oracle Wire Protocol driver][Oracle]Invalid Position. Error in row 101. Error in parameter 20. FnName: Execute -- [DataDirect][ODBC lib] Function sequence error.
 
 Attached the log file as well for your reference
-
-**Status:** Closed
 
 **Closing Notes:**
 In this case, it was seen that a replication task reading Multiselect (Picklist) field from Salesforce and Writing to an <strong>Oracle Target in Bulk Mode </strong>does not replicate source rows to target table correctly.
@@ -5104,7 +6502,15 @@ Customer then confirmed for case closure.
 
 ---
 
-## 4018480 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS/CDI Log file shows wrong date in the error message while updating a record on Salesforce - 2020-09-23
+# IICS/CDI Log file shows wrong date in the error message while updating a record on Salesforce
+
+**Case Number:** 4018480
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-23
 
 **Description:**
 I have a mapping config task “MC_OEBS_SFDC_Service_Contracts“ that is reading data from Oracle EBS view and upserting data to Salesforce ServiceContract table, from log file i can see some records are rejected while updating them on Salesforce.  
@@ -5122,8 +6528,6 @@ Please check the log file for first rejected record and that has the above error
 
 We are using Data Driven and Data Driven Condition is : IIF(ISNULL (sfdcServiceContract_Id), DD_INSERT, DD_UPDATE)
 
-**Status:** Closed
-
 **Closing Notes:**
 Here we have requested for following information but unfortunately case went to inactive state hence we need to mark this case for soft closure as per support procedure.
 
@@ -5139,7 +6543,15 @@ Customer can reach us once requested information will be handy and we will be ga
 
 ---
 
-## 4018481 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Session log file not showing correct details - 2020-09-23
+# Session log file not showing correct details
+
+**Case Number:** 4018481
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-23
 
 **Description:**
 I have a mapping config task “MC_OEBS_SFDC_Service_Contracts“ that is reading data from Oracle EBS view and upserting data to Salesforce ServiceContract table, I think the log file is not showing all rejected records while inserting data to SF and error message for the rejection is not correct.
@@ -5172,8 +6584,6 @@ but the date value the log file has for Scheduled_invoice)data is 9/25/2019, whe
 
   Scheduled_Invoice_Date__c (Scheduled_Invoice_Date__c:Date:): "09/25/2019 00:00:00.000000000"
 
-**Status:** Closed
-
 **Closing Notes:**
 Here we have requested for following information but unfortunately case went to inactive state hence we need to mark this case for soft closure.
 
@@ -5199,7 +6609,15 @@ Customer can reach us once requested information will be handy and we will be ga
 
 ---
 
-## 4018482 - P3 - kDoSzQdObwUf3aZWGFLyIC - Cloud Mapping that have  hard coded email value. - 2020-09-21
+# Cloud Mapping that have  hard coded email value.
+
+**Case Number:** 4018482
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-09-21
 
 **Description:**
 Hi,
@@ -5207,8 +6625,6 @@ Hi,
 Some of our Cloud mappings  have a validation on email address for the emails that have domain name @kronos.com (hard coded value with in the mapping). We are not sure how many and what mappings have such email validation. We have mapping in Power Center as well with such hardcoded values, and Power Center we have metadata queries that we are using to identify such mappings.  
 
 Please let us know how to get such mapping list for Cloud mapping and Cloud Application Integration objects.
-
-**Status:** Closed
 
 **Closing Notes:**
 For CDI assets, the following tool can be used to query and filter assets:
@@ -5222,7 +6638,15 @@ For CAI assets published on agents, the PostgreSQL database that comes with the 
 
 ---
 
-## 4018469 - P3 - 5mSeGwC5wLNftiAWL1ddup - Need help to understand IICS mapping - 2020-09-11
+# Need help to understand IICS mapping
+
+**Case Number:** 4018469
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-09-11
 
 **Description:**
 Hi Team,
@@ -5236,8 +6660,6 @@ UPDATE procaudit.IOSD_IICS_AI_PROCESS_STATUS SET ENVIRONMENT = ?, AGENT_URL = ?,
 WRITER_1_*_1> WRT_8124 [2020-09-11 06:59:03.866] Target Table IOSD_IICS_AI_PROCESS_STATUS :SQL DELETE statement:
 DELETE FROM procaudit.IOSD_IICS_AI_PROCESS_STATUS WHERE "UID" = ? AND PROCESS_STARTTIME = ?
 
-**Status:** Closed
-
 **Closing Notes:**
 From the DDL statement we see the PRIMARY KEY CLUSTERED defined its composite key and also the its defined as Not null constraints.To have valid query the Informatica as built the query based on the composite key.
 
@@ -5245,7 +6667,15 @@ You can validate the same by testing outside IICS,can you issue the update query
 
 ---
 
-## 4018471 - P3 - 1PvDLigbbUMlt6GfKWsb4C - IICS/CDI Log file shows wrong date in the error message while updating a record on Salesforce - 2020-09-08
+# IICS/CDI Log file shows wrong date in the error message while updating a record on Salesforce
+
+**Case Number:** 4018471
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-08
 
 **Description:**
 I have a mapping config task “MC_OEBS_SFDC_Service_Contracts“ that is reading data from Oracle EBS view and upserting data to Salesforce ServiceContract table, from log file i can see some records are rejected while updating them on Salesforce.  
@@ -5263,14 +6693,20 @@ Please check the log file for first rejected record and that has the above error
 
 We are using Data Driven and Data Driven Condition is : IIF(ISNULL (sfdcServiceContract_Id), DD_INSERT, DD_UPDATE)
 
-**Status:** Closed
-
 **Closing Notes:**
 As discussed, we have raised a new case 02855314 to further troubleshoot this issue. And marked this case soft close.
 
 ---
 
-## 4018474 - P3 - kDoSzQdObwUf3aZWGFLyIC - REST API error does not show any error message - 2020-09-08
+# REST API error does not show any error message
+
+**Case Number:** 4018474
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-09-08
 
 **Description:**
 I am using postman to update mapping config task for Session properties in XML format,
@@ -5307,14 +6743,20 @@ and the error i am getting is:
 
 It is not showing the error message .
 
-**Status:** Closed
-
 **Closing Notes:**
  We have shared the steps to update the session log in the MCT through REST API on the POSTMAN
 
 ---
 
-## 4018472 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Session log file not showing correct details - 2020-09-08
+# Session log file not showing correct details
+
+**Case Number:** 4018472
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-08
 
 **Description:**
 I have a mapping config task “MC_OEBS_SFDC_Service_Contracts“ that is reading data from Oracle EBS view and upserting data to Salesforce ServiceContract table, I think the log file is not showing all rejected records while inserting data to SF and error message for the rejection is not correct.
@@ -5347,14 +6789,20 @@ but the date value the log file has for Scheduled_invoice)data is 9/25/2019, whe
 
   Scheduled_Invoice_Date__c (Scheduled_Invoice_Date__c:Date:): "09/25/2019 00:00:00.000000000"
 
-**Status:** Closed
-
 **Closing Notes:**
 As discussed, we are soft closing this case due to case inactive. We have raised a new case (02855302) to further troubleshoot this issue.
 
 ---
 
-## 4018475 - P3 - kDoSzQdObwUf3aZWGFLyIC - User access for specific agent level - 2020-09-08
+# User access for specific agent level
+
+**Case Number:** 4018475
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-09-08
 
 **Description:**
 Hi Team,
@@ -5366,20 +6814,24 @@ I did try this is not working .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed, cannot select the individual agent under the agent group to trigger the job. Please refer the below link and attached document for more information:
 <a href="https://kb.informatica.com/faq/7/Pages/18/506729.aspx" target="_blank">https://kb.informatica.com/faq/7/Pages/18/506729.aspx</a>
 
 ---
 
-## 4018473 - P3 - kDoSzQdObwUf3aZWGFLyIC - Connect to windows server without using SFTP - 2020-09-08
+# Connect to windows server without using SFTP
+
+**Case Number:** 4018473
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-09-08
 
 **Description:**
 Requirement is to transfer files from Informatica cloud server to windows server. Please let me know possible ways to achieve this task.
-
-**Status:** Closed
 
 **Closing Notes:**
 Suggested to make use of File processor connector in IICS to transfer files from secure agent server to FTP/SFTP server. For more information on configuring this operation, please refer to the below articles:
@@ -5395,47 +6847,73 @@ IICS doesn&#39;t support connection level parameterization in File Processor con
 
 ---
 
-## 4018464 - P3 - nan - Please enable the File Processor connector license for one more month in Dev - 2020-09-03
+# Please enable the File Processor connector license for one more month in Dev
+
+**Case Number:** 4018464
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-09-03
 
 **Description:**
 Please enable the File Processor connector license for one more month in DEV environment.
-
-**Status:** Closed
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018465 - P3 - 1PvDLigbbUMlt6GfKWsb4C - String search on all assets - 2020-09-01
+# String search on all assets
+
+**Case Number:** 4018465
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-09-01
 
 **Description:**
 Hi,
 
 With re-branding Kronos we need to identify all assets that currently use '@kronos.com', I need to do global search on all existing assets I do not see an easy way to do this, can you suggest if there is any API to for this? if not what is your suggestion on this?
 
-**Status:** Closed
-
 **Closing Notes:**
 Shared the REST API documentation for different assets.
 
 ---
 
-## 4018466 - P3 - kDoSzQdObwUf3aZWGFLyIC - Code migration using Bundles - 2020-08-25
+# Code migration using Bundles
+
+**Case Number:** 4018466
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-08-25
 
 **Description:**
 We want to bulk export and bulk import the IICS/CAI code across different environments in IICS. We heard from Informatica that currently there is no option to import more than one zip file at a time, so we want to use Bundles to copy the code. But in the Target environment when I copy the bundle it is asking for the target folder to copy the objects, on the other hand when I use Import it automatically detects the folder. Is there any option with Bundle that I can import the code to respective target folder instead of me selecting the folder name?. 
 
 My objective is have one Bundle in Dev and that will have all the code from different folders in Dev, that is to be deployed to QA. FromQA when I copy the mapping config or taskflow they should be respective folders in QA
 
-**Status:** Closed
-
 **Closing Notes:**
 details provided
 
 ---
 
-## 4018460 - P3 - kDoSzQdObwUf3aZWGFLyIC - Need information user access - 2020-08-18
+# Need information user access
+
+**Case Number:** 4018460
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-08-18
 
 **Description:**
 Hi Team,
@@ -5449,8 +6927,6 @@ second question -  No of secure agent in per org limit depend on License and any
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <b>Queries:</b>
 1. Is there any option similar to OS profiling in IICS?
@@ -5462,19 +6938,33 @@ inderjeet Singh
 
 ---
 
-## 4018462 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Sorter transformation addition failing the MCT - 2020-08-13
+# Sorter transformation addition failing the MCT
+
+**Case Number:** 4018462
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-08-13
 
 **Description:**
 I just added sorter transformation in the pipeline and the pipeline contains only passive transformation means expression -> sorter -> expression->target. Sorter is also passive but the mapping is failing.
-
-**Status:** Closed
 
 **Closing Notes:**
 Issue is isolated when the mapping using the combination of SQL and Sorter Transformation is failed with the following Error: The job failed. We ahve reported the issue as a bug: CLDDI-3277 and can track the same using the Network portal.
 
 ---
 
-## 4018459 - P3 - kDoSzQdObwUf3aZWGFLyIC - IICS Rest API - 2020-08-05
+# IICS Rest API
+
+**Case Number:** 4018459
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-08-05
 
 **Description:**
 I am using IICS Rest API (Reference document - Spring April 2020) to get the Activity log for a specific task, I am using the below URL and I am expecting the Activity log for the Task ID 001C9Z0Z00000000000F and last 100 activity records. 
@@ -5501,8 +6991,6 @@ I have couple of questions on this API ,
 
 All the above tasks are in Production ORG- 1PvDLigbbUMlt6GfKWsb4C and I am testing the API from Dev ORG: kDoSzQdObwUf3aZWGFLyIC
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue:
 Queries on activity log APi call.
@@ -5511,7 +6999,15 @@ Answered all the queries.
 
 ---
 
-## 4018457 - P3 - kDoSzQdObwUf3aZWGFLyIC - File Listener stopped during upgrade. - 2020-07-29
+# File Listener stopped during upgrade.
+
+**Case Number:** 4018457
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-07-29
 
 **Description:**
 Hi,
@@ -5519,8 +7015,6 @@ Hi,
 Recently we had some data issues in one of our integration and by debugging that further we observed that File listener stopped when the informatica upgrade started on 13th June and then it restarted at 14 june 12:00 AM as per the restart properties. Due to this files got piled up and got processed next time fully.
 
 We would need to understand why this happen as upgrade was supposed to happen with no downtime.
-
-**Status:** Closed
 
 **Closing Notes:**
 Informed the file listener will not be stopped during upgrade as there will be Runtime Continuity. IICS Runtime Continuity are the capabilities Informatica implements to provide the ability for Cloud and on premises IICS services to be upgraded without interrupting the processing of your jobs or application payloads running on IICS Secure Agents and Cloud hosted services. 
@@ -5534,7 +7028,15 @@ Informed we have looked for server logs for 13th June timestamp when the file li
 
 ---
 
-## 4018516 - P3 - kDoSzQdObwUf3aZWGFLyIC - Oracle NVARCHAR issue - 2020-07-28
+# Oracle NVARCHAR issue
+
+**Case Number:** 4018516
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-07-28
 
 **Description:**
 We have a mapping in IICS that is writing the data to Oracle table “INF_QUOTELINE_STAGING”, this table have NVARCHAR columns and one of them is “SBQQ__PRODUCTCODE__C” NVARCHAR2(50). When this table is imported to IICS Dev ORG it is showing the field length as string(50). Usually when NVARCHAR is imported into IICS it shows the length double to what is defined in Database.
@@ -5545,19 +7047,23 @@ please let us know if we have to update any configuration in IICS Dev.
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 The behaviour was caused by https://kb.informatica.com/solution/23/Pages/69/571313.aspx . setting set.jdbc.catalogoptions from 0 to 2 resolved the problem and precision is now 2x for nvarchar.
 
 ---
 
-## 4018517 - P3 - kDoSzQdObwUf3aZWGFLyIC - Using MTT ID returned from IICS v2 API to get the details related to folder from IICSv3 API - 2020-07-21
+# Using MTT ID returned from IICS v2 API to get the details related to folder from IICSv3 API
+
+**Case Number:** 4018517
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-07-21
 
 **Description:**
 I was trying to use IICS Rest API v2 and v3. API v2 to get the list of all MTT and using the ids further to get the further details of MTT. But i see the id returned by both are not matching and not allowing me to fetch the details from v3. Need your guidance to get the common id which can be used across.
-
-**Status:** Closed
 
 **Closing Notes:**
 You can use the below APIs to get it:
@@ -5576,7 +7082,15 @@ Note:for the Mtts present in multiple folder need to be retrieved separately usi
 
 ---
 
-## 4018435 - P3 - kDoSzQdObwUf3aZWGFLyIC - Informatica Rest API for certain details - 2020-07-02
+# Informatica Rest API for certain details
+
+**Case Number:** 4018435
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-07-02
 
 **Description:**
 Hi,
@@ -5588,8 +7102,6 @@ It would be great if you let me know if there is any API for that.
 Thansk,
 Poonam
 
-**Status:** Closed
-
 **Closing Notes:**
 <b>Query:</b>
 Is there an API to get the source and targetr object name?
@@ -5599,7 +7111,15 @@ Suggested the mttask API resource to achieve the use case. Case closure requeste
 
 ---
 
-## 4018505 - P3 - kDoSzQdObwUf3aZWGFLyIC - Not able able to resister agent with console - 2020-06-22
+# Not able able to resister agent with console
+
+**Case Number:** 4018505
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-22
 
 **Description:**
 Hi Team,
@@ -5621,14 +7141,20 @@ ot valid.].
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer was able to register by making changes to infaagent.ini file
 
 ---
 
-## 4018506 - P2 - nan - Extend the trail period for Microsoft Azure SQL Data Warehouse V3 and Azure Data Lake Store Gen2 - 2020-06-15
+# Extend the trail period for Microsoft Azure SQL Data Warehouse V3 and Azure Data Lake Store Gen2
+
+**Case Number:** 4018506
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-15
 
 **Description:**
 We are working on POC for Azure Data lake and Azure Dataware house. and the trial license is expired, Can you please enable the license for another month for our Dev ORG: kDoSzQdObwUf3aZWGFLyIC.
@@ -5644,14 +7170,20 @@ I am in the middle of POC, I really appreciate your quick response.
 
 Thank You
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018511 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Information on consoleAgentManager.sh get status - 2020-06-15
+# Information on consoleAgentManager.sh get status
+
+**Case Number:** 4018511
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-06-15
 
 **Description:**
 Hi Team,
@@ -5669,8 +7201,6 @@ Could you please let us which status is correct .
 Thanks,
 inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 As discussed over call the status displayed in UI/returned by the consolemanager and rest API should be same.
 As an expected behavior if the state of old service version is in error and the new version is up and running then it should display up and running,since one of the version is running fine.
@@ -5680,7 +7210,15 @@ As an expected behavior if the state of old service version is in error and the 
 
 ---
 
-## 4018510 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Mapping isn't updating data in database - 2020-06-15
+# Mapping isn't updating data in database
+
+**Case Number:** 4018510
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-06-15
 
 **Description:**
 Hi Team,
@@ -5689,8 +7227,6 @@ We have one mapping which inserting and updating data in sql sever .In session l
 
 Could you please check this issue .
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue is resolved after creating a new target with update operation and re-mapping the fields. As discussed over a call yesterday,  we will proceed with the closure of the case with your permission incase not heard back from you on 23rd June 2020 EOD.
 
@@ -5698,7 +7234,15 @@ The issue is resolved after creating a new target with update operation and re-
 
 ---
 
-## 4018513 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Data getting truncated while loading data in Oracle table NVARCHAR2 datatype column - 2020-06-09
+# Data getting truncated while loading data in Oracle table NVARCHAR2 datatype column
+
+**Case Number:** 4018513
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-06-09
 
 **Description:**
 In Prod org (1PvDLigbbUMlt6GfKWsb4C), for mapping "M_SFDC_OEBS_Account_Operating_Unit_Insert" in target transformation "tgt_OEBS_inf_account_staging" for 'oracle_defaul_email__c' target field data is getting truncated to 40 char.
@@ -5708,14 +7252,20 @@ This target is a Oracle table and column oracle_defaul_email__c having datatype 
 Oracle table & Informatica mapping target fields are in sync. 
 What's the reason for this trimming to half length, and what's the resolution for this.
 
-**Status:** Closed
-
 **Closing Notes:**
 After increasing the precision to NVARCHAR2(160) for the victim table, the issue was resolved and data got loaded as expected.
 
 ---
 
-## 4018508 - P3 - kDoSzQdObwUf3aZWGFLyIC - IICS job running slow when using Azure ODBC connector - 2020-06-09
+# IICS job running slow when using Azure ODBC connector
+
+**Case Number:** 4018508
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-09
 
 **Description:**
 I am working on a POC to test the data load from IICS to Azure synapse Datawarehouse, I am using this document for reference to setup Push Down Optimization , "1339_PerformanceTuningGuidelinesForFullPushdownOptimizationForAzure(SQL)DataWarehouse_en_H2L.pdf".
@@ -5737,8 +7287,6 @@ I have to complete this POC by tomorrow, I really appreciate your quick response
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 Following Rules and guidelines for pushdown optimization resolved the problem.
 
@@ -5746,7 +7294,15 @@ Ref - <a href="https://docs.informatica.com/integration-cloud/cloud-data-integr
 
 ---
 
-## 4018509 - P3 - kDoSzQdObwUf3aZWGFLyIC - MC_synapse_LOAD_FACT_FINANCE_SUBLEDGER_RPRO failed - 2020-06-09
+# MC_synapse_LOAD_FACT_FINANCE_SUBLEDGER_RPRO failed
+
+**Case Number:** 4018509
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-09
 
 **Description:**
 I have a mapping "MC_synapse_LOAD_FACT_FINANCE_SUBLEDGER_RPRO"  in IICS that reads and writes the data to Azure Synapse datawarehouse. I am using the connector "Microsoft Azure SQL Data Warehouse V3 (Informatica) ". this job ran fine with 200K records, and when I am running the jobs with few million records it is failing with the below error message:
@@ -5772,14 +7328,20 @@ Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is cl
 	at com.informatica.adapter.azuredw.metadata.adapter.DWUtil.getNonNullColumns(DWUtil.java:908)
 	... 7 more
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue initially was with Azure DW v3 where performance issue was seen .We tested ODBC with PDO and we could see some improvement.Customer has used the same option and confirmed for closure of the case.
 
 ---
 
-## 4018512 - P2 - nan - IICS Spring 20 upgrade - USE4 pod - 2020-06-08
+# IICS Spring 20 upgrade - USE4 pod
+
+**Case Number:** 4018512
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-08
 
 **Description:**
 As part of IICS Spring'20 Upgrade Runtime continuity FAQ document, It is mentioned "Within three days before the maintenance window, new versions of the agent packages and new connectors will be automatically distributed to agents."
@@ -5787,14 +7349,20 @@ As part of IICS Spring'20 Upgrade Runtime continuity FAQ document, It is mention
 
 Our Kronos Org's are scheduled to be upgraded on Jun 13th.  Please let us know What date and time frame is the activity will be done, we are working internally to make sure we have enough space on all secure agent servers.
 
-**Status:** Closed
-
 **Closing Notes:**
 The packages for USE4 pod (June 13th ) are planned to be pre-pushed on Thursday June 11th between 7 - 10  AM  PT.
 
 ---
 
-## 4018507 - P3 - kDoSzQdObwUf3aZWGFLyIC - Create Informatica Intelligent Cloud Services - BYOL - 2020-06-01
+# Create Informatica Intelligent Cloud Services - BYOL
+
+**Case Number:** 4018507
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-06-01
 
 **Description:**
 i am trying to install Secure agent on Azure, when I select the resource group i am getting this error message "This resource group contains existing sources. Choose an empty resource group or create new". 
@@ -5803,14 +7371,20 @@ Here is the reference document i am using to install the Agent on Azure.
 
 https://azuredocsnew.blob.core.windows.net/azure-docs/IICS-winter2019/Informatica_Intelligent_Cloud_Services_in_Azure_Cloud_Deployment_Guide.pdf
 
-**Status:** Closed
-
 **Closing Notes:**
 customer was able to install
 
 ---
 
-## 4018451 - P3 - 5mSeGwC5wLNftiAWL1ddup - Deadlock issue with SQL server job - 2020-05-28
+# Deadlock issue with SQL server job
+
+**Case Number:** 4018451
+
+**Priority:** P3
+
+**Environment:** QA
+
+**Created Date:** 2020-05-28
 
 **Description:**
 We are getting deadlock in SQL server. As per Informatic article "https://kb.informatica.com/solution/23/pages/65/526503.aspx" enabled the "Session retry on deadlock" to Yes but task flow failed with deadlock issue. 
@@ -5830,8 +7404,6 @@ After that I have set stop on error = 0 then deadlocks occurred multiple times b
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 In addition to Session retry on deadlock, could you please add &#39;SET TRANSACTION ISOLATION LEVEL READ UNCOMMITTED&#39; flag and put value as &#39;ON&#39; at secure agent level by navigating to Configure --&gt; Secure agent name --&gt;Edit (top left) --&gt; System Configuration Details --&gt; set property at the bottom of the page(Custom Configuration Details) by clicking on the + symbol.
  
@@ -5844,7 +7416,15 @@ In ideal situation it is advisable to address DB lock issues at the DB end or sc
 
 ---
 
-## 4018445 - P3 - kDoSzQdObwUf3aZWGFLyIC - Mapping failed to read data from Azure Synapse External table -Azure SQL Data Warehouse V3 Connector - 2020-05-26
+# Mapping failed to read data from Azure Synapse External table -Azure SQL Data Warehouse V3 Connector
+
+**Case Number:** 4018445
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-26
 
 **Description:**
 ORG ID: kDoSzQdObwUf3aZWGFLyIC
@@ -5876,8 +7456,6 @@ I am working on a POC, appreciate your quick response on this.
 
 Thank you,
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue:
 [ERROR] java.util.concurrent.ExecutionException: java.util.concurrent.ExecutionException: com.informatica.adapter.azuredw.metadata.adapter.BlobException: java.util.concurrent.ExecutionException: com.microsoft.azure.storage.StorageException: The server encountered an unknown failure: Partial Content
@@ -5888,7 +7466,15 @@ So reading data from external tables from MS Azure SQL DW V3 is not yet certifi
 
 ---
 
-## 4018439 - P2 - kDoSzQdObwUf3aZWGFLyIC - mapping failed to read data from parquet file - 2020-05-18
+# mapping failed to read data from parquet file
+
+**Case Number:** 4018439
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-18
 
 **Description:**
 I created a mapping to read data from parquet file it is failing,  
@@ -5918,8 +7504,6 @@ TRANSF_1_1_1> DBG_21216 [2020-05-18 08:56:06.130] Finished transformations for S
 WRITER_1_*_1> WRT_8333 [2020-05-18 08:56:06.130] Rolling back all the targets due to fatal session error.
 WRITER_1_*_1> WRT_8035 [2020-05-18 08:56:06.257] Load complete time: Mon May 18 08:56:05 2020
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue was due to unsupported field types being used in the mapping while working with Parquet files. By excluding those fields the mapping ran successfully.
 
@@ -5927,15 +7511,21 @@ We have the CCON-19147 for supporting decimal and date time fields which is to 
 
 ---
 
-## 4018440 - P2 - kDoSzQdObwUf3aZWGFLyIC - IICS Mapping Task failed to write Parquet file on Azure ADLS - 2020-05-15
+# IICS Mapping Task failed to write Parquet file on Azure ADLS
+
+**Case Number:** 4018440
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-15
 
 **Description:**
 I create this mapping m_EDW_AZURE_PARQUET_stg_oa_project (org kDoSzQdObwUf3aZWGFLyIC) to read data from oracle database and write to Azure ADLS2 in Parquet format but it is failing with this error  "java.lang.RuntimeException: Type not supported".
 
 Attached the DDL, sample records and the session log.
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue was due to unsupported field types being used in the mapping while working with Parquet files. By excluding those fields the mapping ran successfully.
 
@@ -5943,7 +7533,15 @@ We have the CCON-19147 for supporting decimal and date time fields which is to 
 
 ---
 
-## 4018515 - P2 - kDoSzQdObwUf3aZWGFLyIC - Microsoft Azure SQL Data Warehouse V3 - 2020-05-15
+# Microsoft Azure SQL Data Warehouse V3
+
+**Case Number:** 4018515
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-15
 
 **Description:**
 i am getting this error message when connecting to "Microsoft Azure SQL Data Warehouse V3" 
@@ -5955,8 +7553,6 @@ I provided all the details and added secure agent IP on Azure firewall. please s
 on Connector document it mentioned SDKPatch, do we have to install any patch on secure agent?
 
 If you have an existing Microsoft Azure SQL Data Warehouse connection, apply the latest SDKPatch. To get the latest SDKPatch, contact Informatica Global Customer Support.
-
-**Status:** Closed
 
 **Closing Notes:**
 Customer faces an error while creating a connection for Microsoft Azure SQL Data Warehouse V3 with the Error - &quot;The test connection for Kronos_Azure_DW failed. HTTP POST request failed due to IO error: Read timed out&quot;.
@@ -5971,20 +7567,34 @@ Informed the customer that the case is being marked for closure.
 
 ---
 
-## 4018514 - P2 - kDoSzQdObwUf3aZWGFLyIC - Hadoop cloudera 6.1distro license in Org kDoSzQdObwUf3aZWGFLyIC - 2020-05-14
+# Hadoop cloudera 6.1distro license in Org kDoSzQdObwUf3aZWGFLyIC
+
+**Case Number:** 4018514
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-14
 
 **Description:**
 Request to enable Cloudera 6.1 hadoop distro on the org:
 kDoSzQdObwUf3aZWGFLyIC
-
-**Status:** Closed
 
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018519 - P2 - kDoSzQdObwUf3aZWGFLyIC - Writign target files to Azure ADLS Gen2 - 2020-05-13
+# Writign target files to Azure ADLS Gen2
+
+**Case Number:** 4018519
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-13
 
 **Description:**
 I am trying to write data file on to Azure Data Lake Service Gen2, the preferred format is Parquet, but when I select option on target "Create New at Runtime", and enter the file name "project.parquet", when I save i am getting the below error
@@ -5998,8 +7608,6 @@ When I refer to the connector document "CDI__MicrosoftAzureDataLakeStorageGen2Co
 
 My question is, do i have to install Cloudera CDH version 6.1 on Secure agent or any configuration should be enabled?
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed the customer that to work with Parquet files, Hadoop distribution is required and helped them get the same from Shipping.
 
@@ -6007,7 +7615,15 @@ They are able to get the of the reported error, however are facing issue with so
 
 ---
 
-## 4018523 - P2 - kDoSzQdObwUf3aZWGFLyIC - IICS IP address to whitelist on Azure - 2020-05-12
+# IICS IP address to whitelist on Azure
+
+**Case Number:** 4018523
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-05-12
 
 **Description:**
 I am getting this error while setup Azure Data Lake Service Gen2 (ADLS gen2) from IICS, and it think because we didn't whitelist IICS IP address on Azure, Can you please provide IICS IP address to whitelist them on Azure
@@ -6015,15 +7631,21 @@ I am getting this error while setup Azure Data Lake Service Gen2 (ADLS gen2) fro
 
     The test connection for Kronos_ADLS_Gen2 failed. Connection failed because of the following error: Connection not established with given account, Error: Status code 403, {"error":{"code":"AuthorizationFailure","message":"This request is not authorized to perform this operation.\nRequestId:f9ffdbf2-c01f-00dc-0eb0-286881000000\nTime:2020-05-12T22:54:22.0797532Z"}}
 
-**Status:** Closed
-
 **Closing Notes:**
 Shared the following KB to whitelist the IP addresses 
 https://kb.informatica.com/faq/7/Pages/22/566418.aspx
 
 ---
 
-## 4018524 - P2 - 1PvDLigbbUMlt6GfKWsb4C - Upgrading  SF API from version 39 to 45 on IICS - 2020-05-04
+# Upgrading  SF API from version 39 to 45 on IICS
+
+**Case Number:** 4018524
+
+**Priority:** P2
+
+**Environment:** PROD
+
+**Created Date:** 2020-05-04
 
 **Description:**
 We have SF connection using SF API version 39, and it is not supported by Salesforce to bring latest updates (I mean some recently added columns by Salesforce ) from some of the Salesforce objects, so we are planning to update the API to version 45.
@@ -6032,8 +7654,6 @@ Can you please confirm version 45 is compatible with previous versions, also aft
 
 
 Thanks,
-
-**Status:** Closed
 
 **Closing Notes:**
 Salesforce API version 45 is compatible with the version 39 in IICS. We do not expect any issues in rolling back unless there are SFDC objects which have additional fields added in API 45.  For example, if there are fields added in API 45.0 (and not available in API 39.0) and those have been used in new mappings (or existing mappings metadata is refreshed), when the connection rolls back to API 39.0 those fields will not be visible (since SFDC API 39.0 does not have it). Those tasks will fail with errors like &quot;field not available&quot;.
@@ -6044,7 +7664,15 @@ Close case requested.
 
 ---
 
-## 4018525 - P3 - 2pXEyFTUC26jkSNDsVoPwO - IICS mapping running long and not fetching data MC_Load_Gainsight_Survey_Data - 2020-04-29
+# IICS mapping running long and not fetching data MC_Load_Gainsight_Survey_Data
+
+**Case Number:** 4018525
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2020-04-29
 
 **Description:**
 Original Case Number 02745924  
@@ -6052,8 +7680,6 @@ Original Case Number 02745924
 in IICS preview environment the mapping config " MC_Load_Gainsight_Survey_Data" is running for long time and not fetching any data.
 Source is oracle database and target is file.
 once of the column in the select statement is of NCLOB.
-
-**Status:** Closed
 
 **Closing Notes:**
 <b>Issue:</b>
@@ -6064,7 +7690,15 @@ NCLOB dataype is not currently supported with the oracle connector. A feature re
 
 ---
 
-## 4018529 - P2 - nan - Export date from cloud UI - 2020-04-27
+# Export date from cloud UI
+
+**Case Number:** 4018529
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-04-27
 
 **Description:**
 Hi Team,
@@ -6077,8 +7711,6 @@ Note - i don't need API .
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Customer was looking to export monitor information using the cloud UI.
 
@@ -6087,7 +7719,15 @@ We provided 2 available options to download monitor event information - Discover
 
 ---
 
-## 4018526 - P2 - kDoSzQdObwUf3aZWGFLyIC - Need information on the informtica CR #IF-18256 - 2020-04-23
+# Need information on the informtica CR #IF-18256
+
+**Case Number:** 4018526
+
+**Priority:** P2
+
+**Environment:** Unknown
+
+**Created Date:** 2020-04-23
 
 **Description:**
 Hi ,
@@ -6099,8 +7739,6 @@ Please refer to the case 02569309 which we created long back for any additional 
 Regards,
 Dinesh
 
-**Status:** Closed
-
 **Closing Notes:**
 CR IF-18256 is deferred to R35 currently and the same can be tracked in the network portal. 
 
@@ -6108,7 +7746,15 @@ CR IF-18256 is deferred to R35 currently and the same can be tracked in the netw
 
 ---
 
-## 4018520 - P3 - 2pXEyFTUC26jkSNDsVoPwO - Not able to add event task in task flow - 2020-04-21
+# Not able to add event task in task flow
+
+**Case Number:** 4018520
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2020-04-21
 
 **Description:**
 Hi Team,
@@ -6124,15 +7770,21 @@ Org id - 2pXEyFTUC26jkSNDsVoPwO
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 Issue was resolved after enabling the mass ingestion runtime license and refreshing the file listeners.
 There was another issue where all the file listeners were not listing that was due to few were disabled and enabling them all got listed.
 
 ---
 
-## 4018504 - P3 - 1PvDLigbbUMlt6GfKWsb4C - MC_Load_Gainsight_Survey_Data failed  with FATAL ERROR : Signal Received: SIGSEGV (11) - 2020-04-13
+# MC_Load_Gainsight_Survey_Data failed  with FATAL ERROR : Signal Received: SIGSEGV (11)
+
+**Case Number:** 4018504
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-04-13
 
 **Description:**
 Hi Team,
@@ -6161,8 +7813,6 @@ FATAL ERROR : Signal Received: SIGSEGV (11)
 Thanks,
 Inderjeet Singh
 
-**Status:** Closed
-
 **Closing Notes:**
 <strong>Issue:</strong>
 Task failing with:
@@ -6174,7 +7824,15 @@ The task is hanging in pre-release. A new case will be opened for the same.
 
 ---
 
-## 4018450 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Replication Job is failing when when a filed on Salesforce Account was deleted - 2020-04-01
+# Replication Job is failing when when a filed on Salesforce Account was deleted
+
+**Case Number:** 4018450
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-04-01
 
 **Description:**
 We have a Data Replication Task, replicating data from Salesforce, we have one replication task "DR_SFDC_EDW_ServiceCloud" that is replicating all these objects:
@@ -6204,8 +7862,6 @@ This is a production issues, appreciate your quick response.
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 <strong>Issue:- </strong>Replication Job is failing when when a filed on Salesforce Account was deleted.
 
@@ -6215,7 +7871,15 @@ We will be marking the case for closure understanding the issue stands resolved,
 
 ---
 
-## 4018456 - P3 - 1PvDLigbbUMlt6GfKWsb4C - Not getting task flow with Suspended state in activity monitor - 2020-03-25
+# Not getting task flow with Suspended state in activity monitor
+
+**Case Number:** 4018456
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-03-25
 
 **Description:**
 Hi Team ,
@@ -6227,8 +7891,6 @@ We're running below command to listing task in activity monitor but taskflow whi
 Aslo let us know we can list all these status code .
 
 https://network.informatica.com/onlinehelp/IICS/prod/CDI/en/index.htm#page/rr-cloud-monitor/Job_properties.html
-
-**Status:** Closed
 
 **Closing Notes:**
 Explained the below following information to customer:
@@ -6244,7 +7906,15 @@ https://network.informatica.com/onlinehelp/IICS/prod/CDI/en/index.htm#page/mm-cl
 
 ---
 
-## 4018448 - P3 - 1P2DhYcNZRfbIr1qDvuSkg - increase timeout for SQL server connection IICS - 2020-03-23
+# increase timeout for SQL server connection IICS
+
+**Case Number:** 4018448
+
+**Priority:** P3
+
+**Environment:** UAT
+
+**Created Date:** 2020-03-23
 
 **Description:**
 Hi Team,
@@ -6269,8 +7939,6 @@ Target Object:	OrderItem
 Result:	0 Success Rows, 0 Error Rows.
 Error Message:	RR_4036 Error connecting to database [ [Informatica][ODBC SQL Server Wire Protocol driver]Connection refused. Verify Host Name and Port Number. Database driver error... Function Name : Connect Database driver error... Function Name : Connect Database Error: Failed to connect to database using user [INFA_CLOUD] and connection string [Driver=DataDirect CLOSED 8.0 SQL Server Wire Protocol for Informatica - R33;DB=ihub;HOST=udb-hub.us.kronos.com;PORT=1433;UID=INFA_CLOUD;WorkArounds2=2050;EQI=1;APP=Informatica;LoginTimeout=300;ConnectionRetryCount=5;ConnectionRetryDelay=5;FailoverMode=0;PacketSize
 
-**Status:** Closed
-
 **Closing Notes:**
 Informed customer that SqlServerAdditionalConnectionProperties is used to connect to the DB again and again till this ConnectionRetryCount=5;ConnectionRetryDelay=5 many time as property value is defined. There could be a possibility that the database unexpectedly terminated the connection therefore this property is been added to retry the connection with DB and In order to communicate to DB and establish a connection. Please be informed incase if the issue persist in future need to collect the below following information in order troubleshoot the issue further.
 --&gt;Session log of the failed instance.
@@ -6278,7 +7946,15 @@ Informed customer that SqlServerAdditionalConnectionProperties is used to conne
 
 ---
 
-## 4018449 - P3 - 2pXEyFTUC26jkSNDsVoPwO - IICS agent service: Common Integration Components has error - 2020-03-18
+# IICS agent service: Common Integration Components has error
+
+**Case Number:** 4018449
+
+**Priority:** P3
+
+**Environment:** PRE-RELEASE
+
+**Created Date:** 2020-03-18
 
 **Description:**
 [infoadm@dap-iics agentcore]$ ./consoleAgentManager.sh getstatus
@@ -6291,8 +7967,6 @@ Stopped(services completed successfully)     :      0
 Restart(services recovering from failure)    :      0
 Unknown(services might be deploying)         :      0
 
-**Status:** Closed
-
 **Closing Notes:**
 1.From the CIC logs we found that ther is only read permission defined on the CIC and failing while deploying the CIC pacakges
 “java.nio.file.AccessDeniedException: /infa1/infaagent/apps/Common_Integration_Components/1.0.3.1/conf/command.cfg”.
@@ -6303,7 +7977,15 @@ Unknown(services might be deploying)         :      0
 
 ---
 
-## 4018447 - P3 - kDoSzQdObwUf3aZWGFLyIC - Running a TaskFlow with binding as Rest/Soap with CLI utility. - 2020-03-11
+# Running a TaskFlow with binding as Rest/Soap with CLI utility.
+
+**Case Number:** 4018447
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-03-11
 
 **Description:**
 I am trying to run a taskflow in Data Integration with binding as Rest/SOAP using cli utility in automic scheduler. This one is not getting triggered and the report shows error.
@@ -6331,14 +8013,20 @@ https://use4.dm-us.informaticacloud.com/active-bpel/rt/TF_EDW_OA_UPDATE
 1497 [main] ERROR com.informatica.saas.delegate.BaseDelegate  - ----- error: -----
 <!doctype html><html lang="en"><head><title>HTTP Status 404 â€“ Not Found</title><style type="text/css">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-
 
-**Status:** Closed
-
 **Closing Notes:**
 The issue was resolved after using the unique name for running advance taskflow from cli.
 
 ---
 
-## 4018441 - P3 - 1PvDLigbbUMlt6GfKWsb4C - increase timeout for SQL server connection IICS - 2020-02-10
+# increase timeout for SQL server connection IICS
+
+**Case Number:** 4018441
+
+**Priority:** P3
+
+**Environment:** PROD
+
+**Created Date:** 2020-02-10
 
 **Description:**
 Hi Team,
@@ -6352,8 +8040,6 @@ Error message :
 
 
 WRT_8001 Error connecting to database... WRT_8001 [Session s_mtt_001C9Z0Z000000000005 Username infa_cloud DB Error -1 [Informatica][ODBC SQL Server Wire Protocol driver]Connection refused. Verify Host Name and Port Number. Database driver error... Function Name : Connect Database driver error... Function Name : Connect Database Error: Failed to connect to database using user [infa_cloud] and connection string [Driver=DataDirect CLOSED 8.0 SQL Server Wire Protocol for Informatica - R33;DB=ihub;HOST=pdb-hub.us.kronos.com;PORT=1433;UID=infa_cloud;WorkArounds2=2050;EQI=1;APP=Informatica;Timestam
-
-**Status:** Closed
 
 **Closing Notes:**
 Additional custom property,please follow below steps:
@@ -6369,7 +8055,15 @@ You can set the property according to your use case to avoid any network glitche
 
 ---
 
-## 4018476 - P3 - nan - Avature Connector on Cloud Data Integration - 2020-01-23
+# Avature Connector on Cloud Data Integration
+
+**Case Number:** 4018476
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-01-23
 
 **Description:**
 Hi,
@@ -6379,14 +8073,20 @@ i am working on a POC for Avature connectivity from Cloud Data Integration,  I d
 
 Thanks,
 
-**Status:** Closed
-
 **Closing Notes:**
 (empty)
 
 ---
 
-## 4018463 - P3 - kDoSzQdObwUf3aZWGFLyIC - Updating Openair Project table - 2020-01-21
+# Updating Openair Project table
+
+**Case Number:** 4018463
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-01-21
 
 **Description:**
 We have a mapping that is updating Project records on OpenAir, we have around 5000 records that will get updated. The job is failing with the below error message. 
@@ -6394,8 +8094,6 @@ I have updated the batch size to 10000 on OpenAir Connection object, but that di
 
 
 [ERROR] Exception occured in basicUpdate method: Maximum number of objects that can be accepted is 1000
-
-**Status:** Closed
 
 **Closing Notes:**
 Issue:
@@ -6407,7 +8105,15 @@ Raised a bug CCON-21858, marking this for soft closure.
 
 ---
 
-## 4018458 - P3 - kDoSzQdObwUf3aZWGFLyIC - How to pass input value for an input parameter from a param file instead of Mapping configuration? - 2020-01-07
+# How to pass input value for an input parameter from a param file instead of Mapping configuration?
+
+**Case Number:** 4018458
+
+**Priority:** P3
+
+**Environment:** Unknown
+
+**Created Date:** 2020-01-07
 
 **Description:**
 How to pass input value for an input parameter from a param file instead of passing it in Mapping configuration?
@@ -6421,8 +8127,6 @@ Path: Integrations/Facts
 Mapplet Name: Mapplet_Exception_handling
 Mapping Name: M_FACT_CONTRACT_SNAPSHOT
 Mapping Configuration Name: MC_FACT_CONTRACT_SNAPSHOT
-
-**Status:** Closed
 
 **Closing Notes:**
 Issue:
