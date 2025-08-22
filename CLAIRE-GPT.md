@@ -1,5 +1,3 @@
-# CLAIRE GPT
-
 # Claire GPT not working as expected
 
 **Case Number:** 4822621
