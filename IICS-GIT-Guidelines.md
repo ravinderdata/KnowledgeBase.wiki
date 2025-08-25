@@ -36,7 +36,8 @@ For e.g.: -
 
 Folder names should use lower case kebab casing.
 
-For e.g.:- account-balances-sch
+Example:
+ account-balances-sch
 
 ## Repo Creation
 
@@ -72,7 +73,9 @@ UnixScripts
 
 ConfigFiles
 
-We should create only the folders which have components related to that integration. For example: -
+We should create only the folders which have components related to that integration. 
+
+Example:
 
 If an integration does not have any UnixScripts being used, we don’t have to create that folder in the repository.
 
@@ -80,7 +83,8 @@ Database Scripts should follow the following structure: -
 
 [Database]_[Schema]_[TableName].sql
 
-For example: - iHUB_SRCSTG_JIRA_SERVICE_REQUEST_PRODUCT.sql
+Example:
+ iHUB_SRCSTG_JIRA_SERVICE_REQUEST_PRODUCT.sql
 
 Database Scripts should be correctly placed into the respective subfolders: -
 
@@ -124,13 +128,13 @@ The “Clone Repository” URL can also link the repo. However, when one clicks 
 
 For e.g:-
 
-Use this :-
+- Use this :-
 
 Not this:-
 
 ## Pull Requests
 
-Pull Request names should start with Target Environment. For e.g:-
+- Pull Request names should start with Target Environment. For e.g:-
 
 QA: Change in Error Strategy
 
@@ -138,15 +142,17 @@ UAT: BUG 12345
 
 MAIN: PROD VERSION
 
-This would enable us to see in which environments the code has been deployed to before the branch we’re on. For e.g.:-
+This would enable us to see in which environments the code has been deployed to before the branch we’re on. 
+
+Example:
 
 The screenshot below tells me that the code was merged with QA, then UAT & then PROD.
 
 No need to use underscores or dates in the PR name.
 
-PR names should reflect your change in that PR. You could provide more details about the change in the PR description.
+- PR names should reflect your change in that PR. You could provide more details about the change in the PR description.
 
-For example: -
+Example:
 
 QA: BUG-12345 Fix
 
@@ -162,7 +168,7 @@ QA: Code Change
 
 QA: Second Pull
 
-PR names should be the same for different branches, for the same change.
+- PR names should be the same for different branches, for the same change.
 
 For example: If we’re taking a fix for Bug-12345 to the higher environments,
 
@@ -188,7 +194,7 @@ PROD: Prod Version
 
 If we follow the above standards, it’ll make it super easy to track the changes & deployment paths the code went through, as you can see in this example below.
 
-When you complete your PR, make sure the Post completion options are unchecked.
+- When you complete your PR, make sure the Post completion options are unchecked.
 
 Note:- “Delete [source branch] from Merging” checkbox is checked when you create your first PR in a repo. Once you uncheck it, it remains unchecked by default.
 
@@ -196,31 +202,31 @@ We can recover deleted branches. But in case you create a new branch with the sa
 
 ## Check-in/Check-out
 
-Use the following guidelines when you check in and check out assets:
+- Use the following guidelines when you check in and check out assets:
 
-When you rename or move an asset, check out the asset's first-level dependent assets and include them in the same check-in.
+- When you rename or move an asset, check out the asset's first-level dependent assets and include them in the same check-in.
 
 For example, if you want to rename a mapping that a mapping task uses, and the mapping task is used in a taskflow, check out the mapping and the mapping task. You don't need to check out the taskflow. After you rename the mapping, check in the mapping and the mapping task in one check-in action.
 
-Enter comments when you check in assets.
+- Enter comments when you check in assets.
 
-When you check in assets, you might enter a release tag name in the Summary field and enter more descriptive comments in the Description field. When you do this, the Git Summary field in Informatica Intelligent Cloud Services shows the release tag that is associated with the asset.
+- When you check in assets, you might enter a release tag name in the Summary field and enter more descriptive comments in the Description field. When you do this, the Git Summary field in Informatica Intelligent Cloud Services shows the release tag that is associated with the asset.
 
-When you check in multiple assets at one time, limit the number of assets to 1000 or fewer.
+- When you check in multiple assets at one time, limit the number of assets to 1000 or fewer.
 
-Checking in more than 1000 assets at one time can degrade performance between Informatica Intelligent Cloud Services and the Git repository service.
+- Checking in more than 1000 assets at one time can degrade performance between Informatica Intelligent Cloud Services and the Git repository service.
 
 Source:-
 
 ## Managing dependencies
 
-Use the following guidelines to manage assets with dependencies:
+- Use the following guidelines to manage assets with dependencies:
 
-Create connections and runtime environments before you pull assets from the repository.
+- Create connections and runtime environments before you pull assets from the repository.
 
-When required connections and runtime environments exist in the target organization, you can run tasks immediately after you pull them from the repository.
+- When required connections and runtime environments exist in the target organization, you can run tasks immediately after you pull them from the repository.
 
-Ensure that reusable assets such as mappings and components are present in the repository before you use them.
+- Ensure that reusable assets such as mappings and components are present in the repository before you use them.
 
 Informatica Intelligent Cloud Services does not allow you to save an asset such as a mapping task when the dependent mapping does not exist in the organization.
 
@@ -259,29 +265,29 @@ Successful testing in UAT-> PR UAT to PEPM-> Deploy to PEPM
 
 ## Pre-Migration Checklist
 
-Ensure that we MOVE the CAI Processes & Advanced TF to the new project before PULLing in the higher environment. This is to ensure that the API names & URL are not changed. The move instructions can be given as Pre-Release Instructions.
+- Ensure that we MOVE the CAI Processes & Advanced TF to the new project before PULLing in the higher environment. This is to ensure that the API names & URL are not changed. The move instructions can be given as Pre-Release Instructions.
 
-Check if there’s any impact on the Parameter File. Many Parameter files have mappings location which would need to be changed when we move the new project.
+- Check if there’s any impact on the Parameter File. Many Parameter files have mappings location which would need to be changed when we move the new project.
 
-Check if there’s any impact on any Script being used in the Integration due to migration to the new project.
+- Check if there’s any impact on any Script being used in the Integration due to migration to the new project.
 
-Check if there are any incremental date parameters that are updated with every run. We would need to take the last value from the old MCTs & Update them on the MCTs in the new project.
+- Check if there are any incremental date parameters that are updated with every run. We would need to take the last value from the old MCTs & Update them on the MCTs in the new project.
 
-Check if there’s any shared IICS asset (like a common process/mapping) that is being used by multiple integrations. We might need to rethink the strategy if the other integrations are not in
+- Check if there’s any shared IICS asset (like a common process/mapping) that is being used by multiple integrations. We might need to rethink the strategy if the other integrations are not in
 
-Check if there are any incremental sequence generator values that are updated with every run. We would need to take the last value from the old one & Update them on the applicable assets in the new project.
+- Check if there are any incremental sequence generator values that are updated with every run. We would need to take the last value from the old one & Update them on the applicable assets in the new project.
 
 ## IICS GIT Workflow Diagram
 
 ## PR Checklist
 
-Check if the PR name starts with the Target Environment. For e.g.: -
+- Check if the PR name starts with the Target Environment. For e.g.: -
 
 QA: Source Query change
 
 Source Query Change
 
-Check the PR’s source & target branch. For e.g.: -
+- Check the PR’s source & target branch. For e.g.: -
 
 dev to qa
 
@@ -289,11 +295,11 @@ dev to uat
 
 dev to main
 
-Check all the changes in the PR and provide comments for anything that doesn’t seem right.
+- Check all the changes in the PR and provide comments for anything that doesn’t seem right.
 
-Check the naming standards for all the components in the PR, such as folder names, DDL names, etc.
+- Check the naming standards for all the components in the PR, such as folder names, DDL names, etc.
 
-Check that the PR doesn’t contain any files with sensitive information such as client Id, Client secret, Private Key files, etc.
+- Check that the PR doesn’t contain any files with sensitive information such as client Id, Client secret, Private Key files, etc.
 
 ## Deployment Steps
 
@@ -305,7 +311,7 @@ The platform team would need to go to that project in the higher environment, cl
 
 The PULL screen would look something like the below screenshot. You would need to select the Pull Method & a Commit Hash (both of which would be provided by the integrations team) & hit Next.
 
-Pull Method:-
+- Pull Method:-
 
 If we select Pull All Assets, all assets in that project would be shown on the next screen.
 
