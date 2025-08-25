@@ -8,6 +8,8 @@ Welcome to the Knowledge Base! Use the links below to navigate.
 ## 2. Guidelines
 - [[Design & Development Guidelines]]
 - [[IICS GIT Guidelines]]
+- [[Design Guidelines]]
+- [[Development Guidelines]]
 
 ## 3. Applications
 - [[Applications List]]
