@@ -21,3 +21,7 @@ Welcome to the Knowledge Base! Use the links below to navigate.
 ## 5. Project-Functional
 - [[Salesforce DataMigration]]
 - [[ERP Consolidation]]
+
+## 5. IICS B2B
+- [[B2B Gateway]]
+
