@@ -26,4 +26,4 @@ Welcome to the Knowledge Base! Use the links below to navigate.
 - [[B2B Gateway]]
 
 ## 5. Courses
-- [[Udemy - Intro to Data Engineering]]
+- [[Udemy Courses]]
