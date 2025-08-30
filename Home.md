@@ -25,3 +25,5 @@ Welcome to the Knowledge Base! Use the links below to navigate.
 ## 5. IICS B2B
 - [[B2B Gateway]]
 
+## 5. Courses
+- [[Udemy - Intro to Data Engineering]]
